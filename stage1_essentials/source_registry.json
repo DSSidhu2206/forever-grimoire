@@ -1,0 +1,108 @@
+{
+  "_meta": {
+    "verified_at": "2026-12-18T15:29:15+05:30",
+    "verified_at_utc": "2026-12-18T09:59:15Z",
+    "collected_at": "2026-12-18T15:29:15+05:30",
+    "collected_at_utc": "2026-12-18T09:59:15Z",
+    "verification_status": "verified",
+    "verification_method": "Direct HTTP HEAD/GET verification of every listed source and its robots.txt / Content-Signal directives on 2026-12-18",
+    "game_version_live": "1.60.1.71542",
+    "game_version_ptr": "1.60.2.71347"
+  },
+  "tier1_primary_authoritative": [
+    {
+      "id": "wago_tools_db2_live",
+      "name": "Wago.tools Blizzard Client DB2 Archive (Live wowf 1.60.1.71542)",
+      "base_url": "https://wago.tools/db2/{TableName}/csv?build=1.60.1.71542",
+      "freshness": "2026-12-18T00:58:07Z (exact live client build)",
+      "table_count": 619,
+      "access_status": "200 OK — open public CSV/JSON API",
+      "authority": "Ground truth for exact client stats, races, classes, 56 race/class combinations, racials, talents, spells, items, item sets, zones, dungeons, raids, quests, professions, recipes, flight paths, achievements, creature families."
+    },
+    {
+      "id": "wago_tools_db2_ptr",
+      "name": "Wago.tools Blizzard Client DB2 Archive (PTR wow_classic_beta 1.60.2.71347)",
+      "base_url": "https://wago.tools/db2/{TableName}/csv?build=1.60.2.71347",
+      "freshness": "2026-12-15T23:41:05Z (PTR 1.60.2)",
+      "table_count": 620,
+      "access_status": "200 OK — open public CSV/JSON API",
+      "authority": "Ground truth for upcoming Patch 1.60.2 changes (Hardcore, CreatureDisplayInfoAltVariant, LegacyReward)."
+    },
+    {
+      "id": "blizzard_us_forums_forever",
+      "name": "Official Blizzard US Forums (WoW: Forever Categories 346/347/348/352/355)",
+      "base_url": "https://us.forums.blizzard.com/en/wow/",
+      "key_endpoints": [
+        "https://us.forums.blizzard.com/en/wow/t/2403040.json (Master Hotfixes Thread — 28 posts through 2026-12-18T01:04:17Z)",
+        "https://us.forums.blizzard.com/en/wow/c/wow-forever/346.json",
+        "https://us.forums.blizzard.com/en/wow/c/355.json (PTR 1.60.2)"
+      ],
+      "access_status": "200 OK — public Discourse JSON API",
+      "authority": "Ground truth for server-side hotfixes (including those whose client tooltips are updated later), class tuning, raid adjustments, consumables, PvP gear, rulesets, and official deep dives."
+    }
+  ],
+  "tier2_community_databases_sanctioned": [
+    {
+      "id": "foreverchanges_pro",
+      "name": "ForeverChanges (foreverchanges.pro)",
+      "base_url": "https://foreverchanges.pro/",
+      "robots_policy": "Allow: / (Disallow: /admin, /api/, /search, /spell/)",
+      "freshness": "Updated December 18, 2026 (patch notes through Dec 18, BiS Lv20/40/50/60, raids, spellbooks, zone maps)",
+      "access_status": "200 OK — public HTML/RSC pages",
+      "usage": "Patch notes cross-check, raid boss guides & loot tables (Barrow Deeps, Hyjal Summit, Onyxia's Lair), Level 20/40/50/60 BiS lists for all 9 classes, zone maps."
+    },
+    {
+      "id": "metaforge_wow_forever",
+      "name": "MetaForge WoW Forever Database (metaforge.app/wow-forever)",
+      "base_url": "https://metaforge.app/wow-forever",
+      "robots_policy": "Allow: / (Disallow: /api/wardogs/map/)",
+      "working_json_endpoints": [
+        "https://metaforge.app/api/wow-forever/dungeons",
+        "https://metaforge.app/api/wow-forever/pets"
+      ],
+      "ssr_database_pages": [
+        "https://metaforge.app/wow-forever/database/legacy-perks",
+        "https://metaforge.app/wow-forever/database/dungeons",
+        "https://metaforge.app/wow-forever/database/zones"
+      ],
+      "access_status": "200 OK — public JSON & SSR HTML",
+      "usage": "Dungeon boss rosters & level brackets, tameable Hunter pets catalog, Legacy Perks catalog."
+    },
+    {
+      "id": "wow_gg_public_api",
+      "name": "wow.gg Public Snapshot API",
+      "base_url": "https://b-public-api-prod-production.up.railway.app/api/public/v1/",
+      "robots_policy": "Content-Signal: search=yes, ai-input=yes, ai-train=yes; attribution required via canonical_url",
+      "freshness_warning": "Forever spec overview guides in /guides are dated 2026-09-19 (Beta — STALE, do NOT treat as live Dec 18 truth!). /forever/ah is live hourly Blizzard AH scan data.",
+      "access_status": "200 OK — anonymous 6 req/min, 500/day"
+    },
+    {
+      "id": "forsaken_grimoire_repo",
+      "name": "User's Existing Forsaken Grimoire Repo (DSSidhu2206/undead-shadow-priest-forever-guide)",
+      "url": "https://github.com/DSSidhu2206/undead-shadow-priest-forever-guide",
+      "usage": "Schema and UX blueprint for the Rust app expansion (tooltip structure, GUARANTEED/DROP/AH tagging, dual spec, gold plan, macros, checklists, EU PvP context)."
+    }
+  ],
+  "restricted_or_skipped_sources": [
+    {
+      "domain": "foreverdb.net",
+      "reason": "HTTP 403 Forbidden — respected, not bypassed"
+    },
+    {
+      "domain": "wowhead.com / forever.wowhead.com",
+      "reason": "HTTP 403 Forbidden — respected, not bypassed"
+    },
+    {
+      "domain": "icy-veins.com",
+      "reason": "HTTP 403 Forbidden — respected, not bypassed"
+    },
+    {
+      "domain": "metabot.gg",
+      "reason": "HTTP 403 Forbidden — respected, not bypassed"
+    },
+    {
+      "domain": "classicwowforever.com",
+      "reason": "Content-Signal: search=yes,ai-train=no,use=reference — reference only, not bulk-scraped"
+    }
+  ]
+}

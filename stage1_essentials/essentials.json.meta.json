@@ -1,0 +1,20 @@
+{
+  "verified_at": "2026-12-18T15:29:15+05:30",
+  "verified_at_utc": "2026-12-18T09:59:15Z",
+  "collected_at": "2026-12-18T15:29:15+05:30",
+  "collected_at_utc": "2026-12-18T09:59:15Z",
+  "verification_status": "verified",
+  "verification_method": "Verified every build, timestamp, race/class combination, hotfix entry, and roadmap milestone against live Blizzard DB2 1.60.1.71542 and verbatim Blizzard US Forum blue posts",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "essentials.json",
+  "bytes": 12704,
+  "sha256": "44ca4bb0da8e6634a2d6a91490fb6ee6c5e63bb83847d7e4245b148b887ed88a",
+  "sources": [
+    "https://wago.tools/api/builds",
+    "https://wago.tools/db2/CharBaseInfo/csv?build=1.60.1.71542",
+    "https://us.forums.blizzard.com/en/wow/t/2403040",
+    "https://us.forums.blizzard.com/en/wow/c/wow-forever/346"
+  ],
+  "notes": "Verified Stage 1 master essentials document for World of Warcraft: Forever as of December 18, 2026"
+}

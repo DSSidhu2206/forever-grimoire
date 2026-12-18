@@ -1,0 +1,16 @@
+# Build artifacts
+forever-grimoire/target/
+**/target/
+*.pdb
+
+# Heavy reproducible raw & intermediate archival caches (compiled into forever-grimoire/data/grimoire.db at 20.56 MB)
+stage2_raw/
+stage3_organized/
+
+# Local user runtime state & temporary logs
+user_state.json
+forever_grimoire_state.json
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

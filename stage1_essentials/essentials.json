@@ -1,0 +1,371 @@
+{
+  "_meta": {
+    "verified_at": "2026-12-18T15:29:15+05:30",
+    "verified_at_utc": "2026-12-18T09:59:15Z",
+    "collected_at": "2026-12-18T15:29:15+05:30",
+    "collected_at_utc": "2026-12-18T09:59:15Z",
+    "verification_status": "verified",
+    "verification_method": "Verified every build, timestamp, race/class combination, hotfix entry, and roadmap milestone against live Blizzard DB2 1.60.1.71542 and verbatim Blizzard US Forum blue posts",
+    "stage": "Stage 1 — Essentials"
+  },
+  "game": {
+    "title": "World of Warcraft: Forever",
+    "launch_date": "2026-11-04",
+    "level_cap": 60,
+    "architecture": "Realmless regional rulesets (Normal/PvE, PvP, RP, RP-PvP; Hardcore launching 2027-02-04)",
+    "live_product_code": "wowf",
+    "live_patch": "1.60.1",
+    "live_build": "1.60.1.71542",
+    "live_interface_version": 16001,
+    "live_build_published_utc": "2026-12-18T00:58:07Z",
+    "live_build_config": "8974db196b2e67b4609f41ce1a88f552",
+    "total_live_builds_tracked": 22,
+    "ptr_product_code": "wow_classic_beta",
+    "ptr_patch": "1.60.2",
+    "ptr_build": "1.60.2.71347",
+    "ptr_interface_version": 16002,
+    "ptr_build_published_utc": "2026-12-15T23:41:05Z",
+    "ptr_build_config": "98ba3fcec234f806d9f5cf631c85dd4f",
+    "ptr_new_db2_tables": [
+      "CreatureDisplayInfoAltVariant",
+      "LegacyReward"
+    ],
+    "latest_official_hotfix_post_utc": "2026-12-18T01:04:17.609Z",
+    "latest_official_hotfix_date_label": "December 17, 2026 (posted 2026-12-18T01:04:17Z)"
+  },
+  "playable_roster_verified_from_1601_71542_db2": {
+    "factions": [
+      "Alliance",
+      "Horde"
+    ],
+    "total_playable_races": 10,
+    "total_playable_classes": 9,
+    "total_race_class_combinations": 56,
+    "alliance_combinations_count": 28,
+    "horde_combinations_count": 28,
+    "alliance_races": {
+      "Human": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Mage",
+        "Warlock"
+      ],
+      "Dwarf": [
+        "Warrior",
+        "Paladin",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman"
+      ],
+      "Night Elf": [
+        "Warrior",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Druid"
+      ],
+      "Gnome": [
+        "Warrior",
+        "Rogue",
+        "Priest",
+        "Mage",
+        "Warlock"
+      ],
+      "High Order Skyborne": [
+        "Warrior",
+        "Hunter",
+        "Rogue",
+        "Mage",
+        "Druid"
+      ]
+    },
+    "horde_races": {
+      "Orc": [
+        "Warrior",
+        "Hunter",
+        "Rogue",
+        "Shaman",
+        "Mage",
+        "Warlock"
+      ],
+      "Undead": [
+        "Warrior",
+        "Paladin",
+        "Rogue",
+        "Priest",
+        "Mage",
+        "Warlock"
+      ],
+      "Tauren": [
+        "Warrior",
+        "Hunter",
+        "Shaman",
+        "Druid"
+      ],
+      "Troll": [
+        "Warrior",
+        "Hunter",
+        "Rogue",
+        "Priest",
+        "Shaman",
+        "Mage",
+        "Warlock"
+      ],
+      "Windshaper Skyborne": [
+        "Warrior",
+        "Hunter",
+        "Rogue",
+        "Shaman",
+        "Druid"
+      ]
+    },
+    "new_forever_classic_race_class_additions": [
+      "Human Hunter",
+      "Dwarf Shaman",
+      "Gnome Priest",
+      "Undead Paladin",
+      "Orc Mage",
+      "Troll Warlock"
+    ],
+    "new_forever_playable_race": {
+      "name": "Skyborne",
+      "alliance_variant": "High Order Skyborne (RaceID 95, FactionID 3629) — Warrior, Hunter, Rogue, Mage, Druid",
+      "horde_variant": "Windshaper Skyborne (RaceID 96, FactionID 3628) — Warrior, Hunter, Rogue, Shaman, Druid"
+    }
+  },
+  "major_post_launch_updates_summary_nov4_to_dec18_2026": [
+    "Nov 8 & Nov 14, 2026: Dungeon enemy XP increased; player-level dungeon XP adjustments (Topics 2406595, 2416343).",
+    "Nov 10, 2026: Class tuning wave 1 (Topic 2404092) + PvP faction balance lock tightened toward ~50/50 active regional split (Topic 2408781).",
+    "Nov 25, 2026: Balance Druid adjustments (Topic 2429007) & Alterac Valley adjustments (Topic 2429074).",
+    "Dec 1, 2026: Global Stamina/Health overhaul — Stamina grants 15 HP/pt above 20 (was 10); food/bandages/healing potions +25%, drinks +25%; outdoor enemy damage +20%, Lv50+ dungeon enemy damage +10%.",
+    "Dec 4 & Dec 7, 2026: Major Level 60 Class Tuning wave (Topic 2438971 — Druid tanking/threat, Hunter burst/pet/Mark/Trueshot/Lone Wolf/Volley nerfs, Paladin Righteous Fury 80% threat & Seal of Fury adjustments, etc.).",
+    "Dec 8, 2026: Pet HP/scaling +25% & auto-attack bugfix -20% (Hunter/Warlock), Mend Pet/Health Funnel +25%, consumables/absorbs +25%, Craftsman's Writs converted from daily to one-time quests with boosted rep/gold.",
+    "Dec 9, 2026: Phase 1 Raids unlocked — The Barrow Deeps (10-man), Hyjal Summit (20-man), Onyxia's Lair (40-man) (Topic 2437911).",
+    "Dec 10, 2026: Raid Adjustments Wave 1 across Barrow Deeps & Hyjal Summit (Topic 2446356).",
+    "Dec 11, 2026: Raid Consumables overhaul — 30m stat elixirs doubled to 1 hour, Firewater to 30m, major Flask & Elixir reagent reductions (Topic 2447585); Soulforge Armor Paladin tank set shifted to Spell Power.",
+    "Dec 14, 2026: Raid Items Update across majority of Barrow Deeps & Hyjal Summit drops (Topic 2447823).",
+    "Dec 15, 2026: Class Tuning Wave 3 (Topic 2447984 — Holy Paladin, Disc/Holy Priest, Resto Shaman healing buffs; Arms/Fury/Prot Warrior buffs) + PvP Gear iLvl upgrade (Topic 2450860 — Epic PvP armor iLvl 68, chests/legs iLvl 70, R14 weapons iLvl 68 shifted toward Stamina).",
+    "Dec 15–16, 2026: Patch 1.60.2 PTR launched (build 1.60.2.71347) with Hardcore playtesting & Skyborne SD models (Topics 2452142, 2453136).",
+    "Dec 16, 2026: Additional Raid Adjustments Wave 2 across Barrow Deeps & Hyjal Summit (Topic 2452302; optional secret boss Umbrinoth untouched); non-encounter enemy HP -15% / melee dmg -10%.",
+    "Dec 17, 2026 (posted Dec 18 01:04 UTC) + Live Build 1.60.1.71542 (Dec 18 00:58 UTC): Herbalism yield doubled (+100%), 1-3% bonus Black Lotus from high-level herbs (incl. Demonsage & Marefoil), mana potion drop rate doubled; Camp Chair aura-stacking fix; Arcane Mage & Warlock Rain of Fire fixes; Barrow Deeps ghost teleport & Legacy credit fix; Hyjal Summit boss resets & Nythus revert & Wild King 40% typo clarification; Winter Veil hats Cosmetic; Venomhide Ravasaur riding/cast-time fix; BoP removed from 8 Cooking recipes & Enchant Bracer - Agility."
+  ],
+  "hotfix_thread_2403040_index": [
+    {
+      "post_number": 1,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-11-06T02:34:10.279Z",
+      "header_line": "## Hotfixes",
+      "char_length": 95771
+    },
+    {
+      "post_number": 2,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-11-06T02:34:14.080Z",
+      "header_line": "",
+      "char_length": 0
+    },
+    {
+      "post_number": 3,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-11-06T02:34:19.709Z",
+      "header_line": "",
+      "char_length": 0
+    },
+    {
+      "post_number": 4,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-11-07T01:07:59.018Z",
+      "header_line": "November 6, 2026",
+      "char_length": 4170
+    },
+    {
+      "post_number": 5,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-11-10T04:23:46.156Z",
+      "header_line": "November 9, 2026",
+      "char_length": 6533
+    },
+    {
+      "post_number": 6,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-11-11T03:27:33.720Z",
+      "header_line": "November 10, 2026",
+      "char_length": 9648
+    },
+    {
+      "post_number": 7,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-11-12T00:48:41.201Z",
+      "header_line": "We’ve temporarily removed Auction House changes from yesterday’s update, as they will go live with scheduled weekly maintenance on November 17. They will appear again in the hotfixes update thereafter.",
+      "char_length": 201
+    },
+    {
+      "post_number": 8,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-11-12T00:48:47.076Z",
+      "header_line": "November 11, 2026",
+      "char_length": 2516
+    },
+    {
+      "post_number": 9,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-11-12T19:10:52.697Z",
+      "header_line": "Please note:",
+      "char_length": 1114
+    },
+    {
+      "post_number": 10,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-11-14T01:54:07.244Z",
+      "header_line": "November 13, 2026",
+      "char_length": 6048
+    },
+    {
+      "post_number": 11,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-11-17T02:17:43.460Z",
+      "header_line": "November 16, 2026",
+      "char_length": 3430
+    },
+    {
+      "post_number": 12,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-11-18T03:24:08.117Z",
+      "header_line": "November 17, 2026",
+      "char_length": 4426
+    },
+    {
+      "post_number": 13,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-11-20T04:00:55.888Z",
+      "header_line": "November 19, 2026",
+      "char_length": 1739
+    },
+    {
+      "post_number": 14,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-11-21T00:18:29.701Z",
+      "header_line": "November 20, 2026",
+      "char_length": 1539
+    },
+    {
+      "post_number": 15,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-11-24T02:06:52.713Z",
+      "header_line": "November 23, 2026",
+      "char_length": 2527
+    },
+    {
+      "post_number": 16,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-11-25T23:25:08.237Z",
+      "header_line": "November 25, 2026",
+      "char_length": 8333
+    },
+    {
+      "post_number": 17,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-12-01T21:58:48.088Z",
+      "header_line": "December 1, 2026",
+      "char_length": 6601
+    },
+    {
+      "post_number": 18,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-12-04T00:06:30.650Z",
+      "header_line": "December 3, 2026",
+      "char_length": 1570
+    },
+    {
+      "post_number": 19,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-12-05T02:13:31.925Z",
+      "header_line": "December 4, 2026",
+      "char_length": 1094
+    },
+    {
+      "post_number": 20,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-12-08T01:19:46.047Z",
+      "header_line": "December 7, 2026",
+      "char_length": 4606
+    },
+    {
+      "post_number": 21,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-12-09T01:09:16.081Z",
+      "header_line": "December 8, 2026",
+      "char_length": 7730
+    },
+    {
+      "post_number": 22,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-12-09T21:48:47.393Z",
+      "header_line": "December 9, 2026",
+      "char_length": 2273
+    },
+    {
+      "post_number": 23,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-12-11T02:13:30.575Z",
+      "header_line": "December 10, 2026",
+      "char_length": 4803
+    },
+    {
+      "post_number": 24,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-12-12T01:07:21.021Z",
+      "header_line": "December 11, 2026",
+      "char_length": 4870
+    },
+    {
+      "post_number": 25,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-12-15T01:09:30.465Z",
+      "header_line": "December 14, 2026",
+      "char_length": 1957
+    },
+    {
+      "post_number": 26,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-12-15T21:50:23.043Z",
+      "header_line": "December 15, 2026",
+      "char_length": 5181
+    },
+    {
+      "post_number": 27,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-12-17T01:45:41.221Z",
+      "header_line": "December 16, 2026",
+      "char_length": 10946
+    },
+    {
+      "post_number": 28,
+      "username": "Kaivax",
+      "posted_at_utc": "2026-12-18T01:04:17.609Z",
+      "header_line": "December 17, 2026",
+      "char_length": 3881
+    }
+  ],
+  "next_planned_updates_summary": {
+    "patch_1_60_2_ptr": "Active on PTR (1.60.2.71347) — Hardcore ruleset, Skyborne SD models, LegacyReward DB2",
+    "hardcore_launch": "2027-02-04 15:00 PST / 23:00 GMT (2027-02-05 04:30 IST)",
+    "january_2027_podcast": "Developer deep dive on raid tuning philosophy, future content, and consumables paradigm",
+    "spring_2027": "2 new raids (10m & 20m), 2 new dungeons, new playable area & quests, new legendary questline, PvP season refresh",
+    "summer_2027": "1 revamped iconic raid + 1 new raid, expanded world content, 2 new dungeons, professions & Legacy updates, PvP season refresh"
+  },
+  "stage1_files": [
+    "essentials.json",
+    "essentials.md",
+    "builds_history.json",
+    "official_hotfixes_full.json",
+    "official_blue_posts.json",
+    "db2_table_catalog.json",
+    "roadmap_2026_2027.json",
+    "source_registry.json"
+  ]
+}

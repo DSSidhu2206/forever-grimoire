@@ -1,0 +1,22 @@
+{
+  "verified_at": "2026-12-18T15:29:15+05:30",
+  "verified_at_utc": "2026-12-18T09:59:15Z",
+  "collected_at": "2026-12-18T15:29:15+05:30",
+  "collected_at_utc": "2026-12-18T09:59:15Z",
+  "verification_status": "verified",
+  "verification_method": "Direct HTTP HEAD/GET verification of every listed source and its robots.txt / Content-Signal directives on 2026-12-18",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "source_registry.json",
+  "bytes": 5472,
+  "sha256": "fedad3f1f1672d3c18e87599bb2d9ac0dfb675aa1a25011a084a251cce33997d",
+  "sources": [
+    "https://wago.tools/api/builds",
+    "https://us.forums.blizzard.com/en/wow/categories.json",
+    "https://foreverchanges.pro/robots.txt",
+    "https://metaforge.app/robots.txt",
+    "https://wow.gg/robots.txt",
+    "https://classicwowforever.com/robots.txt"
+  ],
+  "notes": "Authoritative source registry and robots/Content-Signal compliance ledger for WoW: Forever data collection"
+}

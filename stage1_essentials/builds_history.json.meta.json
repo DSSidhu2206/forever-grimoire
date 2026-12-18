@@ -1,0 +1,17 @@
+{
+  "verified_at": "2026-12-18T15:29:15+05:30",
+  "verified_at_utc": "2026-12-18T09:59:15Z",
+  "collected_at": "2026-12-18T15:27:10+05:30",
+  "collected_at_utc": "2026-12-18T09:57:10Z",
+  "verification_status": "verified",
+  "verification_method": "Verified 22 live wowf builds (latest 1.60.1.71542 @ 2026-12-18 00:58:07 UTC) and 20 PTR/Beta 1.60 builds (latest 1.60.2.71347 @ 2026-12-15 23:41:05 UTC) from wago.tools/api/builds",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "builds_history.json",
+  "bytes": 18364,
+  "sha256": "9e00b2f98e097016795279bcb6d5f060543e80c45f8351f56525ca06fbe47eab",
+  "sources": [
+    "https://wago.tools/api/builds"
+  ],
+  "notes": "Complete Blizzard TACT build history for WoW: Forever live (wowf) and PTR/Beta (1.60.x)"
+}

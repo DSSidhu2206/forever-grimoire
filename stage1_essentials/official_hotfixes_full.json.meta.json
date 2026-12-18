@@ -1,0 +1,17 @@
+{
+  "verified_at": "2026-12-18T15:29:15+05:30",
+  "verified_at_utc": "2026-12-18T09:59:15Z",
+  "collected_at": "2026-12-18T15:23:13+05:30",
+  "collected_at_utc": "2026-12-18T09:53:13Z",
+  "verification_status": "verified",
+  "verification_method": "Verified all 28/28 verbatim Blizzard hotfix posts in Topic 2403040 (Nov 6, 2026 through Dec 18, 2026 01:04:17 UTC), zero truncation",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "official_hotfixes_full.json",
+  "bytes": 471786,
+  "sha256": "de766a410c83c56dd6709b2cfd6977160c7db3f228d36470d1c7f6d1804f534a",
+  "sources": [
+    "https://us.forums.blizzard.com/en/wow/t/2403040"
+  ],
+  "notes": "All 28 official Blizzard hotfix posts for WoW: Forever (verbatim HTML + plain text, nothing trimmed)"
+}

@@ -1,0 +1,18 @@
+{
+  "verified_at": "2026-12-18T15:55:23+05:30",
+  "verified_at_utc": "2026-12-18T10:25:23Z",
+  "collected_at": "2026-12-18T15:23:13+05:30",
+  "collected_at_utc": "2026-12-18T09:53:13Z",
+  "verification_status": "verified",
+  "verification_method": "Root manifest binary SHA-256 & 3-stage audit sign-off",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "DATA_MANIFEST.json",
+  "bytes": 3785,
+  "sha256": "f2774aad2f055d481e122329c622a5a08e55661c6ff68877f517db28161a8043",
+  "sources": [
+    "stage1_essentials/",
+    "stage2_raw/",
+    "stage3_organized/"
+  ]
+}

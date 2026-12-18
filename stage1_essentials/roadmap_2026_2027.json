@@ -1,0 +1,111 @@
+{
+  "_meta": {
+    "verified_at": "2026-12-18T15:29:15+05:30",
+    "verified_at_utc": "2026-12-18T09:59:15Z",
+    "collected_at": "2026-12-18T15:29:15+05:30",
+    "collected_at_utc": "2026-12-18T09:59:15Z",
+    "verification_status": "verified",
+    "verification_method": "Cross-verified against Blizzard US Forum official blue posts (Topics 2452142, 2453136, 2452302, 2437911, 2400905) and Wago TACT PTR build 1.60.2.71347",
+    "game_version_live": "1.60.1.71542",
+    "game_version_ptr": "1.60.2.71347"
+  },
+  "milestones_completed": [
+    {
+      "date": "2026-09-12",
+      "title": "World of Warcraft: Forever Revealed at BlizzCon 2026",
+      "status": "completed",
+      "source_topic_id": 2347170
+    },
+    {
+      "date": "2026-09-17 to 2026-10-22",
+      "title": "WoW: Forever Closed Beta (Level 30 Cap)",
+      "status": "completed",
+      "source_topic_id": 2390466
+    },
+    {
+      "date": "2026-10-27",
+      "title": "Early Character Name Reservation",
+      "status": "completed",
+      "source_topic_id": 2387945
+    },
+    {
+      "date": "2026-11-04",
+      "title": "Global Launch (Patch 1.60.1, Level 60 Cap, Realmless Architecture, 4 New Regions, 9 New Dungeons, Skyborne Race, 6 New Classic Race/Class Combos)",
+      "status": "completed",
+      "source_topic_id": 2400905
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Phase 1 Raid Tier Unlock: The Barrow Deeps (10-player), Hyjal Summit (20-player), Onyxia's Lair (40-player)",
+      "status": "completed",
+      "source_topic_id": 2437911
+    },
+    {
+      "date": "2026-12-15 / 2026-12-16",
+      "title": "Patch 1.60.2 Public Test Realm (PTR build 1.60.2.71347) Opened — Hardcore Ruleset Initial Playtesting & Skyborne SD Models",
+      "status": "active_ptr",
+      "source_topic_ids": [
+        2452142,
+        2453136
+      ]
+    }
+  ],
+  "upcoming_planned_updates": [
+    {
+      "window": "Late December 2026 / January 2027",
+      "title": "Patch 1.60.2 Live Release & WoW: Forever Podcast (January 2027)",
+      "confirmed_details": [
+        "PTR build 1.60.2.71347 adds DB2 tables CreatureDisplayInfoAltVariant (Skyborne SD models) and LegacyReward.",
+        "Developer Podcast in January 2027 will discuss raid design philosophy, future content plans, and raid consumables paradigm (confirmed in Topic 2452302)."
+      ],
+      "sources": [
+        "https://us.forums.blizzard.com/en/wow/t/2452142",
+        "https://us.forums.blizzard.com/en/wow/t/2453136",
+        "https://us.forums.blizzard.com/en/wow/t/2452302",
+        "https://wago.tools/api/builds"
+      ]
+    },
+    {
+      "window": "2027-02-04 (15:00 PST / 23:00 GMT; Feb 5 04:30 IST)",
+      "title": "Official Hardcore Ruleset Launch (Patch 1.60.2)",
+      "confirmed_details": [
+        "Permadeath (one life; Spirit Healers do not resurrect; free transfer off to non-Hardcore ruleset as ghost).",
+        "Self-Found mode option supported.",
+        "24-hour dungeon lockouts below level 60.",
+        "Battlegrounds disabled; World PvP opt-in via /pvp only.",
+        "Separate Legacy Point slate (non-Hardcore Legacy Points do not carry over); Hardcore-exclusive level 60 titles and achievements."
+      ],
+      "sources": [
+        "https://us.forums.blizzard.com/en/wow/t/2453136",
+        "Official Blizzard Roadmap & Hardcore Announcement (Dec 2026)"
+      ]
+    },
+    {
+      "window": "Spring 2027",
+      "title": "Spring 2027 Major Content Update",
+      "confirmed_details": [
+        "2 New Raids (10-player and 20-player)",
+        "2 New Dungeons",
+        "New Quests and New Playable Area",
+        "New Legendary Questline",
+        "PvP Season Refresh"
+      ],
+      "sources": [
+        "BlizzCon 2026 / Official WoW: Forever 2026-2027 Roadmap"
+      ]
+    },
+    {
+      "window": "Summer 2027",
+      "title": "Summer 2027 Major Content Update",
+      "confirmed_details": [
+        "Revamped Iconic Raid + 1 Additional New Raid",
+        "Expanded World Content + 2 New Dungeons",
+        "Professions and Legacy System Updates",
+        "PvP Season Refresh"
+      ],
+      "sources": [
+        "BlizzCon 2026 / Official WoW: Forever 2026-2027 Roadmap"
+      ]
+    }
+  ]
+}

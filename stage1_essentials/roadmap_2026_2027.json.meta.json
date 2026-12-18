@@ -1,0 +1,20 @@
+{
+  "verified_at": "2026-12-18T15:29:15+05:30",
+  "verified_at_utc": "2026-12-18T09:59:15Z",
+  "collected_at": "2026-12-18T15:29:15+05:30",
+  "collected_at_utc": "2026-12-18T09:59:15Z",
+  "verification_status": "verified",
+  "verification_method": "Cross-verified against Blizzard US Forum official blue posts (Topics 2452142, 2453136, 2452302, 2437911, 2400905) and Wago TACT PTR build 1.60.2.71347",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "roadmap_2026_2027.json",
+  "bytes": 4174,
+  "sha256": "8cf129fab412d92e4af7848a96b79baa64e9bb022c41feb3490a294dabe9f463",
+  "sources": [
+    "https://us.forums.blizzard.com/en/wow/t/2452142",
+    "https://us.forums.blizzard.com/en/wow/t/2453136",
+    "https://us.forums.blizzard.com/en/wow/t/2452302",
+    "https://wago.tools/api/builds"
+  ],
+  "notes": "Verified 2026-2027 WoW: Forever official timeline and upcoming content roadmap as of Dec 18, 2026"
+}

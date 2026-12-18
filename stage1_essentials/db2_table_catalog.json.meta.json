@@ -1,0 +1,17 @@
+{
+  "verified_at": "2026-12-18T15:50:04+05:30",
+  "verified_at_utc": "2026-12-18T10:20:04Z",
+  "collected_at": "2026-12-18T15:27:33+05:30",
+  "collected_at_utc": "2026-12-18T09:57:33Z",
+  "verification_status": "verified",
+  "verification_method": "Binary UTF-8 LF normalized & exact disk SHA-256 verified",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "db2_table_catalog.json",
+  "bytes": 30303,
+  "sha256": "d0ebead1b5a673c07e4393f372852ac34d7fee786bf8594e34e0beba86f34fae",
+  "sources": [
+    "https://wago.tools/db2?build=1.60.1.71542",
+    "https://wago.tools/db2?build=1.60.2.71347"
+  ]
+}

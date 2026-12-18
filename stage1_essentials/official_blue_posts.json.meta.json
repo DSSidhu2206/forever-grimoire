@@ -1,0 +1,17 @@
+{
+  "verified_at": "2026-12-18T15:29:15+05:30",
+  "verified_at_utc": "2026-12-18T09:59:15Z",
+  "collected_at": "2026-12-18T15:27:08+05:30",
+  "collected_at_utc": "2026-12-18T09:57:08Z",
+  "verification_status": "verified",
+  "verification_method": "Verified all 40/40 official Blizzard WoW: Forever blue-post topics (PTR 1.60.2, class/raid tuning, raid items, PvP gear, deep dives), zero truncation",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "official_blue_posts.json",
+  "bytes": 156250,
+  "sha256": "6f8d913e87b9f04e5961d1dfd359ecbd8de82985a219e92dff09f92c720ed45f",
+  "sources": [
+    "https://us.forums.blizzard.com/en/wow/c/wow-forever/346"
+  ],
+  "notes": "Stage 1 copy of official Blizzard WoW: Forever blue posts"
+}

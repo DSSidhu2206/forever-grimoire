@@ -1,0 +1,112 @@
+{
+  "_meta": {
+    "verified_at": "2026-12-18T15:55:23+05:30",
+    "verified_at_utc": "2026-12-18T10:25:23Z",
+    "collected_at": "2026-12-18T15:23:13+05:30",
+    "collected_at_utc": "2026-12-18T09:53:13Z",
+    "verification_status": "verified",
+    "verification_method": "End-to-end 3-stage binary SHA-256, JSON/CSV/SQLite integrity, lossless parity, and timestamp-ordering audit (0 errors, 0 warnings)",
+    "game_title": "World of Warcraft: Forever",
+    "game_version_live": "1.60.1.71542",
+    "game_version_live_published_utc": "2026-12-18T00:58:07Z",
+    "game_version_ptr": "1.60.2.71347",
+    "game_version_ptr_published_utc": "2026-12-15T23:41:05Z",
+    "latest_official_hotfix_utc": "2026-12-18T01:04:17.609Z"
+  },
+  "project": {
+    "name": "WoW: Forever Complete Guide — Rust App Data Foundation (Forsaken Grimoire Expansion)",
+    "origin_repo": "https://github.com/DSSidhu2206/undead-shadow-priest-forever-guide",
+    "workspace_dir": "c:\\Users\\Dilpreet\\Desktop\\wow forever guide",
+    "scope": "Both Alliance & Horde, all 10 playable races, all 9 playable classes, all 56 verified race x class combinations (28 Alliance + 28 Horde), updated & verified as of December 18, 2026."
+  },
+  "stages_summary": {
+    "stage1_essentials": {
+      "data_files": 7,
+      "meta_files": 7,
+      "total_data_bytes": 699053,
+      "total_data_mb": 0.67,
+      "sha256_verified": 7,
+      "timestamp_headers_verified": 7
+    },
+    "stage2_raw": {
+      "data_files": 335,
+      "meta_files": 330,
+      "total_data_bytes": 199782666,
+      "total_data_mb": 190.53,
+      "sha256_verified": 330,
+      "timestamp_headers_verified": 335
+    },
+    "stage3_organized": {
+      "data_files": 85,
+      "meta_files": 85,
+      "total_data_bytes": 306222318,
+      "total_data_mb": 292.04,
+      "sha256_verified": 85,
+      "timestamp_headers_verified": 85
+    }
+  },
+  "grand_totals": {
+    "total_data_files": 427,
+    "total_meta_sidecars": 422,
+    "total_sha256_verified": 422,
+    "total_data_bytes": 506704037,
+    "total_data_mb": 483.23,
+    "audit_errors": 0,
+    "audit_warnings": 0
+  },
+  "sqlite_database": {
+    "path": "stage3_organized/wow_forever.sqlite",
+    "quick_check": "ok",
+    "table_counts": {
+      "bis_entries": 53,
+      "classes": 9,
+      "dungeons_raids": 57,
+      "factions": 253,
+      "flight_paths": 101,
+      "hotfixes": 68,
+      "hunter_pets": 537,
+      "item_sets": 545,
+      "items": 19470,
+      "legacy_perks": 57,
+      "level_experience": 123,
+      "metadata": 12,
+      "professions_recipes": 2701,
+      "quests": 6715,
+      "race_class_combos": 56,
+      "races": 10,
+      "racials": 90,
+      "spells": 33189,
+      "systems_forever": 8,
+      "talent_tabs": 27,
+      "talents": 432,
+      "zones": 1421
+    },
+    "query_latency_benchmarks_ms": {
+      "fts_item_search_high_warlord": {
+        "ms": 0.308,
+        "rows_returned": 10
+      },
+      "fts_spell_search_wind_blessed": {
+        "ms": 0.176,
+        "rows_returned": 1
+      },
+      "fts_hotfix_search_black_lotus": {
+        "ms": 0.233,
+        "rows_returned": 2
+      },
+      "combo_lookup_undead_paladin": {
+        "ms": 0.083,
+        "rows_returned": 1
+      },
+      "class_talents_priest": {
+        "ms": 0.788,
+        "rows_returned": 1
+      }
+    }
+  },
+  "navigation": {
+    "stage1_essentials": "stage1_essentials/essentials.md (and essentials.json)",
+    "stage2_raw": "stage2_raw/ (178 live DB2 CSVs, 13 PTR DB2 CSVs, verbatim Blizzard hotfixes & 40 blue posts, ForeverChanges Dec 18, MetaForge, wow.gg live AH & post-launch guides, Forsaken Grimoire archive)",
+    "stage3_organized": "stage3_organized/INDEX.json (SQLite + FTS5 DB, core/, 9 classes/, 56 combinations/ [28 Alliance + 28 Horde], leveling/, streamable catalogs/)"
+  }
+}
