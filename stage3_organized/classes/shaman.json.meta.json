@@ -1,0 +1,18 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "shaman.json",
+  "rel_path": "classes/shaman.json",
+  "bytes": 5768760,
+  "sha256": "e38792927bd229b5db23a3ef0ad57b92d1b07490a171ea9e3a5dd0c7179f426d",
+  "sources": [
+    "stage2_raw/live_meta_and_systems/classes_and_combos/shaman.json"
+  ],
+  "notes": "Complete lossless Shaman class shard (talents, spells, deep dive, Dec 18 hotfixes, BiS Lv40/60, item sets)"
+}

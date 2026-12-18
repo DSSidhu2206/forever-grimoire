@@ -1,0 +1,18 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "horde_tauren_druid.json",
+  "rel_path": "combinations/horde/horde_tauren_druid.json",
+  "bytes": 12172,
+  "sha256": "0849fffa64a3f5053e0c3c5d2586248606536e396b9758737ca865237f2882ca",
+  "sources": [
+    "stage2_raw/live_meta_and_systems/classes_and_combos/all_56_race_class_combinations.json"
+  ],
+  "notes": "Lossless combination shard for Horde Tauren Druid"
+}

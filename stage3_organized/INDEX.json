@@ -1,0 +1,598 @@
+{
+  "_meta": {
+    "verified_at": "2026-12-18T15:54:38+05:30",
+    "verified_at_utc": "2026-12-18T10:24:38Z",
+    "collected_at": "2026-12-18T15:54:32+05:30",
+    "collected_at_utc": "2026-12-18T10:24:32Z",
+    "verification_status": "verified",
+    "game_version_live": "1.60.1.71542",
+    "game_version_ptr": "1.60.2.71347",
+    "lossless": true
+  },
+  "quick_start_for_agents_and_rust_app": {
+    "primary_query_engine": "stage3_organized/wow_forever.sqlite (SQLite 3 + FTS5 full-text search; <5ms queries)",
+    "fts5_tables": [
+      "items_fts",
+      "spells_fts",
+      "talents_fts",
+      "hotfixes_fts"
+    ],
+    "core_shards": [
+      "stage3_organized/core/version_patches_roadmap.json",
+      "stage3_organized/core/factions_races_classes.json",
+      "stage3_organized/core/systems_forever.json",
+      "stage3_organized/core/world_dungeons_raids.json",
+      "stage3_organized/core/professions_and_economy.json",
+      "stage3_organized/core/legacy_and_ptr1602.json"
+    ],
+    "class_shards_pattern": "stage3_organized/classes/{warrior|paladin|hunter|rogue|priest|shaman|mage|warlock|druid}.json",
+    "combination_shards_index": "stage3_organized/combinations/index.json (28 Alliance + 28 Horde = 56 shards)",
+    "leveling_shards": [
+      "stage3_organized/leveling/alliance_1_to_60.json",
+      "stage3_organized/leveling/horde_1_to_60.json",
+      "stage3_organized/leveling/xp_curve_and_milestones.json"
+    ],
+    "streamable_catalogs": [
+      "stage3_organized/catalogs/items.jsonl (19,470 items) + items_compact_index.json",
+      "stage3_organized/catalogs/item_sets.json (545 sets)",
+      "stage3_organized/catalogs/spells.jsonl + spells_compact_index.json",
+      "stage3_organized/catalogs/quests.jsonl",
+      "stage3_organized/catalogs/hunter_pets.json (537 pets)",
+      "stage3_organized/catalogs/raid_loot_and_bosses.json"
+    ]
+  },
+  "sqlite_table_counts": {
+    "bis_entries": 53,
+    "classes": 9,
+    "dungeons_raids": 57,
+    "factions": 253,
+    "flight_paths": 101,
+    "hotfixes": 68,
+    "hunter_pets": 537,
+    "item_sets": 545,
+    "items": 19470,
+    "legacy_perks": 57,
+    "level_experience": 123,
+    "metadata": 12,
+    "professions_recipes": 2701,
+    "quests": 6715,
+    "race_class_combos": 56,
+    "races": 10,
+    "racials": 90,
+    "spells": 33189,
+    "systems_forever": 8,
+    "talent_tabs": 27,
+    "talents": 432,
+    "zones": 1421
+  },
+  "sqlite_latency_benchmarks_ms": {
+    "fts_item_search_high_warlord": {
+      "ms": 0.308,
+      "rows_returned": 10
+    },
+    "fts_spell_search_wind_blessed": {
+      "ms": 0.176,
+      "rows_returned": 1
+    },
+    "fts_hotfix_search_black_lotus": {
+      "ms": 0.233,
+      "rows_returned": 2
+    },
+    "combo_lookup_undead_paladin": {
+      "ms": 0.083,
+      "rows_returned": 1
+    },
+    "class_talents_priest": {
+      "ms": 0.788,
+      "rows_returned": 1
+    }
+  },
+  "total_organized_files": 84,
+  "total_organized_bytes": 306196981,
+  "files": [
+    {
+      "rel_path": "core/version_patches_roadmap.json",
+      "bytes": 50913,
+      "sha256": "1e77e45c34f64b1ad1b3c20e989ae1e6d3d43ae5ac5811b90297d4713f5c1863",
+      "notes": "Core version, build history, latest hotfix, and 2026-2027 roadmap"
+    },
+    {
+      "rel_path": "core/factions_races_classes.json",
+      "bytes": 674077,
+      "sha256": "15a5263e119d6ab9f05bd568e2d7061db8723614de455e72b3def675b113c8d0",
+      "notes": "All 10 races (5 Alliance + 5 Horde), live 1.60.1.71542 DB2 racials & stats, 9 classes, 56 combo summary"
+    },
+    {
+      "rel_path": "core/systems_forever.json",
+      "bytes": 178970,
+      "sha256": "d032cd244ec9872ac8d021a2065d8afa41718246e9fa0bc4e7c2a9fc9772f096",
+      "notes": "All verified WoW: Forever core & unique systems through Dec 18, 2026"
+    },
+    {
+      "rel_path": "core/world_dungeons_raids.json",
+      "bytes": 2644139,
+      "sha256": "ccb9313f2f952ff02cee3d0f853498a6aa6501057bc471941b4ff0a7a01e884a",
+      "notes": "Complete lossless world zones, 4 new regions, 9 new dungeons, classic dungeons, 3 raids, 9 BGs, and 101 flight nodes"
+    },
+    {
+      "rel_path": "core/professions_and_economy.json",
+      "bytes": 2665319,
+      "sha256": "cf56ceb8964963e983205c2cb46459b75c8282b83cea4a4d8d90ea1ee9cfa62a",
+      "notes": "All 27 profession skill lines, 2,701 recipes, Dec 11 Alchemy & Dec 17 Herbalism/Cooking updates, and live wow.gg AH overview"
+    },
+    {
+      "rel_path": "core/legacy_and_ptr1602.json",
+      "bytes": 183625,
+      "sha256": "663baac379c08ab76c48edbf0a6b6e4d165e9b6be84c7bc8c78df505865ba9d4",
+      "notes": "Complete Legacy System (DB2 TraitTrees + 26 MetaForge Perks) and PTR 1.60.2 diff (4 LegacyRewards + Freelance Crafting)"
+    },
+    {
+      "rel_path": "classes/warrior.json",
+      "bytes": 4875469,
+      "sha256": "26369670eb057382ca5e2500758347a8a114abc509b2a1b161424ed0e4afb44b",
+      "notes": "Complete lossless Warrior class shard (talents, spells, deep dive, Dec 18 hotfixes, BiS Lv40/60, item sets)"
+    },
+    {
+      "rel_path": "classes/paladin.json",
+      "bytes": 5313420,
+      "sha256": "7f5474c43c2bce6982929d35b7c752b384115cd82e57e11028b731fcfc561761",
+      "notes": "Complete lossless Paladin class shard (talents, spells, deep dive, Dec 18 hotfixes, BiS Lv40/60, item sets)"
+    },
+    {
+      "rel_path": "classes/hunter.json",
+      "bytes": 4713003,
+      "sha256": "5a0396843b39100e8595e26163a065771f8618b4711150afe9a1007f3416010b",
+      "notes": "Complete lossless Hunter class shard (talents, spells, deep dive, Dec 18 hotfixes, BiS Lv40/60, item sets)"
+    },
+    {
+      "rel_path": "classes/rogue.json",
+      "bytes": 4224694,
+      "sha256": "5846284935c5df19ea30060288ff5bfd5f4e15663182782edb6bc218170b970a",
+      "notes": "Complete lossless Rogue class shard (talents, spells, deep dive, Dec 18 hotfixes, BiS Lv40/60, item sets)"
+    },
+    {
+      "rel_path": "classes/priest.json",
+      "bytes": 4804831,
+      "sha256": "a0d257f0c3f5c799d31036eb60b05c6f597ecab73c83d865ad7317f407adc4b0",
+      "notes": "Complete lossless Priest class shard (talents, spells, deep dive, Dec 18 hotfixes, BiS Lv40/60, item sets)"
+    },
+    {
+      "rel_path": "classes/shaman.json",
+      "bytes": 5768760,
+      "sha256": "e38792927bd229b5db23a3ef0ad57b92d1b07490a171ea9e3a5dd0c7179f426d",
+      "notes": "Complete lossless Shaman class shard (talents, spells, deep dive, Dec 18 hotfixes, BiS Lv40/60, item sets)"
+    },
+    {
+      "rel_path": "classes/mage.json",
+      "bytes": 5793396,
+      "sha256": "faa2c6fd37e9d86e2314f58d4128907f79871b329c50003f255d5332e9437088",
+      "notes": "Complete lossless Mage class shard (talents, spells, deep dive, Dec 18 hotfixes, BiS Lv40/60, item sets)"
+    },
+    {
+      "rel_path": "classes/warlock.json",
+      "bytes": 4061693,
+      "sha256": "7c128b1f169d1bf9f146c1cf1517872ac051e7ce480403269dc2ed02b5e51e79",
+      "notes": "Complete lossless Warlock class shard (talents, spells, deep dive, Dec 18 hotfixes, BiS Lv40/60, item sets)"
+    },
+    {
+      "rel_path": "classes/druid.json",
+      "bytes": 6550761,
+      "sha256": "08c3a8030b0382ee7d11254c827203b174ede4f456c5177b2369378131150ec4",
+      "notes": "Complete lossless Druid class shard (talents, spells, deep dive, Dec 18 hotfixes, BiS Lv40/60, item sets)"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_human_warrior.json",
+      "bytes": 10501,
+      "sha256": "72d87f6dae66c1ba8287918fb8961d169dadf9c9dadecaaa1e74d6e191b35af3",
+      "notes": "Lossless combination shard for Alliance Human Warrior"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_human_paladin.json",
+      "bytes": 10401,
+      "sha256": "a3b8ada27d0d3adfd5d3dd5fc920b190ae252e16d3930758425dab45218813a6",
+      "notes": "Lossless combination shard for Alliance Human Paladin"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_human_hunter.json",
+      "bytes": 10347,
+      "sha256": "cf549001ab994dc946920a3a00b99f8bce8ddc28d0608e603a899978b64af6ba",
+      "notes": "Lossless combination shard for Alliance Human Hunter"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_human_rogue.json",
+      "bytes": 10306,
+      "sha256": "f21b1e1c27c5abac8736dd89b5dd7565fa1e21b574b8a0ba6de1e9084182f1bb",
+      "notes": "Lossless combination shard for Alliance Human Rogue"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_human_priest.json",
+      "bytes": 13636,
+      "sha256": "91200effb186ca462aafa1680c88e697aa11a41bd1b0358fbfd3374caec5adfe",
+      "notes": "Lossless combination shard for Alliance Human Priest"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_human_mage.json",
+      "bytes": 10200,
+      "sha256": "baa763e00b1b4ee28c33a1f5bd35c94ab5ba4999c0103e84b89d48ac277432c4",
+      "notes": "Lossless combination shard for Alliance Human Mage"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_human_warlock.json",
+      "bytes": 10144,
+      "sha256": "71897febe4e2439567dc3931b2419db874ae8ac40b40df8ede1e96861d3ee7e7",
+      "notes": "Lossless combination shard for Alliance Human Warlock"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_dwarf_warrior.json",
+      "bytes": 15230,
+      "sha256": "cf8d9127858511cdad2b3aee4ecb532af18d04a079ce7f498177b4ec343b0b72",
+      "notes": "Lossless combination shard for Alliance Dwarf Warrior"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_dwarf_paladin.json",
+      "bytes": 15130,
+      "sha256": "45447f404cc728b1dd128a27a88d12d24adaa4b5b97256dde36f150e73d658fb",
+      "notes": "Lossless combination shard for Alliance Dwarf Paladin"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_dwarf_hunter.json",
+      "bytes": 15071,
+      "sha256": "6d505ca9da5560fc3654c8bfbee73739a9cb5df156ab93d950b2cf66bb61a34e",
+      "notes": "Lossless combination shard for Alliance Dwarf Hunter"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_dwarf_rogue.json",
+      "bytes": 15035,
+      "sha256": "224c878dec3f280203a63bd9e4e10c3bfded6430f94a30d514439e0d59459a9f",
+      "notes": "Lossless combination shard for Alliance Dwarf Rogue"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_dwarf_priest.json",
+      "bytes": 17430,
+      "sha256": "41c2799475f091b58e1ee7882cedccf2a0c2d01f9fb36faf36d351086f4f5999",
+      "notes": "Lossless combination shard for Alliance Dwarf Priest"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_dwarf_shaman.json",
+      "bytes": 15170,
+      "sha256": "f4981c7515f20a024867d03aabb9a1c7e45735284911b2d4f60e27fc0e6a329a",
+      "notes": "Lossless combination shard for Alliance Dwarf Shaman"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_night_elf_warrior.json",
+      "bytes": 12331,
+      "sha256": "14952d30a092e70c547bb8d1513e06456e0dd3367bed000b5e648d1dbe0c44e4",
+      "notes": "Lossless combination shard for Alliance Night Elf Warrior"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_night_elf_hunter.json",
+      "bytes": 12172,
+      "sha256": "879b7979c929862fd0b7c1b50b2744f15ea8dba1a0f52cc4115706085ec07e57",
+      "notes": "Lossless combination shard for Alliance Night Elf Hunter"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_night_elf_rogue.json",
+      "bytes": 12136,
+      "sha256": "cbf9723f02c10f5902dc9ed6a95dd3a7259e5c5e43eda41a59f0363ffb978132",
+      "notes": "Lossless combination shard for Alliance Night Elf Rogue"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_night_elf_priest.json",
+      "bytes": 13948,
+      "sha256": "c713c7964681846ee8898f486bce42c31838aa0e588a12d4e3ae0a4d8f6e3260",
+      "notes": "Lossless combination shard for Alliance Night Elf Priest"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_night_elf_druid.json",
+      "bytes": 12247,
+      "sha256": "9a1011e387a6e758f882dad39787a6bf84b093802cd15a4decc2388e3aa77a02",
+      "notes": "Lossless combination shard for Alliance Night Elf Druid"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_gnome_warrior.json",
+      "bytes": 29637,
+      "sha256": "25f4fad27bd7621e70cadd28d94580e89b48440fc6686ea40b0a7632558c91b5",
+      "notes": "Lossless combination shard for Alliance Gnome Warrior"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_gnome_rogue.json",
+      "bytes": 29442,
+      "sha256": "5b62adce188ac2803fa9907146cf4deec5b7595491d804acb5b0d4f2ce30ba4e",
+      "notes": "Lossless combination shard for Alliance Gnome Rogue"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_gnome_priest.json",
+      "bytes": 31935,
+      "sha256": "2ed4f7284d13bcacb0bc3cf8f69971e7d18e6efb10b7a7e9dd13697aaada5233",
+      "notes": "Lossless combination shard for Alliance Gnome Priest"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_gnome_mage.json",
+      "bytes": 29419,
+      "sha256": "3090014b299dfc6020f2dff79efbb0a325cdbbed5c8637889c84dba825ac3d0a",
+      "notes": "Lossless combination shard for Alliance Gnome Mage"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_gnome_warlock.json",
+      "bytes": 29280,
+      "sha256": "c1d6c693bc6b142fe23b0979588e448260bea08e57629c92196c791a0088d3b2",
+      "notes": "Lossless combination shard for Alliance Gnome Warlock"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_high_order_skyborne_warrior.json",
+      "bytes": 14770,
+      "sha256": "f8ee93b7f09beef83aedb39a23267b77ecee1311fb6fd53a1ab5a6136625008f",
+      "notes": "Lossless combination shard for Alliance High Order Skyborne Warrior"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_high_order_skyborne_hunter.json",
+      "bytes": 14611,
+      "sha256": "a6ce87a37fef17a4a2248250f1df7899f4fac93901292e8eb412b063bf0925e5",
+      "notes": "Lossless combination shard for Alliance High Order Skyborne Hunter"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_high_order_skyborne_rogue.json",
+      "bytes": 14575,
+      "sha256": "fd88daf02fdced61c8f75d5d03471d34cbf84f6189dd684553f0c04b9e38059a",
+      "notes": "Lossless combination shard for Alliance High Order Skyborne Rogue"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_high_order_skyborne_mage.json",
+      "bytes": 14469,
+      "sha256": "a551126e66c440ae4e5e0ccb979557861433dcdb70182e0d22d87f22a82c85a7",
+      "notes": "Lossless combination shard for Alliance High Order Skyborne Mage"
+    },
+    {
+      "rel_path": "combinations/alliance/alliance_high_order_skyborne_druid.json",
+      "bytes": 14686,
+      "sha256": "327deb7ef474984e24e974aecffd0a22c2090ee783f1626769d0231aded58a8c",
+      "notes": "Lossless combination shard for Alliance High Order Skyborne Druid"
+    },
+    {
+      "rel_path": "combinations/horde/horde_orc_warrior.json",
+      "bytes": 16355,
+      "sha256": "88237a816ad8ec8d71d9c73fe7188b862b4560b9126679853eea0be6bfae10e1",
+      "notes": "Lossless combination shard for Horde Orc Warrior"
+    },
+    {
+      "rel_path": "combinations/horde/horde_orc_hunter.json",
+      "bytes": 16257,
+      "sha256": "b9631a5089124b94189b82762bfd532c6e196f584e19c9ff4f82cef49811562b",
+      "notes": "Lossless combination shard for Horde Orc Hunter"
+    },
+    {
+      "rel_path": "combinations/horde/horde_orc_rogue.json",
+      "bytes": 16160,
+      "sha256": "588b339421ce9888e985f62b7c8bbe68d8dc14167a361e496abf312bf0dedef8",
+      "notes": "Lossless combination shard for Horde Orc Rogue"
+    },
+    {
+      "rel_path": "combinations/horde/horde_orc_shaman.json",
+      "bytes": 16292,
+      "sha256": "66b465c489181076c5099273976b81d21be152a15f54fbfc02b6a779da43181f",
+      "notes": "Lossless combination shard for Horde Orc Shaman"
+    },
+    {
+      "rel_path": "combinations/horde/horde_orc_mage.json",
+      "bytes": 16059,
+      "sha256": "234a558743ffbcaedb53764b74c5113209388fa9c906229a72907c53165081ca",
+      "notes": "Lossless combination shard for Horde Orc Mage"
+    },
+    {
+      "rel_path": "combinations/horde/horde_orc_warlock.json",
+      "bytes": 16061,
+      "sha256": "52300509c18311b943dccfcb186814c03b261c6149e451994352332446d366b0",
+      "notes": "Lossless combination shard for Horde Orc Warlock"
+    },
+    {
+      "rel_path": "combinations/horde/horde_undead_warrior.json",
+      "bytes": 13726,
+      "sha256": "22f0a2ce905c5403b9c04c7031c50c087c807addf19765729ab7ba2ac97227b0",
+      "notes": "Lossless combination shard for Horde Undead Warrior"
+    },
+    {
+      "rel_path": "combinations/horde/horde_undead_paladin.json",
+      "bytes": 13630,
+      "sha256": "d7dbd8bd011ec0e8ccbb0f3a58b1a4ed42616e551938718b477e837b80bcfcbf",
+      "notes": "Lossless combination shard for Horde Undead Paladin"
+    },
+    {
+      "rel_path": "combinations/horde/horde_undead_rogue.json",
+      "bytes": 13531,
+      "sha256": "629a4cfeed70d4d6c9270ba7aa7121d1afb504ec3e61009726dc0b967800908d",
+      "notes": "Lossless combination shard for Horde Undead Rogue"
+    },
+    {
+      "rel_path": "combinations/horde/horde_undead_priest.json",
+      "bytes": 17099,
+      "sha256": "cfec72874330fc1e92fd2e26c66dbd6f859b1f030737d8261bc8c4cd786a82fe",
+      "notes": "Lossless combination shard for Horde Undead Priest"
+    },
+    {
+      "rel_path": "combinations/horde/horde_undead_mage.json",
+      "bytes": 13425,
+      "sha256": "80176ccfb34ede4eb90f6b8322ce210b733993199578559168bb2338cc40a3af",
+      "notes": "Lossless combination shard for Horde Undead Mage"
+    },
+    {
+      "rel_path": "combinations/horde/horde_undead_warlock.json",
+      "bytes": 13369,
+      "sha256": "736708ed88cc8f2bf56515a60800151e560260e41cd1ef5240f67f812bb4325c",
+      "notes": "Lossless combination shard for Horde Undead Warlock"
+    },
+    {
+      "rel_path": "combinations/horde/horde_tauren_warrior.json",
+      "bytes": 12256,
+      "sha256": "c916d32f4f36ade44d304c101f3d06863221dfffc2455ed91a52f1652bbf2f6b",
+      "notes": "Lossless combination shard for Horde Tauren Warrior"
+    },
+    {
+      "rel_path": "combinations/horde/horde_tauren_hunter.json",
+      "bytes": 12097,
+      "sha256": "e3749f517687efd7578f5721d159aae6bd368432a3a252fca6021b5faf8d41a5",
+      "notes": "Lossless combination shard for Horde Tauren Hunter"
+    },
+    {
+      "rel_path": "combinations/horde/horde_tauren_shaman.json",
+      "bytes": 12192,
+      "sha256": "f6f3c2e463e72ee5a22d323e07661b866a34dab92c2cc38485caf6fb168010e8",
+      "notes": "Lossless combination shard for Horde Tauren Shaman"
+    },
+    {
+      "rel_path": "combinations/horde/horde_tauren_druid.json",
+      "bytes": 12172,
+      "sha256": "0849fffa64a3f5053e0c3c5d2586248606536e396b9758737ca865237f2882ca",
+      "notes": "Lossless combination shard for Horde Tauren Druid"
+    },
+    {
+      "rel_path": "combinations/horde/horde_troll_warrior.json",
+      "bytes": 12800,
+      "sha256": "9cd4198af32e9ccbcaa3203cbf7223a0abfdd369d7631cd5b3280e23eb1b9d7a",
+      "notes": "Lossless combination shard for Horde Troll Warrior"
+    },
+    {
+      "rel_path": "combinations/horde/horde_troll_hunter.json",
+      "bytes": 12641,
+      "sha256": "424623daaf491c8d340f3f746ffb3d2bdba435d007e9da3871c85948b8b7646d",
+      "notes": "Lossless combination shard for Horde Troll Hunter"
+    },
+    {
+      "rel_path": "combinations/horde/horde_troll_rogue.json",
+      "bytes": 12605,
+      "sha256": "09c17c0976b5ad08e2f53e793f4103526824f67777f5e52d3fe7bd5aa3b28b91",
+      "notes": "Lossless combination shard for Horde Troll Rogue"
+    },
+    {
+      "rel_path": "combinations/horde/horde_troll_priest.json",
+      "bytes": 17618,
+      "sha256": "5aeae397d16b1f56ede456b937bf51a2fab9c017c73eac8888bba0c70621f64f",
+      "notes": "Lossless combination shard for Horde Troll Priest"
+    },
+    {
+      "rel_path": "combinations/horde/horde_troll_shaman.json",
+      "bytes": 12736,
+      "sha256": "733f7e202b0e3aa1abfcb42c36a707356a7696287b022ad3a9cdd2223acaef37",
+      "notes": "Lossless combination shard for Horde Troll Shaman"
+    },
+    {
+      "rel_path": "combinations/horde/horde_troll_mage.json",
+      "bytes": 12499,
+      "sha256": "3decd8bfa165a0b974fa9043b2c313b87e1df083a80d6fdfb35be0f755302764",
+      "notes": "Lossless combination shard for Horde Troll Mage"
+    },
+    {
+      "rel_path": "combinations/horde/horde_troll_warlock.json",
+      "bytes": 12447,
+      "sha256": "fa1bc82940529a0323993612aabeb7d8f4e6a66398925b30fe978c9d8e106176",
+      "notes": "Lossless combination shard for Horde Troll Warlock"
+    },
+    {
+      "rel_path": "combinations/horde/horde_windshaper_skyborne_warrior.json",
+      "bytes": 14899,
+      "sha256": "88300ef7fbfdb2d866c0a67c2ba1b3c7e68b4a07e5bba5f506cf5d31b5264dd8",
+      "notes": "Lossless combination shard for Horde Windshaper Skyborne Warrior"
+    },
+    {
+      "rel_path": "combinations/horde/horde_windshaper_skyborne_hunter.json",
+      "bytes": 14740,
+      "sha256": "17a59b339c7d3880465d99452f62ec536d31fe02ec8ab5a4086111c1b146b475",
+      "notes": "Lossless combination shard for Horde Windshaper Skyborne Hunter"
+    },
+    {
+      "rel_path": "combinations/horde/horde_windshaper_skyborne_rogue.json",
+      "bytes": 14704,
+      "sha256": "b4298e0ef041be57df6046357eb221d8110b2858038dafd6c4199624efd8f4b8",
+      "notes": "Lossless combination shard for Horde Windshaper Skyborne Rogue"
+    },
+    {
+      "rel_path": "combinations/horde/horde_windshaper_skyborne_shaman.json",
+      "bytes": 14835,
+      "sha256": "3229ca4b24cb276be304be94a72b59b072e7ca08b5f1b39f145439f7963c3403",
+      "notes": "Lossless combination shard for Horde Windshaper Skyborne Shaman"
+    },
+    {
+      "rel_path": "combinations/horde/horde_windshaper_skyborne_druid.json",
+      "bytes": 14815,
+      "sha256": "f398396d2fd08cce47330cf82a1affccd51b0f3394394f5ba71fa7d81cb54c7e",
+      "notes": "Lossless combination shard for Horde Windshaper Skyborne Druid"
+    },
+    {
+      "rel_path": "combinations/index.json",
+      "bytes": 46368,
+      "sha256": "6c404c699d16abd398b92199e17b3c4bf9d9ef9edc0cb4d1ee7efd1fed7e3f2b",
+      "notes": "O(1) lookup index of all 56 Alliance & Horde race x class combination shards"
+    },
+    {
+      "rel_path": "leveling/alliance_1_to_60.json",
+      "bytes": 130239,
+      "sha256": "c775dae97ccca58bf42faa7c683fb23afdc696a1b5385bcf37c7329b586ea7a2",
+      "notes": "Complete Alliance 1-60 leveling roadmap (all 5 Alliance races incl. High Order Skyborne) + post-launch wow.gg cross-reference"
+    },
+    {
+      "rel_path": "leveling/horde_1_to_60.json",
+      "bytes": 127604,
+      "sha256": "4f1465a44326a5c5968c5d67da60b010be33d085fca19904b3fea713ff9e2de7",
+      "notes": "Complete Horde 1-60 leveling roadmap (all 5 Horde races incl. Windshaper Skyborne) + post-launch wow.gg cross-reference"
+    },
+    {
+      "rel_path": "leveling/xp_curve_and_milestones.json",
+      "bytes": 118351,
+      "sha256": "de9a3913fe7ffc3655b60c05989bbe4788de19096b3125275b1383558cf05900",
+      "notes": "Exact 1-60 DB2 XP curve, QuestXP, Mount/Dual Spec gold milestones, Cozy Sleeping Bag, and Darkmoon Faire"
+    },
+    {
+      "rel_path": "catalogs/items.jsonl",
+      "bytes": 60322133,
+      "sha256": "ac4b5cc9d2c3a023dda2ba94d32b421e172746c2be892e826f6bd6b9ab9b900b",
+      "notes": "All 19470 live 1.60.1.71542 items (100% lossless full DB2 columns)"
+    },
+    {
+      "rel_path": "catalogs/items_compact_index.json",
+      "bytes": 3881043,
+      "sha256": "d00c7d48d84e5c7a3213ca5ceaade38b73f0645577fc39dfdf76ed99ae60ae6d",
+      "notes": "Compact O(1) lookup index for all 19,470 live 1.60.1.71542 items"
+    },
+    {
+      "rel_path": "catalogs/item_sets.json",
+      "bytes": 2984638,
+      "sha256": "7e732f34fa19fa759f3b51c546d89c3e5f55259fd729625bae3713c05b998252",
+      "notes": "All 545 live 1.60.1.71542 ItemSets with resolved pieces and set bonus spells"
+    },
+    {
+      "rel_path": "catalogs/spells.jsonl",
+      "bytes": 14512578,
+      "sha256": "28dec09ccc9bbcfa8ad80d8cd965709f88a4edb92530c41e81e748082a6a0970",
+      "notes": "All 33189 live 1.60.1.71542 spells (100% lossless)"
+    },
+    {
+      "rel_path": "catalogs/spells_compact_index.json",
+      "bytes": 3946010,
+      "sha256": "9482c56224261579395afb8d72a96c3591601b482ea53c3d64e2d33fd3971832",
+      "notes": "Compact lookup index for all 33189 live 1.60.1.71542 spells"
+    },
+    {
+      "rel_path": "catalogs/quests.jsonl",
+      "bytes": 848108,
+      "sha256": "f45caca40d01d5bd5624707d2db8c6648de16431bc5ab6cdc67410325ada59ea",
+      "notes": "All 6715 live 1.60.1.71542 QuestV2 records with QuestLine linkage"
+    },
+    {
+      "rel_path": "catalogs/hunter_pets.json",
+      "bytes": 253163,
+      "sha256": "c571fbdac35c8909763fb15808827e66cd06349d9fe3e120d5f7e271a6823cf1",
+      "notes": "All DB2 CreatureFamilies + all 537 MetaForge tameable Hunter pets"
+    },
+    {
+      "rel_path": "catalogs/raid_loot_and_bosses.json",
+      "bytes": 8028645,
+      "sha256": "79a251eabf856cae4430ffbe64fc2cfc24981d889c3c08645ab7173257954557",
+      "notes": "Complete Barrow Deeps, Hyjal Summit, and Onyxia's Lair boss guides and loot tables"
+    },
+    {
+      "rel_path": "wow_forever.sqlite",
+      "bytes": 157642752,
+      "sha256": "ea479d9ad8e47b87373e86f1eb0c22ba721dcf56cdf0e3acce90eeba72ce7552",
+      "notes": "Indexed SQLite 3 database with FTS5 full-text search containing all lossless verified WoW: Forever 1.60.1.71542 datasets"
+    }
+  ]
+}

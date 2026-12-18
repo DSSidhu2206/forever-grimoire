@@ -1,0 +1,429 @@
+{
+  "_meta": {
+    "verified_at": "2026-12-18T15:54:35+05:30",
+    "verified_at_utc": "2026-12-18T10:24:35Z",
+    "collected_at": "2026-12-18T15:54:32+05:30",
+    "collected_at_utc": "2026-12-18T10:24:32Z",
+    "game_version_live": "1.60.1.71542",
+    "game_version_ptr": "1.60.2.71347",
+    "lossless": true,
+    "sources": [
+      "stage2_raw/live_meta_and_systems/classes_and_combos/all_56_race_class_combinations.json"
+    ],
+    "verification_status": "verified"
+  },
+  "combo_id": "horde_undead_mage",
+  "char_base_info_id": 30,
+  "faction": "Horde",
+  "race_id": 5,
+  "race_name": "Undead",
+  "class_id": 8,
+  "class_name": "Mage",
+  "is_new_in_forever": false,
+  "new_in_forever_category": "classic_combo",
+  "starting_zone": {
+    "starting_subzone": {
+      "AreaID": 154,
+      "name": "Deathknell"
+    },
+    "starting_zone": {
+      "AreaID": 85,
+      "name": "Tirisfal Glades",
+      "level_range": "1-10"
+    },
+    "capital_city": {
+      "AreaID": 1497,
+      "name": "Undercity"
+    },
+    "transition_to_10_20": "Brill -> Silverpine Forest (10-20) or Zeppelin outside Undercity to Orgrimmar -> The Barrens (10-25)."
+  },
+  "base_stats": {
+    "race_stat_db2_row": {
+      "ID": "5",
+      "ChrRacesID": "5",
+      "Field_1_60_1_69876_002": "0"
+    },
+    "starting_attributes_exposed_in_client_racestat_db2": false,
+    "note": "Live 1.60.1.71542 RaceStat.csv sets Field_1_60_1_69876_002='0' for all races; per-race base Str/Agi/Sta/Int/Spi are not exposed in client CSVs and are not fabricated.",
+    "player_expected_stat_level_1": {
+      "base_mana": 100,
+      "hp_per_stamina": 15.0,
+      "crit_per_agility": 0.00089999998,
+      "spell_crit_per_intellect": 0.00191999995
+    },
+    "player_expected_stat_level_60": {
+      "base_mana": 1213,
+      "hp_per_stamina": 15.0,
+      "crit_per_agility": 0.00051400001,
+      "spell_crit_per_intellect": 0.000168
+    }
+  },
+  "racials": [
+    {
+      "chr_race_racial_ability_id": 686,
+      "order": 0,
+      "ui_name": "Undead - Active - Will of the Forsaken",
+      "ability_name": "Will of the Forsaken",
+      "ui_description": "Instantly removes all Charm, Fear, and Sleep effects.",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Will of the Forsaken:|r Removes Charm, Fear, and Sleep",
+      "icon_file_data_id": 136187,
+      "db2_spells": [
+        {
+          "spell_id": 7744,
+          "name": "Will of the Forsaken",
+          "name_subtext": "Racial",
+          "description_lang": "Instantly removes all Charm, Fear and Sleep effects.",
+          "aura_description_lang": "",
+          "cooldowns": {
+            "recovery_time_ms": 120000,
+            "category_recovery_time_ms": 0,
+            "start_recovery_time_ms": 1500
+          },
+          "duration": {
+            "duration_index": 407,
+            "duration_ms": 100,
+            "duration_per_level_ms": 0,
+            "max_duration_ms": 100
+          },
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 685933,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 77,
+              "base_points_f": 1.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 1,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 685934,
+              "effect_index": 1,
+              "effect": 6,
+              "effect_aura": 77,
+              "base_points_f": 1.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 5,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 685935,
+              "effect_index": 2,
+              "effect": 6,
+              "effect_aura": 77,
+              "base_points_f": 1.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 10,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 687,
+      "order": 1,
+      "ui_name": "Undead - Active - Cannibalize",
+      "ability_name": "Cannibalize",
+      "ui_description": "Consume a Humanoid or Undead corpse to regenerate 35% of Health and Mana over 10 sec",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Cannibalize:|r Consume corpses to regenerate 35% Health and Mana over time",
+      "icon_file_data_id": 132278,
+      "db2_spells": [
+        {
+          "spell_id": 20577,
+          "name": "Cannibalize",
+          "name_subtext": "Racial",
+          "description_lang": "When activated, regenerates $20578s1% of total Health and $20578s2% of total Mana every $20578t1 sec for $20578d. Only works on Humanoid or Undead corpses within $a1 yds. Any movement, action, or damage taken while Cannibalizing will cancel the effect.",
+          "aura_description_lang": "",
+          "cooldowns": {
+            "recovery_time_ms": 120000,
+            "category_recovery_time_ms": 0,
+            "start_recovery_time_ms": 1500
+          },
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 12,
+            "name": "Interact Range",
+            "short_name": "Interact",
+            "range_min_0": 0.0,
+            "range_max_0": 5.0
+          },
+          "effects": [
+            {
+              "id": 697477,
+              "effect_index": 0,
+              "effect": 3,
+              "effect_aura": 0,
+              "base_points_f": 0.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": {
+                "id": 8,
+                "radius": 5.0,
+                "max": 5.0
+              },
+              "radius_1": {
+                "id": 8,
+                "radius": 5.0,
+                "max": 5.0
+              },
+              "implicit_target_0": 0,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 688,
+      "order": 2,
+      "ui_name": "Undead - Passive - Underwater Breathing",
+      "ability_name": "Underwater Breathing",
+      "ui_description": "Underwater Breath lasts 300% longer",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Underwater Breathing (Passive):|r Breathe 300% longer underwater",
+      "icon_file_data_id": 136148,
+      "db2_spells": [
+        {
+          "spell_id": 5227,
+          "name": "Underwater Breathing",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Underwater breath lasts $s1% longer than normal.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 683582,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 155,
+              "base_points_f": 300.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 689,
+      "order": 3,
+      "ui_name": "Undead - Passive - Touch of the Grave",
+      "ability_name": "Touch of the Grave",
+      "ui_description": "Your attacks sometimes drain Health from the target",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Touch of the Grave (Passive):|r Sometimes drain health with your attacks",
+      "icon_file_data_id": 136157,
+      "db2_spells": [
+        {
+          "spell_id": 1260189,
+          "name": "Touch of the Grave",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Your spells and attacks have a $h% chance to drain Health from the target, dealing up to $s1% and restoring ${$s1*1.25}% of your maximum Health.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 1269533,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 4,
+              "base_points_f": 4.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        },
+        {
+          "spell_id": 1260201,
+          "name": "Touch of the Grave",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Your spells and attacks have a $h% chance to drain Health from the target, dealing up to $s1% and restoring ${$s1*1.25}% of your maximum Health.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 1269551,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 4,
+              "base_points_f": 4.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "priest_racial_spells": [],
+  "weapon_and_armor_proficiencies": {
+    "armor": [
+      "Cloth"
+    ],
+    "weapons": [
+      "Daggers",
+      "Defense",
+      "Staves",
+      "Swords",
+      "Unarmed",
+      "Wands"
+    ]
+  },
+  "class_talent_trees": [
+    {
+      "talent_tab_id": 81,
+      "name": "Arcane",
+      "order_index": 0,
+      "talents_count": 16
+    },
+    {
+      "talent_tab_id": 41,
+      "name": "Fire",
+      "order_index": 1,
+      "talents_count": 16
+    },
+    {
+      "talent_tab_id": 61,
+      "name": "Frost",
+      "order_index": 2,
+      "talents_count": 17
+    }
+  ],
+  "available_specs": [
+    "Arcane",
+    "Fire",
+    "Frost"
+  ],
+  "bis_spec_slugs": [
+    "mage",
+    "mage/arcane",
+    "mage/fire"
+  ],
+  "bi_s_spec_slugs": [
+    "mage",
+    "mage/arcane",
+    "mage/fire"
+  ],
+  "bis_spec_slugs_level_40": [
+    "mage",
+    "mage/arcane",
+    "mage/fire"
+  ],
+  "verified_synergy_notes": "Will of the Forsaken (remove Charm/Fear/Sleep), Cannibalize (35% Health & Mana over 10s), Touch of the Grave (attack/spell life drain proc), Underwater Breathing (+300%).",
+  "linked_shards": {
+    "class_shard": "stage3_organized/classes/mage.json",
+    "leveling_shard": "stage3_organized/leveling/horde_1_to_60.json",
+    "racials_core_shard": "stage3_organized/core/factions_races_classes.json"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "verified_at": "2026-12-18T15:54:38+05:30",
+  "verified_at_utc": "2026-12-18T10:24:38Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 master index + lossless parity & SQLite FTS5 benchmark audit",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "INDEX.json",
+  "bytes": 25337,
+  "sha256": "3a047906751c37da0fa514d831a874b287fbbddf9d4cfbe4ab2129bc5b795bda",
+  "sources": [
+    "stage1_essentials/",
+    "stage2_raw/"
+  ]
+}

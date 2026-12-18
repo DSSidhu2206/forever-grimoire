@@ -1,0 +1,351 @@
+{
+  "_meta": {
+    "verified_at": "2026-12-18T15:54:35+05:30",
+    "verified_at_utc": "2026-12-18T10:24:35Z",
+    "collected_at": "2026-12-18T15:54:32+05:30",
+    "collected_at_utc": "2026-12-18T10:24:32Z",
+    "game_version_live": "1.60.1.71542",
+    "game_version_ptr": "1.60.2.71347",
+    "lossless": true,
+    "sources": [
+      "stage2_raw/live_meta_and_systems/classes_and_combos/all_56_race_class_combinations.json"
+    ],
+    "verification_status": "verified"
+  },
+  "combo_id": "alliance_human_paladin",
+  "char_base_info_id": 2,
+  "faction": "Alliance",
+  "race_id": 1,
+  "race_name": "Human",
+  "class_id": 2,
+  "class_name": "Paladin",
+  "is_new_in_forever": false,
+  "new_in_forever_category": "classic_combo",
+  "starting_zone": {
+    "starting_subzone": {
+      "AreaID": 9,
+      "name": "Northshire Valley"
+    },
+    "starting_zone": {
+      "AreaID": 12,
+      "name": "Elwynn Forest",
+      "level_range": "1-10"
+    },
+    "capital_city": {
+      "AreaID": 1519,
+      "name": "Stormwind City"
+    },
+    "transition_to_10_20": "Goldshire -> Westfall (10-20) or Redridge Mountains (15-25) / Loch Modan (10-20) via Deeprun Tram."
+  },
+  "base_stats": {
+    "race_stat_db2_row": {
+      "ID": "1",
+      "ChrRacesID": "1",
+      "Field_1_60_1_69876_002": "0"
+    },
+    "starting_attributes_exposed_in_client_racestat_db2": false,
+    "note": "Live 1.60.1.71542 RaceStat.csv sets Field_1_60_1_69876_002='0' for all races; per-race base Str/Agi/Sta/Int/Spi are not exposed in client CSVs and are not fabricated.",
+    "player_expected_stat_level_1": {
+      "base_mana": 60,
+      "hp_per_stamina": 15.0,
+      "crit_per_agility": 0.00215000007,
+      "spell_crit_per_intellect": 0.00075000001
+    },
+    "player_expected_stat_level_60": {
+      "base_mana": 1512,
+      "hp_per_stamina": 15.0,
+      "crit_per_agility": 0.00050600001,
+      "spell_crit_per_intellect": 0.00016700001
+    }
+  },
+  "racials": [
+    {
+      "chr_race_racial_ability_id": 662,
+      "order": 0,
+      "ui_name": "Human - Active - Will to Survive",
+      "ability_name": "Will to Survive",
+      "ui_description": "Instantly removes all Stun effects.",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Will to Survive:|r Remove Stuns",
+      "icon_file_data_id": 136129,
+      "db2_spells": [
+        {
+          "spell_id": 1259718,
+          "name": "Will to Survive",
+          "name_subtext": "Racial",
+          "description_lang": "Instantly removes all Stun effects.",
+          "aura_description_lang": "",
+          "cooldowns": {
+            "recovery_time_ms": 180000,
+            "category_recovery_time_ms": 0,
+            "start_recovery_time_ms": 1500
+          },
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 1268913,
+              "effect_index": 0,
+              "effect": 108,
+              "effect_aura": 0,
+              "base_points_f": 99.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 12,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 663,
+      "order": 1,
+      "ui_name": "Human - Active - Perception",
+      "ability_name": "Perception",
+      "ui_description": "Improves detection of Stealthed enemies",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Perception:|r Detect Stealthed enemies for 20 sec",
+      "icon_file_data_id": 136090,
+      "db2_spells": [
+        {
+          "spell_id": 20600,
+          "name": "Perception",
+          "name_subtext": "Racial",
+          "description_lang": "Dramatically increases stealth detection for $d.",
+          "aura_description_lang": "Stealth detection dramatically increased.",
+          "cooldowns": {
+            "recovery_time_ms": 180000,
+            "category_recovery_time_ms": 0,
+            "start_recovery_time_ms": 1500
+          },
+          "duration": {
+            "duration_index": 18,
+            "duration_ms": 20000,
+            "duration_per_level_ms": 0,
+            "max_duration_ms": 20000
+          },
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 698043,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 17,
+              "base_points_f": 50.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 664,
+      "order": 2,
+      "ui_name": "Human - Passive - Ruthless",
+      "ability_name": "Ruthless",
+      "ui_description": "Increases critical chance by 1%",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Ruthless (Passive):|r Increases spell and attack critical chance by 1%",
+      "icon_file_data_id": 132292,
+      "db2_spells": [
+        {
+          "spell_id": 20597,
+          "name": "Ruthless",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Increases your critical strike chance with all spells and attacks by $s1%.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 697219,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 290,
+              "base_points_f": 1.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 665,
+      "order": 3,
+      "ui_name": "Human - Passive - The Human Spirit",
+      "ability_name": "The Human Spirit",
+      "ui_description": "Increases Spirit by 10%",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:The Human Spirit (Passive):|r 10% increased Spirit",
+      "icon_file_data_id": 132874,
+      "db2_spells": [
+        {
+          "spell_id": 20598,
+          "name": "The Human Spirit",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Spirit increased by $s1%.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 698126,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 137,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 4,
+              "misc_value_1": 16,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "priest_racial_spells": [],
+  "weapon_and_armor_proficiencies": {
+    "armor": [
+      "Plate Mail",
+      "Mail",
+      "Leather",
+      "Cloth",
+      "Shield"
+    ],
+    "weapons": [
+      "Axes",
+      "Defense",
+      "Maces",
+      "Polearms",
+      "Swords",
+      "Two-Handed Axes",
+      "Two-Handed Maces",
+      "Two-Handed Swords",
+      "Unarmed"
+    ]
+  },
+  "class_talent_trees": [
+    {
+      "talent_tab_id": 382,
+      "name": "Holy",
+      "order_index": 0,
+      "talents_count": 14
+    },
+    {
+      "talent_tab_id": 383,
+      "name": "Protection",
+      "order_index": 1,
+      "talents_count": 15
+    },
+    {
+      "talent_tab_id": 381,
+      "name": "Retribution",
+      "order_index": 2,
+      "talents_count": 15
+    }
+  ],
+  "available_specs": [
+    "Holy",
+    "Protection",
+    "Retribution"
+  ],
+  "bis_spec_slugs": [
+    "paladin",
+    "paladin/holy",
+    "paladin/tank"
+  ],
+  "bi_s_spec_slugs": [
+    "paladin",
+    "paladin/holy",
+    "paladin/tank"
+  ],
+  "bis_spec_slugs_level_40": [
+    "paladin",
+    "paladin/holy",
+    "paladin/tank"
+  ],
+  "verified_synergy_notes": "Will to Survive (stun removal), Perception (stealth detection), Ruthless (+1% spell & attack crit), The Human Spirit (+10% Spirit).",
+  "linked_shards": {
+    "class_shard": "stage3_organized/classes/paladin.json",
+    "leveling_shard": "stage3_organized/leveling/alliance_1_to_60.json",
+    "racials_core_shard": "stage3_organized/core/factions_races_classes.json"
+  }
+}

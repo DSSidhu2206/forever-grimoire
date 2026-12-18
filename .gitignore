@@ -3,9 +3,8 @@ forever-grimoire/target/
 **/target/
 *.pdb
 
-# Heavy reproducible raw & intermediate archival caches (compiled into forever-grimoire/data/grimoire.db at 20.56 MB)
+# Heavy raw upstream archival cache (superseded by lossless stage3_organized/ + forever-grimoire/data/grimoire.db)
 stage2_raw/
-stage3_organized/
 
 # Local user runtime state & temporary logs
 user_state.json

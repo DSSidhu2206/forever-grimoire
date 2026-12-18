@@ -1,0 +1,18 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "hunter.json",
+  "rel_path": "classes/hunter.json",
+  "bytes": 4713003,
+  "sha256": "5a0396843b39100e8595e26163a065771f8618b4711150afe9a1007f3416010b",
+  "sources": [
+    "stage2_raw/live_meta_and_systems/classes_and_combos/hunter.json"
+  ],
+  "notes": "Complete lossless Hunter class shard (talents, spells, deep dive, Dec 18 hotfixes, BiS Lv40/60, item sets)"
+}

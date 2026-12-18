@@ -1,0 +1,20 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "items.jsonl",
+  "rel_path": "catalogs/items.jsonl",
+  "bytes": 60322133,
+  "sha256": "ac4b5cc9d2c3a023dda2ba94d32b421e172746c2be892e826f6bd6b9ab9b900b",
+  "sources": [
+    "stage2_raw/db2_live_1.60.1.71542/world_items_quests/ItemSparse.csv",
+    "stage2_raw/db2_live_1.60.1.71542/world_items_quests/Item.csv"
+  ],
+  "notes": "All 19470 live 1.60.1.71542 items (100% lossless full DB2 columns)",
+  "record_count": 19470
+}

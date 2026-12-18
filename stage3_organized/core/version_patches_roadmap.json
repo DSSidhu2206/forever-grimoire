@@ -1,0 +1,1089 @@
+{
+  "_meta": {
+    "verified_at": "2026-12-18T15:54:35+05:30",
+    "verified_at_utc": "2026-12-18T10:24:35Z",
+    "collected_at": "2026-12-18T15:54:32+05:30",
+    "collected_at_utc": "2026-12-18T10:24:32Z",
+    "game_version_live": "1.60.1.71542",
+    "game_version_ptr": "1.60.2.71347",
+    "lossless": true,
+    "sources": [
+      "stage1_essentials/essentials.json",
+      "stage1_essentials/builds_history.json",
+      "stage1_essentials/official_hotfixes_full.json",
+      "stage1_essentials/roadmap_2026_2027.json"
+    ],
+    "verification_status": "verified"
+  },
+  "essentials": {
+    "_meta": {
+      "verified_at": "2026-12-18T15:29:15+05:30",
+      "verified_at_utc": "2026-12-18T09:59:15Z",
+      "collected_at": "2026-12-18T15:29:15+05:30",
+      "collected_at_utc": "2026-12-18T09:59:15Z",
+      "verification_status": "verified",
+      "verification_method": "Verified every build, timestamp, race/class combination, hotfix entry, and roadmap milestone against live Blizzard DB2 1.60.1.71542 and verbatim Blizzard US Forum blue posts",
+      "stage": "Stage 1 — Essentials"
+    },
+    "game": {
+      "title": "World of Warcraft: Forever",
+      "launch_date": "2026-11-04",
+      "level_cap": 60,
+      "architecture": "Realmless regional rulesets (Normal/PvE, PvP, RP, RP-PvP; Hardcore launching 2027-02-04)",
+      "live_product_code": "wowf",
+      "live_patch": "1.60.1",
+      "live_build": "1.60.1.71542",
+      "live_interface_version": 16001,
+      "live_build_published_utc": "2026-12-18T00:58:07Z",
+      "live_build_config": "8974db196b2e67b4609f41ce1a88f552",
+      "total_live_builds_tracked": 22,
+      "ptr_product_code": "wow_classic_beta",
+      "ptr_patch": "1.60.2",
+      "ptr_build": "1.60.2.71347",
+      "ptr_interface_version": 16002,
+      "ptr_build_published_utc": "2026-12-15T23:41:05Z",
+      "ptr_build_config": "98ba3fcec234f806d9f5cf631c85dd4f",
+      "ptr_new_db2_tables": [
+        "CreatureDisplayInfoAltVariant",
+        "LegacyReward"
+      ],
+      "latest_official_hotfix_post_utc": "2026-12-18T01:04:17.609Z",
+      "latest_official_hotfix_date_label": "December 17, 2026 (posted 2026-12-18T01:04:17Z)"
+    },
+    "playable_roster_verified_from_1601_71542_db2": {
+      "factions": [
+        "Alliance",
+        "Horde"
+      ],
+      "total_playable_races": 10,
+      "total_playable_classes": 9,
+      "total_race_class_combinations": 56,
+      "alliance_combinations_count": 28,
+      "horde_combinations_count": 28,
+      "alliance_races": {
+        "Human": [
+          "Warrior",
+          "Paladin",
+          "Hunter",
+          "Rogue",
+          "Priest",
+          "Mage",
+          "Warlock"
+        ],
+        "Dwarf": [
+          "Warrior",
+          "Paladin",
+          "Hunter",
+          "Rogue",
+          "Priest",
+          "Shaman"
+        ],
+        "Night Elf": [
+          "Warrior",
+          "Hunter",
+          "Rogue",
+          "Priest",
+          "Druid"
+        ],
+        "Gnome": [
+          "Warrior",
+          "Rogue",
+          "Priest",
+          "Mage",
+          "Warlock"
+        ],
+        "High Order Skyborne": [
+          "Warrior",
+          "Hunter",
+          "Rogue",
+          "Mage",
+          "Druid"
+        ]
+      },
+      "horde_races": {
+        "Orc": [
+          "Warrior",
+          "Hunter",
+          "Rogue",
+          "Shaman",
+          "Mage",
+          "Warlock"
+        ],
+        "Undead": [
+          "Warrior",
+          "Paladin",
+          "Rogue",
+          "Priest",
+          "Mage",
+          "Warlock"
+        ],
+        "Tauren": [
+          "Warrior",
+          "Hunter",
+          "Shaman",
+          "Druid"
+        ],
+        "Troll": [
+          "Warrior",
+          "Hunter",
+          "Rogue",
+          "Priest",
+          "Shaman",
+          "Mage",
+          "Warlock"
+        ],
+        "Windshaper Skyborne": [
+          "Warrior",
+          "Hunter",
+          "Rogue",
+          "Shaman",
+          "Druid"
+        ]
+      },
+      "new_forever_classic_race_class_additions": [
+        "Human Hunter",
+        "Dwarf Shaman",
+        "Gnome Priest",
+        "Undead Paladin",
+        "Orc Mage",
+        "Troll Warlock"
+      ],
+      "new_forever_playable_race": {
+        "name": "Skyborne",
+        "alliance_variant": "High Order Skyborne (RaceID 95, FactionID 3629) — Warrior, Hunter, Rogue, Mage, Druid",
+        "horde_variant": "Windshaper Skyborne (RaceID 96, FactionID 3628) — Warrior, Hunter, Rogue, Shaman, Druid"
+      }
+    },
+    "major_post_launch_updates_summary_nov4_to_dec18_2026": [
+      "Nov 8 & Nov 14, 2026: Dungeon enemy XP increased; player-level dungeon XP adjustments (Topics 2406595, 2416343).",
+      "Nov 10, 2026: Class tuning wave 1 (Topic 2404092) + PvP faction balance lock tightened toward ~50/50 active regional split (Topic 2408781).",
+      "Nov 25, 2026: Balance Druid adjustments (Topic 2429007) & Alterac Valley adjustments (Topic 2429074).",
+      "Dec 1, 2026: Global Stamina/Health overhaul — Stamina grants 15 HP/pt above 20 (was 10); food/bandages/healing potions +25%, drinks +25%; outdoor enemy damage +20%, Lv50+ dungeon enemy damage +10%.",
+      "Dec 4 & Dec 7, 2026: Major Level 60 Class Tuning wave (Topic 2438971 — Druid tanking/threat, Hunter burst/pet/Mark/Trueshot/Lone Wolf/Volley nerfs, Paladin Righteous Fury 80% threat & Seal of Fury adjustments, etc.).",
+      "Dec 8, 2026: Pet HP/scaling +25% & auto-attack bugfix -20% (Hunter/Warlock), Mend Pet/Health Funnel +25%, consumables/absorbs +25%, Craftsman's Writs converted from daily to one-time quests with boosted rep/gold.",
+      "Dec 9, 2026: Phase 1 Raids unlocked — The Barrow Deeps (10-man), Hyjal Summit (20-man), Onyxia's Lair (40-man) (Topic 2437911).",
+      "Dec 10, 2026: Raid Adjustments Wave 1 across Barrow Deeps & Hyjal Summit (Topic 2446356).",
+      "Dec 11, 2026: Raid Consumables overhaul — 30m stat elixirs doubled to 1 hour, Firewater to 30m, major Flask & Elixir reagent reductions (Topic 2447585); Soulforge Armor Paladin tank set shifted to Spell Power.",
+      "Dec 14, 2026: Raid Items Update across majority of Barrow Deeps & Hyjal Summit drops (Topic 2447823).",
+      "Dec 15, 2026: Class Tuning Wave 3 (Topic 2447984 — Holy Paladin, Disc/Holy Priest, Resto Shaman healing buffs; Arms/Fury/Prot Warrior buffs) + PvP Gear iLvl upgrade (Topic 2450860 — Epic PvP armor iLvl 68, chests/legs iLvl 70, R14 weapons iLvl 68 shifted toward Stamina).",
+      "Dec 15–16, 2026: Patch 1.60.2 PTR launched (build 1.60.2.71347) with Hardcore playtesting & Skyborne SD models (Topics 2452142, 2453136).",
+      "Dec 16, 2026: Additional Raid Adjustments Wave 2 across Barrow Deeps & Hyjal Summit (Topic 2452302; optional secret boss Umbrinoth untouched); non-encounter enemy HP -15% / melee dmg -10%.",
+      "Dec 17, 2026 (posted Dec 18 01:04 UTC) + Live Build 1.60.1.71542 (Dec 18 00:58 UTC): Herbalism yield doubled (+100%), 1-3% bonus Black Lotus from high-level herbs (incl. Demonsage & Marefoil), mana potion drop rate doubled; Camp Chair aura-stacking fix; Arcane Mage & Warlock Rain of Fire fixes; Barrow Deeps ghost teleport & Legacy credit fix; Hyjal Summit boss resets & Nythus revert & Wild King 40% typo clarification; Winter Veil hats Cosmetic; Venomhide Ravasaur riding/cast-time fix; BoP removed from 8 Cooking recipes & Enchant Bracer - Agility."
+    ],
+    "hotfix_thread_2403040_index": [
+      {
+        "post_number": 1,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-11-06T02:34:10.279Z",
+        "header_line": "## Hotfixes",
+        "char_length": 95771
+      },
+      {
+        "post_number": 2,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-11-06T02:34:14.080Z",
+        "header_line": "",
+        "char_length": 0
+      },
+      {
+        "post_number": 3,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-11-06T02:34:19.709Z",
+        "header_line": "",
+        "char_length": 0
+      },
+      {
+        "post_number": 4,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-11-07T01:07:59.018Z",
+        "header_line": "November 6, 2026",
+        "char_length": 4170
+      },
+      {
+        "post_number": 5,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-11-10T04:23:46.156Z",
+        "header_line": "November 9, 2026",
+        "char_length": 6533
+      },
+      {
+        "post_number": 6,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-11-11T03:27:33.720Z",
+        "header_line": "November 10, 2026",
+        "char_length": 9648
+      },
+      {
+        "post_number": 7,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-11-12T00:48:41.201Z",
+        "header_line": "We’ve temporarily removed Auction House changes from yesterday’s update, as they will go live with scheduled weekly maintenance on November 17. They will appear again in the hotfixes update thereafter.",
+        "char_length": 201
+      },
+      {
+        "post_number": 8,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-11-12T00:48:47.076Z",
+        "header_line": "November 11, 2026",
+        "char_length": 2516
+      },
+      {
+        "post_number": 9,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-11-12T19:10:52.697Z",
+        "header_line": "Please note:",
+        "char_length": 1114
+      },
+      {
+        "post_number": 10,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-11-14T01:54:07.244Z",
+        "header_line": "November 13, 2026",
+        "char_length": 6048
+      },
+      {
+        "post_number": 11,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-11-17T02:17:43.460Z",
+        "header_line": "November 16, 2026",
+        "char_length": 3430
+      },
+      {
+        "post_number": 12,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-11-18T03:24:08.117Z",
+        "header_line": "November 17, 2026",
+        "char_length": 4426
+      },
+      {
+        "post_number": 13,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-11-20T04:00:55.888Z",
+        "header_line": "November 19, 2026",
+        "char_length": 1739
+      },
+      {
+        "post_number": 14,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-11-21T00:18:29.701Z",
+        "header_line": "November 20, 2026",
+        "char_length": 1539
+      },
+      {
+        "post_number": 15,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-11-24T02:06:52.713Z",
+        "header_line": "November 23, 2026",
+        "char_length": 2527
+      },
+      {
+        "post_number": 16,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-11-25T23:25:08.237Z",
+        "header_line": "November 25, 2026",
+        "char_length": 8333
+      },
+      {
+        "post_number": 17,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-12-01T21:58:48.088Z",
+        "header_line": "December 1, 2026",
+        "char_length": 6601
+      },
+      {
+        "post_number": 18,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-12-04T00:06:30.650Z",
+        "header_line": "December 3, 2026",
+        "char_length": 1570
+      },
+      {
+        "post_number": 19,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-12-05T02:13:31.925Z",
+        "header_line": "December 4, 2026",
+        "char_length": 1094
+      },
+      {
+        "post_number": 20,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-12-08T01:19:46.047Z",
+        "header_line": "December 7, 2026",
+        "char_length": 4606
+      },
+      {
+        "post_number": 21,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-12-09T01:09:16.081Z",
+        "header_line": "December 8, 2026",
+        "char_length": 7730
+      },
+      {
+        "post_number": 22,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-12-09T21:48:47.393Z",
+        "header_line": "December 9, 2026",
+        "char_length": 2273
+      },
+      {
+        "post_number": 23,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-12-11T02:13:30.575Z",
+        "header_line": "December 10, 2026",
+        "char_length": 4803
+      },
+      {
+        "post_number": 24,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-12-12T01:07:21.021Z",
+        "header_line": "December 11, 2026",
+        "char_length": 4870
+      },
+      {
+        "post_number": 25,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-12-15T01:09:30.465Z",
+        "header_line": "December 14, 2026",
+        "char_length": 1957
+      },
+      {
+        "post_number": 26,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-12-15T21:50:23.043Z",
+        "header_line": "December 15, 2026",
+        "char_length": 5181
+      },
+      {
+        "post_number": 27,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-12-17T01:45:41.221Z",
+        "header_line": "December 16, 2026",
+        "char_length": 10946
+      },
+      {
+        "post_number": 28,
+        "username": "Kaivax",
+        "posted_at_utc": "2026-12-18T01:04:17.609Z",
+        "header_line": "December 17, 2026",
+        "char_length": 3881
+      }
+    ],
+    "next_planned_updates_summary": {
+      "patch_1_60_2_ptr": "Active on PTR (1.60.2.71347) — Hardcore ruleset, Skyborne SD models, LegacyReward DB2",
+      "hardcore_launch": "2027-02-04 15:00 PST / 23:00 GMT (2027-02-05 04:30 IST)",
+      "january_2027_podcast": "Developer deep dive on raid tuning philosophy, future content, and consumables paradigm",
+      "spring_2027": "2 new raids (10m & 20m), 2 new dungeons, new playable area & quests, new legendary questline, PvP season refresh",
+      "summer_2027": "1 revamped iconic raid + 1 new raid, expanded world content, 2 new dungeons, professions & Legacy updates, PvP season refresh"
+    },
+    "stage1_files": [
+      "essentials.json",
+      "essentials.md",
+      "builds_history.json",
+      "official_hotfixes_full.json",
+      "official_blue_posts.json",
+      "db2_table_catalog.json",
+      "roadmap_2026_2027.json",
+      "source_registry.json"
+    ]
+  },
+  "builds_history": {
+    "wowf_live": [
+      {
+        "product": "wowf",
+        "version": "1.60.1.71542",
+        "created_at": "2026-12-18 00:58:07",
+        "build_config": "8974db196b2e67b4609f41ce1a88f552",
+        "product_config": "0d21f2f209a32c57f8c9b838cb35fd0a",
+        "cdn_config": "8044126c1a45ef3846d8090a08feecb0",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.71427",
+        "created_at": "2026-12-14 18:41:06",
+        "build_config": "8ef148828ac83e009f604e5db1c4eddb",
+        "product_config": "0d21f2f209a32c57f8c9b838cb35fd0a",
+        "cdn_config": "70e598164d88576a660e53c6fb610a17",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.71346",
+        "created_at": "2026-12-09 00:58:07",
+        "build_config": "c92e92629e8cc3b3e5c28db0b6429cc4",
+        "product_config": "0d21f2f209a32c57f8c9b838cb35fd0a",
+        "cdn_config": "4e089d8f35fa4c3213ab4b3acf81e3e8",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.71309",
+        "created_at": "2026-12-05 00:57:08",
+        "build_config": "666c7832e5a35439957638c4004bca20",
+        "product_config": "0d21f2f209a32c57f8c9b838cb35fd0a",
+        "cdn_config": "d62668fcba550c5f435c22a6ae12f861",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.71139",
+        "created_at": "2026-11-25 19:13:07",
+        "build_config": "7a16decda3672d84db0d34d0784fda98",
+        "product_config": "0d21f2f209a32c57f8c9b838cb35fd0a",
+        "cdn_config": "bc770ae1ebe031a20b2866af12988469",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.71091",
+        "created_at": "2026-11-24 15:21:07",
+        "build_config": "3cd52a7a64f9bad078020b1e95af8a00",
+        "product_config": "0d21f2f209a32c57f8c9b838cb35fd0a",
+        "cdn_config": "651a4e9b0149724f49856404b405355e",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.71037",
+        "created_at": "2026-11-20 18:22:06",
+        "build_config": "0acab1e6aa41b46165d2ca66853b417b",
+        "product_config": "0d21f2f209a32c57f8c9b838cb35fd0a",
+        "cdn_config": "36baf7539c6f6c557bfe541f165a77b0",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.70959",
+        "created_at": "2026-11-17 15:19:07",
+        "build_config": "ad887adcf63b8746155dd40e1930b80f",
+        "product_config": "0d21f2f209a32c57f8c9b838cb35fd0a",
+        "cdn_config": "96bea67d7d87c3dacb917be74097eaa6",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.70938",
+        "created_at": "2026-11-13 01:36:09",
+        "build_config": "3627b099867bfde3e37a17cf44f69cdc",
+        "product_config": "0d21f2f209a32c57f8c9b838cb35fd0a",
+        "cdn_config": "3363ac656da5f261cdc675ab28b2744c",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.70888",
+        "created_at": "2026-11-10 15:10:07",
+        "build_config": "0597e74b01a3f779d849ffe9b3270196",
+        "product_config": "0d21f2f209a32c57f8c9b838cb35fd0a",
+        "cdn_config": "8ecf609471cb2ea16667be9cc2b7a555",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.70862",
+        "created_at": "2026-11-07 04:43:07",
+        "build_config": "5ada954223f7c409ea172361f5c9e565",
+        "product_config": "0d21f2f209a32c57f8c9b838cb35fd0a",
+        "cdn_config": "55a5dda25b026279080cad451b6cbf73",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.70840",
+        "created_at": "2026-11-07 02:28:07",
+        "build_config": "6ca8f0e6eae877c8346388d55601a1bc",
+        "product_config": "0d21f2f209a32c57f8c9b838cb35fd0a",
+        "cdn_config": "6aee492112bf17a47b7aae8e30447df2",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.70790",
+        "created_at": "2026-11-04 18:08:09",
+        "build_config": "9006ba6948388dd0d4a0578e64b8a92e",
+        "product_config": "0d21f2f209a32c57f8c9b838cb35fd0a",
+        "cdn_config": "b19054257ba969b8b65cbc3cf5aa1556",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.70755",
+        "created_at": "2026-11-03 18:16:08",
+        "build_config": "9d9888f2d89a2dcc9eacc68a2d7cb3dc",
+        "product_config": "0d21f2f209a32c57f8c9b838cb35fd0a",
+        "cdn_config": "a9ae49e88bd7579068e940e480a726a5",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.70753",
+        "created_at": "2026-11-02 21:35:11",
+        "build_config": "6f9eae5f3c64806ec89add7ee8526830",
+        "product_config": "0d21f2f209a32c57f8c9b838cb35fd0a",
+        "cdn_config": "aced69cc895b8fbb802f35e442ebe6fc",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.70707",
+        "created_at": "2026-10-30 03:20:13",
+        "build_config": "7feb61f3c994bcb168526b8db521514a",
+        "product_config": "2ced73c17301c297ca062bc7c3583420",
+        "cdn_config": "2a6e419be5b7d7d896f7bc40395256dd",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.70685",
+        "created_at": "2026-10-28 22:57:09",
+        "build_config": "002a8047a7c3a53de5e981936db76cce",
+        "product_config": "2ced73c17301c297ca062bc7c3583420",
+        "cdn_config": "9529b048134c5f9375bbe754b8edc5ef",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.70658",
+        "created_at": "2026-10-28 00:57:09",
+        "build_config": "165410aca770316ea0f88100bb4830c2",
+        "product_config": "2ced73c17301c297ca062bc7c3583420",
+        "cdn_config": "f0fcf03baf658e38f2f6c96a77798a2c",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.70634",
+        "created_at": "2026-10-27 15:26:09",
+        "build_config": "7d8ae4cd9c1f639a3ea04fd47e21c746",
+        "product_config": "2ced73c17301c297ca062bc7c3583420",
+        "cdn_config": "212ef6f99fdd1fdc06fbb182e49c3233",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.70630",
+        "created_at": "2026-10-27 01:44:11",
+        "build_config": "644ffedb0d59bb0da2af9011b36f44db",
+        "product_config": "2ced73c17301c297ca062bc7c3583420",
+        "cdn_config": "0a08751bdd80706c48e4d099557fa853",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.70532",
+        "created_at": "2026-10-21 16:45:08",
+        "build_config": "2582289d81e380163c7a13472df4cb81",
+        "product_config": "2ced73c17301c297ca062bc7c3583420",
+        "cdn_config": "6bff2e685995b214c2ff5d08f3344542",
+        "is_bgdl": false
+      },
+      {
+        "product": "wowf",
+        "version": "1.60.1.70245",
+        "created_at": "2026-10-13 21:18:10",
+        "build_config": "e8c4ef4e67bd1d94d820254984258fa8",
+        "product_config": "2ced73c17301c297ca062bc7c3583420",
+        "cdn_config": "087ddb1b942b63542c3ec30eb001681d",
+        "is_bgdl": false
+      }
+    ],
+    "wow_classic_beta_160": [
+      {
+        "product": "wow_classic_beta",
+        "version": "1.60.2.71347",
+        "created_at": "2026-12-15 23:41:05",
+        "build_config": "98ba3fcec234f806d9f5cf631c85dd4f",
+        "product_config": "108527c1edc1b0ec132f0ef952109762",
+        "cdn_config": "a5bee1bb8d8c1d424b443a4a22437d02",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_classic_beta",
+        "version": "1.60.1.71091",
+        "created_at": "2026-11-30 17:47:04",
+        "build_config": "93d19ad7d600ccdc2afcb1515d087d38",
+        "product_config": "108527c1edc1b0ec132f0ef952109762",
+        "cdn_config": "bc770ae1ebe031a20b2866af12988469",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_classic_beta",
+        "version": "1.60.1.70532",
+        "created_at": "2026-10-22 19:09:04",
+        "build_config": "ad1802f4455e427ed8b7769aab25b0c0",
+        "product_config": "fcfd1bc39031f5921d00aee2d869adb5",
+        "cdn_config": "ccc89ec4bcc03f6cc1cc1c7861d9ed0f",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_classic_beta",
+        "version": "1.60.1.70450",
+        "created_at": "2026-10-16 22:29:05",
+        "build_config": "84bea4233331e390fda8724c6f91ffa5",
+        "product_config": "fcfd1bc39031f5921d00aee2d869adb5",
+        "cdn_config": "ff7ab925e1032e8380dfdc125b3fe185",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_classic_beta",
+        "version": "1.60.1.70425",
+        "created_at": "2026-10-16 00:50:05",
+        "build_config": "ea9c525eef74f1d682c00a8ef39a5d2b",
+        "product_config": "fcfd1bc39031f5921d00aee2d869adb5",
+        "cdn_config": "fcab7fec2ccc6b8158b56b6938ec4551",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_classic_beta",
+        "version": "1.60.1.70374",
+        "created_at": "2026-10-13 23:25:05",
+        "build_config": "25822068f8fce8b21bc714e7e3210481",
+        "product_config": "fcfd1bc39031f5921d00aee2d869adb5",
+        "cdn_config": "dffb7f6337496ac02a54d2d5191ccc12",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_classic_beta",
+        "version": "1.60.1.70338",
+        "created_at": "2026-10-10 05:05:05",
+        "build_config": "f6e309c700cea095978aeb5d85210df4",
+        "product_config": "fcfd1bc39031f5921d00aee2d869adb5",
+        "cdn_config": "ad00f88bc136373cdfe57c6bb796516b",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_classic_beta",
+        "version": "1.60.1.70334",
+        "created_at": "2026-10-09 22:49:04",
+        "build_config": "029dc2e024aadc9e0d9073ac37126868",
+        "product_config": "fcfd1bc39031f5921d00aee2d869adb5",
+        "cdn_config": "d141608fb47c5614473796cb68dbda2d",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_classic_beta",
+        "version": "1.60.1.70291",
+        "created_at": "2026-10-08 20:25:12",
+        "build_config": "e8dd824cf6c3d96cd01f804ca2ea5a63",
+        "product_config": "fcfd1bc39031f5921d00aee2d869adb5",
+        "cdn_config": "00df9e43531518b653a35289488c9bbb",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_classic_beta",
+        "version": "1.60.1.70245",
+        "created_at": "2026-10-06 23:02:04",
+        "build_config": "0bf141260c698dfc9cb3b5b7947b78c3",
+        "product_config": "fcfd1bc39031f5921d00aee2d869adb5",
+        "cdn_config": "f92adcaab18113166c331aa070d5b7e7",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_classic_beta",
+        "version": "1.60.1.70235",
+        "created_at": "2026-10-05 23:37:04",
+        "build_config": "a29b75294cdf0cdf7fc7118d178c4927",
+        "product_config": "fcfd1bc39031f5921d00aee2d869adb5",
+        "cdn_config": "07e1db8d231a023038e4a0d176fa4d56",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_classic_beta",
+        "version": "1.60.1.70205",
+        "created_at": "2026-10-03 01:58:05",
+        "build_config": "842b2e5d11f8d6fe257a5b73bd5cf6c6",
+        "product_config": "fcfd1bc39031f5921d00aee2d869adb5",
+        "cdn_config": "ce9356750f0c9edb005bb03d8bf37384",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_classic_beta",
+        "version": "1.60.1.70170",
+        "created_at": "2026-10-01 22:54:04",
+        "build_config": "d3f2837397a016e380ea51c4e1e78d1d",
+        "product_config": "fcfd1bc39031f5921d00aee2d869adb5",
+        "cdn_config": "7bfef39ed156aa00019d651013213326",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_classic_beta",
+        "version": "1.60.1.70124",
+        "created_at": "2026-09-30 01:57:04",
+        "build_config": "dd3dfc2881c407299f46c2aaf34c130b",
+        "product_config": "fcfd1bc39031f5921d00aee2d869adb5",
+        "cdn_config": "43061ca8e9f0e2603c8ab50bcae97c2d",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_classic_beta",
+        "version": "1.60.1.70058",
+        "created_at": "2026-09-29 16:41:04",
+        "build_config": "8f8ffb0634e955e8ff585ebaf9727509",
+        "product_config": "fcfd1bc39031f5921d00aee2d869adb5",
+        "cdn_config": "a9028f7cf71de20b3915a042b23afd83",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_classic_beta",
+        "version": "1.60.1.70009",
+        "created_at": "2026-09-24 22:02:03",
+        "build_config": "05215079e3905ef5922ae0b03ffefb73",
+        "product_config": "fcfd1bc39031f5921d00aee2d869adb5",
+        "cdn_config": "9b3c456dbb837d133a026d380c7c13e9",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_classic_beta",
+        "version": "1.60.1.69977",
+        "created_at": "2026-09-23 00:35:05",
+        "build_config": "3bd89ce2721f7c75e7525dc83741076f",
+        "product_config": "fcfd1bc39031f5921d00aee2d869adb5",
+        "cdn_config": "ed440cc894be6d92a02f076fa00ce2f5",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_classic_beta",
+        "version": "1.60.1.69913",
+        "created_at": "2026-09-18 03:02:04",
+        "build_config": "6c0df97e8e481a9a41600e373367c200",
+        "product_config": "fcfd1bc39031f5921d00aee2d869adb5",
+        "cdn_config": "1f946798ccc0e9281f9ac94e3539ada9",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_classic_beta",
+        "version": "1.60.1.69893",
+        "created_at": "2026-09-16 23:14:03",
+        "build_config": "5aa0eecfa8d49f5ad01221dbc8601144",
+        "product_config": "fcfd1bc39031f5921d00aee2d869adb5",
+        "cdn_config": "c39a363b4a67449d8f16736dba987a43",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_classic_beta",
+        "version": "1.60.1.69876",
+        "created_at": "2026-09-16 18:23:04",
+        "build_config": "e7fab7248766e9e7daddb3b6083c9c3c",
+        "product_config": "fcfd1bc39031f5921d00aee2d869adb5",
+        "cdn_config": "272d201d5b2d6fec8fdb4aa59b2a9eea",
+        "is_bgdl": false
+      }
+    ],
+    "wow_cn_beta_160": [
+      {
+        "product": "wow_cn_beta",
+        "version": "1.60.1.70450",
+        "created_at": "2026-10-19 22:53:11",
+        "build_config": "daa197ac05e274358ba22d28983bad7b",
+        "product_config": "f97ee3dc5c32c39349eb635c9c481d63",
+        "cdn_config": "86e142712006071d5eb4b60e825c1f6e",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_cn_beta",
+        "version": "1.60.1.70374",
+        "created_at": "2026-10-13 23:59:08",
+        "build_config": "e09aa8c01a710958a4d6295833d16649",
+        "product_config": "e8b82e32eb908116f99fe7e0168ab244",
+        "cdn_config": "048a775df1bae0cc559c4d89e008c60d",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_cn_beta",
+        "version": "1.60.1.70338",
+        "created_at": "2026-10-10 04:54:10",
+        "build_config": "53cd6d7e54e80a8c38d3eab6e7a6cfbe",
+        "product_config": "e8b82e32eb908116f99fe7e0168ab244",
+        "cdn_config": "4a60f75e0c0031c86177f62feeaface0",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_cn_beta",
+        "version": "1.60.1.70334",
+        "created_at": "2026-10-09 21:01:07",
+        "build_config": "096ca1f0650869488163218116a04c76",
+        "product_config": "e8b82e32eb908116f99fe7e0168ab244",
+        "cdn_config": "325b51d23a807488f61d87741fcfff65",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_cn_beta",
+        "version": "1.60.1.70245",
+        "created_at": "2026-10-06 23:15:07",
+        "build_config": "5b44e15b11759d206ec6df14cfc3ac83",
+        "product_config": "e8b82e32eb908116f99fe7e0168ab244",
+        "cdn_config": "10cbde32d9c922d6416472d24b7d4801",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_cn_beta",
+        "version": "1.60.1.70235",
+        "created_at": "2026-10-05 19:19:07",
+        "build_config": "570b334fc4e19e6309d416e029b612f4",
+        "product_config": "e8b82e32eb908116f99fe7e0168ab244",
+        "cdn_config": "9dbbfb7623dcc6059f3dcd11adc8ff80",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_cn_beta",
+        "version": "1.60.1.70205",
+        "created_at": "2026-10-03 01:26:10",
+        "build_config": "b4f5a8400e474a92cd14b69eddcfec4d",
+        "product_config": "5253d88effdec0ab1f5cc019bba8bbfb",
+        "cdn_config": "79fec0f4cfbddeeadb3a2995f3650cbd",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_cn_beta",
+        "version": "1.60.1.70178",
+        "created_at": "2026-10-02 04:52:07",
+        "build_config": "b3317f2de0a5031c1c561bcc1b45fdf8",
+        "product_config": "4bdb1680cbf62bae0aecfee6db9d1859",
+        "cdn_config": "032ffa3587e5f762df7c6ef823e17596",
+        "is_bgdl": false
+      },
+      {
+        "product": "wow_cn_beta",
+        "version": "1.60.1.70094",
+        "created_at": "2026-09-29 03:19:08",
+        "build_config": "10c0401943370d2892639018488c3536",
+        "product_config": "4bdb1680cbf62bae0aecfee6db9d1859",
+        "cdn_config": "7b0257bf0fe52d0f11cd8e7b71f7f832",
+        "is_bgdl": false
+      }
+    ]
+  },
+  "roadmap_2026_2027": {
+    "_meta": {
+      "verified_at": "2026-12-18T15:29:15+05:30",
+      "verified_at_utc": "2026-12-18T09:59:15Z",
+      "collected_at": "2026-12-18T15:29:15+05:30",
+      "collected_at_utc": "2026-12-18T09:59:15Z",
+      "verification_status": "verified",
+      "verification_method": "Cross-verified against Blizzard US Forum official blue posts (Topics 2452142, 2453136, 2452302, 2437911, 2400905) and Wago TACT PTR build 1.60.2.71347",
+      "game_version_live": "1.60.1.71542",
+      "game_version_ptr": "1.60.2.71347"
+    },
+    "milestones_completed": [
+      {
+        "date": "2026-09-12",
+        "title": "World of Warcraft: Forever Revealed at BlizzCon 2026",
+        "status": "completed",
+        "source_topic_id": 2347170
+      },
+      {
+        "date": "2026-09-17 to 2026-10-22",
+        "title": "WoW: Forever Closed Beta (Level 30 Cap)",
+        "status": "completed",
+        "source_topic_id": 2390466
+      },
+      {
+        "date": "2026-10-27",
+        "title": "Early Character Name Reservation",
+        "status": "completed",
+        "source_topic_id": 2387945
+      },
+      {
+        "date": "2026-11-04",
+        "title": "Global Launch (Patch 1.60.1, Level 60 Cap, Realmless Architecture, 4 New Regions, 9 New Dungeons, Skyborne Race, 6 New Classic Race/Class Combos)",
+        "status": "completed",
+        "source_topic_id": 2400905
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Phase 1 Raid Tier Unlock: The Barrow Deeps (10-player), Hyjal Summit (20-player), Onyxia's Lair (40-player)",
+        "status": "completed",
+        "source_topic_id": 2437911
+      },
+      {
+        "date": "2026-12-15 / 2026-12-16",
+        "title": "Patch 1.60.2 Public Test Realm (PTR build 1.60.2.71347) Opened — Hardcore Ruleset Initial Playtesting & Skyborne SD Models",
+        "status": "active_ptr",
+        "source_topic_ids": [
+          2452142,
+          2453136
+        ]
+      }
+    ],
+    "upcoming_planned_updates": [
+      {
+        "window": "Late December 2026 / January 2027",
+        "title": "Patch 1.60.2 Live Release & WoW: Forever Podcast (January 2027)",
+        "confirmed_details": [
+          "PTR build 1.60.2.71347 adds DB2 tables CreatureDisplayInfoAltVariant (Skyborne SD models) and LegacyReward.",
+          "Developer Podcast in January 2027 will discuss raid design philosophy, future content plans, and raid consumables paradigm (confirmed in Topic 2452302)."
+        ],
+        "sources": [
+          "https://us.forums.blizzard.com/en/wow/t/2452142",
+          "https://us.forums.blizzard.com/en/wow/t/2453136",
+          "https://us.forums.blizzard.com/en/wow/t/2452302",
+          "https://wago.tools/api/builds"
+        ]
+      },
+      {
+        "window": "2027-02-04 (15:00 PST / 23:00 GMT; Feb 5 04:30 IST)",
+        "title": "Official Hardcore Ruleset Launch (Patch 1.60.2)",
+        "confirmed_details": [
+          "Permadeath (one life; Spirit Healers do not resurrect; free transfer off to non-Hardcore ruleset as ghost).",
+          "Self-Found mode option supported.",
+          "24-hour dungeon lockouts below level 60.",
+          "Battlegrounds disabled; World PvP opt-in via /pvp only.",
+          "Separate Legacy Point slate (non-Hardcore Legacy Points do not carry over); Hardcore-exclusive level 60 titles and achievements."
+        ],
+        "sources": [
+          "https://us.forums.blizzard.com/en/wow/t/2453136",
+          "Official Blizzard Roadmap & Hardcore Announcement (Dec 2026)"
+        ]
+      },
+      {
+        "window": "Spring 2027",
+        "title": "Spring 2027 Major Content Update",
+        "confirmed_details": [
+          "2 New Raids (10-player and 20-player)",
+          "2 New Dungeons",
+          "New Quests and New Playable Area",
+          "New Legendary Questline",
+          "PvP Season Refresh"
+        ],
+        "sources": [
+          "BlizzCon 2026 / Official WoW: Forever 2026-2027 Roadmap"
+        ]
+      },
+      {
+        "window": "Summer 2027",
+        "title": "Summer 2027 Major Content Update",
+        "confirmed_details": [
+          "Revamped Iconic Raid + 1 Additional New Raid",
+          "Expanded World Content + 2 New Dungeons",
+          "Professions and Legacy System Updates",
+          "PvP Season Refresh"
+        ],
+        "sources": [
+          "BlizzCon 2026 / Official WoW: Forever 2026-2027 Roadmap"
+        ]
+      }
+    ]
+  },
+  "source_registry": {
+    "_meta": {
+      "verified_at": "2026-12-18T15:29:15+05:30",
+      "verified_at_utc": "2026-12-18T09:59:15Z",
+      "collected_at": "2026-12-18T15:29:15+05:30",
+      "collected_at_utc": "2026-12-18T09:59:15Z",
+      "verification_status": "verified",
+      "verification_method": "Direct HTTP HEAD/GET verification of every listed source and its robots.txt / Content-Signal directives on 2026-12-18",
+      "game_version_live": "1.60.1.71542",
+      "game_version_ptr": "1.60.2.71347"
+    },
+    "tier1_primary_authoritative": [
+      {
+        "id": "wago_tools_db2_live",
+        "name": "Wago.tools Blizzard Client DB2 Archive (Live wowf 1.60.1.71542)",
+        "base_url": "https://wago.tools/db2/{TableName}/csv?build=1.60.1.71542",
+        "freshness": "2026-12-18T00:58:07Z (exact live client build)",
+        "table_count": 619,
+        "access_status": "200 OK — open public CSV/JSON API",
+        "authority": "Ground truth for exact client stats, races, classes, 56 race/class combinations, racials, talents, spells, items, item sets, zones, dungeons, raids, quests, professions, recipes, flight paths, achievements, creature families."
+      },
+      {
+        "id": "wago_tools_db2_ptr",
+        "name": "Wago.tools Blizzard Client DB2 Archive (PTR wow_classic_beta 1.60.2.71347)",
+        "base_url": "https://wago.tools/db2/{TableName}/csv?build=1.60.2.71347",
+        "freshness": "2026-12-15T23:41:05Z (PTR 1.60.2)",
+        "table_count": 620,
+        "access_status": "200 OK — open public CSV/JSON API",
+        "authority": "Ground truth for upcoming Patch 1.60.2 changes (Hardcore, CreatureDisplayInfoAltVariant, LegacyReward)."
+      },
+      {
+        "id": "blizzard_us_forums_forever",
+        "name": "Official Blizzard US Forums (WoW: Forever Categories 346/347/348/352/355)",
+        "base_url": "https://us.forums.blizzard.com/en/wow/",
+        "key_endpoints": [
+          "https://us.forums.blizzard.com/en/wow/t/2403040.json (Master Hotfixes Thread — 28 posts through 2026-12-18T01:04:17Z)",
+          "https://us.forums.blizzard.com/en/wow/c/wow-forever/346.json",
+          "https://us.forums.blizzard.com/en/wow/c/355.json (PTR 1.60.2)"
+        ],
+        "access_status": "200 OK — public Discourse JSON API",
+        "authority": "Ground truth for server-side hotfixes (including those whose client tooltips are updated later), class tuning, raid adjustments, consumables, PvP gear, rulesets, and official deep dives."
+      }
+    ],
+    "tier2_community_databases_sanctioned": [
+      {
+        "id": "foreverchanges_pro",
+        "name": "ForeverChanges (foreverchanges.pro)",
+        "base_url": "https://foreverchanges.pro/",
+        "robots_policy": "Allow: / (Disallow: /admin, /api/, /search, /spell/)",
+        "freshness": "Updated December 18, 2026 (patch notes through Dec 18, BiS Lv20/40/50/60, raids, spellbooks, zone maps)",
+        "access_status": "200 OK — public HTML/RSC pages",
+        "usage": "Patch notes cross-check, raid boss guides & loot tables (Barrow Deeps, Hyjal Summit, Onyxia's Lair), Level 20/40/50/60 BiS lists for all 9 classes, zone maps."
+      },
+      {
+        "id": "metaforge_wow_forever",
+        "name": "MetaForge WoW Forever Database (metaforge.app/wow-forever)",
+        "base_url": "https://metaforge.app/wow-forever",
+        "robots_policy": "Allow: / (Disallow: /api/wardogs/map/)",
+        "working_json_endpoints": [
+          "https://metaforge.app/api/wow-forever/dungeons",
+          "https://metaforge.app/api/wow-forever/pets"
+        ],
+        "ssr_database_pages": [
+          "https://metaforge.app/wow-forever/database/legacy-perks",
+          "https://metaforge.app/wow-forever/database/dungeons",
+          "https://metaforge.app/wow-forever/database/zones"
+        ],
+        "access_status": "200 OK — public JSON & SSR HTML",
+        "usage": "Dungeon boss rosters & level brackets, tameable Hunter pets catalog, Legacy Perks catalog."
+      },
+      {
+        "id": "wow_gg_public_api",
+        "name": "wow.gg Public Snapshot API",
+        "base_url": "https://b-public-api-prod-production.up.railway.app/api/public/v1/",
+        "robots_policy": "Content-Signal: search=yes, ai-input=yes, ai-train=yes; attribution required via canonical_url",
+        "freshness_warning": "Forever spec overview guides in /guides are dated 2026-09-19 (Beta — STALE, do NOT treat as live Dec 18 truth!). /forever/ah is live hourly Blizzard AH scan data.",
+        "access_status": "200 OK — anonymous 6 req/min, 500/day"
+      },
+      {
+        "id": "forsaken_grimoire_repo",
+        "name": "User's Existing Forsaken Grimoire Repo (DSSidhu2206/undead-shadow-priest-forever-guide)",
+        "url": "https://github.com/DSSidhu2206/undead-shadow-priest-forever-guide",
+        "usage": "Schema and UX blueprint for the Rust app expansion (tooltip structure, GUARANTEED/DROP/AH tagging, dual spec, gold plan, macros, checklists, EU PvP context)."
+      }
+    ],
+    "restricted_or_skipped_sources": [
+      {
+        "domain": "foreverdb.net",
+        "reason": "HTTP 403 Forbidden — respected, not bypassed"
+      },
+      {
+        "domain": "wowhead.com / forever.wowhead.com",
+        "reason": "HTTP 403 Forbidden — respected, not bypassed"
+      },
+      {
+        "domain": "icy-veins.com",
+        "reason": "HTTP 403 Forbidden — respected, not bypassed"
+      },
+      {
+        "domain": "metabot.gg",
+        "reason": "HTTP 403 Forbidden — respected, not bypassed"
+      },
+      {
+        "domain": "classicwowforever.com",
+        "reason": "Content-Signal: search=yes,ai-train=no,use=reference — reference only, not bulk-scraped"
+      }
+    ]
+  },
+  "hotfixes_summary_count": 28,
+  "blue_posts_summary_count": 40,
+  "latest_hotfix_post": {
+    "post_number": 28,
+    "post_id": 31374554,
+    "username": "Kaivax",
+    "staff": true,
+    "created_at": "2026-12-18T01:04:17.609Z",
+    "updated_at": "2026-12-18T01:13:58.238Z",
+    "cooked_html": "<p><strong>December 17, 2026</strong></p>\n<p><strong>Camping</strong></p>\n<ul>\n<li>Fixed an issue where Leader of the Pack and Moonkin Aura were stacking with the Camp Chair camping buff.</li>\n</ul>\n<p><strong>Classes</strong></p>\n<ul>\n<li><strong>Mage</strong>\n<ul>\n<li><strong>Arcane</strong>\n<ul>\n<li>Arcane Wrath now correctly benefits from the Gnome racial Eureka! and the Arcane Subtlety talent.</li>\n<li>Counterspell now correctly benefits from the Arcane Subtlety talent.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Warlock</strong>\n<ul>\n<li>Fixed an issue where Rain of Fire’s channel was benefitting from Haste.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons and Raids</strong></p>\n<ul>\n<li><strong>The Barrow Deeps</strong>\n<ul>\n<li>Players who die inside the Barrow Deeps raid instance may now speak with a ghostly Fallen Warden near the Winterspring entrance while in ghost form to teleport their spirit to the Mount Hyjal entrance.</li>\n<li>Fixed a bug that prevented Conquerer of the Deeps credit from being granted to players upon killing Del’lynar Songwood and Sonya Darkhallow.</li>\n<li><em>Developers’ notes: With this fix, affected players should now have credit for the previous completion of the raid, but will only receive the expected Legacy Point with their next successful completion of Barrow Deeps.</em></li>\n</ul>\n</li>\n<li><strong>Hyjal Summit</strong>\n<ul>\n<li><strong>Elder Minderel</strong>\n<ul>\n<li>Healing Ala’ro will now begin the encounter.</li>\n</ul>\n</li>\n<li><strong>Council of Thorns</strong>\n<ul>\n<li>The Council of Thorns will now reset when leaving the Emerald Antechamber.</li>\n</ul>\n</li>\n<li><strong>Anara Chillwind</strong>\n<ul>\n<li>Anara Chillwind will now reset when leaving her encounter space.</li>\n</ul>\n</li>\n<li><strong>Nythus</strong>\n<ul>\n<li>Reverted yesterday’s change to Crushing Brambles damage.\n<ul>\n<li><em>Developers’ notes: This hotfix did not work as intended, so we’ve removed it entirely.</em></li>\n</ul>\n</li>\n<li><strong>The Wild King</strong>\n<ul>\n<li><em>Developers’ notes: Yesterday, we indicated that a hotfix reduced the Wild King’s health by 60%. This was a typo and the reduction of 40% was what was intended.</em></li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Holidays</strong></p>\n<ul>\n<li><strong>The Feast of Winter’s Veil</strong>\n<ul>\n<li>Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads.</li>\n<li>Winter Revelers should no longer mysteriously transform into un-festive humans when slain.</li>\n<li>Dead Winter Revelers no longer spread holiday cheer when kissed under the mistletoe.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Items</strong></p>\n<ul>\n<li>Fixed an issue where Darkmoon Card: Heroism was gaining its bonus chance to activate in Cities and Strongholds at all times.</li>\n</ul>\n<p><strong>Mounts</strong></p>\n<ul>\n<li>Venomhide Ravasaur no longer requires Raptor Riding, matching the Winterspring Frostsaber.</li>\n<li>Venomhide Ravasaur now has a cast time of 3 seconds, matching other mounts.</li>\n</ul>\n<p><strong>Professions</strong></p>\n<ul>\n<li><strong>Reagents</strong>\n<ul>\n<li><em>Developers’ notes: We’ve made the following updates to decrease the prices and increase the availability of desirable consumables for players taking on high-level content. We’re primarily employing techniques previously used successfully in Classic Anniversary (increased chances to receive Black Lotus) and Season of Discovery (increased herbs-per-node).</em></li>\n<li>The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest.</li>\n<li>High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus.</li>\n<li>All enemies that drop food, mana potions, and healing potions now drop mana potions twice as often and food somewhat less often.</li>\n</ul>\n</li>\n<li><strong>Cooking</strong>\n<ul>\n<li>The following recipes now sell for 5 silver and are no longer Bind-on-Pickup: Soaring Pamplona, Bat Hachee, Savory Turtle Stew, Flank au Poivre, Bear Bruscitti, Swiftstrike Steak, Prehistoric Pulled Raptor, Clam Linguine.</li>\n</ul>\n</li>\n<li><strong>Enchanting</strong>\n<ul>\n<li>Formula: Enchant Bracer - Agility is no longer Bind-on-Pickup.</li>\n</ul>\n</li>\n<li><strong>Tailoring</strong>\n<ul>\n<li>Pattern: Pants of Conviction now correctly requires the quest “Friendly Advice” to be completed to purchase when redeeming a Seal of Armorsmithing (was the Gloves Specialization unlocked later).</li>\n</ul>\n</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>Archmage Xylem no longer offers to start the quest “Craftmsan’s Writ: Potion of Demonslaying”, as this is intended to come from the writ itself.</li>\n</ul>",
+    "text": "December 17, 2026\n\nCamping\n\n- Fixed an issue where Leader of the Pack and Moonkin Aura were stacking with the Camp Chair camping buff.\n\nClasses\n\n- Mage\n\n- Arcane\n\n- Arcane Wrath now correctly benefits from the Gnome racial Eureka! and the Arcane Subtlety talent.\n\n- Counterspell now correctly benefits from the Arcane Subtlety talent.\n\n- Warlock\n\n- Fixed an issue where Rain of Fire’s channel was benefitting from Haste.\n\nDungeons and Raids\n\n- The Barrow Deeps\n\n- Players who die inside the Barrow Deeps raid instance may now speak with a ghostly Fallen Warden near the Winterspring entrance while in ghost form to teleport their spirit to the Mount Hyjal entrance.\n\n- Fixed a bug that prevented Conquerer of the Deeps credit from being granted to players upon killing Del’lynar Songwood and Sonya Darkhallow.\n\n- Developers’ notes: With this fix, affected players should now have credit for the previous completion of the raid, but will only receive the expected Legacy Point with their next successful completion of Barrow Deeps.\n\n- Hyjal Summit\n\n- Elder Minderel\n\n- Healing Ala’ro will now begin the encounter.\n\n- Council of Thorns\n\n- The Council of Thorns will now reset when leaving the Emerald Antechamber.\n\n- Anara Chillwind\n\n- Anara Chillwind will now reset when leaving her encounter space.\n\n- Nythus\n\n- Reverted yesterday’s change to Crushing Brambles damage.\n\n- Developers’ notes: This hotfix did not work as intended, so we’ve removed it entirely.\n\n- The Wild King\n\n- Developers’ notes: Yesterday, we indicated that a hotfix reduced the Wild King’s health by 60%. This was a typo and the reduction of 40% was what was intended.\n\nHolidays\n\n- The Feast of Winter’s Veil\n\n- Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth), enabling all classes to place the festive spirit on their heads.\n\n- Winter Revelers should no longer mysteriously transform into un-festive humans when slain.\n\n- Dead Winter Revelers no longer spread holiday cheer when kissed under the mistletoe.\n\nItems\n\n- Fixed an issue where Darkmoon Card: Heroism was gaining its bonus chance to activate in Cities and Strongholds at all times.\n\nMounts\n\n- Venomhide Ravasaur no longer requires Raptor Riding, matching the Winterspring Frostsaber.\n\n- Venomhide Ravasaur now has a cast time of 3 seconds, matching other mounts.\n\nProfessions\n\n- Reagents\n\n- Developers’ notes: We’ve made the following updates to decrease the prices and increase the availability of desirable consumables for players taking on high-level content. We’re primarily employing techniques previously used successfully in Classic Anniversary (increased chances to receive Black Lotus) and Season of Discovery (increased herbs-per-node).\n\n- The average number of herbs harvested per node has been increased by 100%. This does not apply to scarce resources or special resources that are specific to a zone or quest.\n\n- High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, and Marefoil) have a 1-3% chance to also contain 1 bonus Black Lotus.\n\n- All enemies that drop food, mana potions, and healing potions now drop mana potions twice as often and food somewhat less often.\n\n- Cooking\n\n- The following recipes now sell for 5 silver and are no longer Bind-on-Pickup: Soaring Pamplona, Bat Hachee, Savory Turtle Stew, Flank au Poivre, Bear Bruscitti, Swiftstrike Steak, Prehistoric Pulled Raptor, Clam Linguine.\n\n- Enchanting\n\n- Formula: Enchant Bracer - Agility is no longer Bind-on-Pickup.\n\n- Tailoring\n\n- Pattern: Pants of Conviction now correctly requires the quest “Friendly Advice” to be completed to purchase when redeeming a Seal of Armorsmithing (was the Gloves Specialization unlocked later).\n\nQuests\n\n- Archmage Xylem no longer offers to start the quest “Craftmsan’s Writ: Potion of Demonslaying”, as this is intended to come from the writ itself."
+  },
+  "full_hotfixes_raw_path": "stage1_essentials/official_hotfixes_full.json",
+  "full_blue_posts_raw_path": "stage1_essentials/official_blue_posts.json"
+}

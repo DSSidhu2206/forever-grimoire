@@ -1,0 +1,5309 @@
+{
+  "_meta": {
+    "verified_at": "2026-12-18T15:54:35+05:30",
+    "verified_at_utc": "2026-12-18T10:24:35Z",
+    "collected_at": "2026-12-18T15:54:32+05:30",
+    "collected_at_utc": "2026-12-18T10:24:32Z",
+    "game_version_live": "1.60.1.71542",
+    "game_version_ptr": "1.60.2.71347",
+    "lossless": true,
+    "sources": [
+      "stage2_raw/live_meta_and_systems/forever_systems/forever_core_systems.json",
+      "stage2_raw/community_guides/metaforge/legacy_perks_extracted.json",
+      "stage2_raw/db2_ptr_1.60.2.71347/ptr_1602_vs_live_1601_diff.json"
+    ],
+    "verification_status": "verified"
+  },
+  "legacy_system_official": {
+    "source_topic_id": 2359225,
+    "source_article_url": "https://worldofwarcraft.blizzard.com/en-us/news/24307383",
+    "overview": {
+      "hotkey": "Y",
+      "unlock_condition": "Earn your first Legacy Point (typically level 25, 150 in a non-gathering primary profession, or exploring the entire world map)",
+      "account_wide_points": true,
+      "per_character_spend_cap_launch": 16,
+      "max_points_single_character": 29,
+      "total_legacy_challenges_launch": 65,
+      "hardcore_specific_challenges_planned": 12,
+      "hardcore_isolation_rule": "Legacy Challenges earned in Hardcore carry over to other rulesets, but non-Hardcore Legacy Points do NOT carry into Hardcore"
+    },
+    "legacy_challenges_breakdown": [
+      {
+        "category": "Classes",
+        "points": 27,
+        "criteria": "Reach level 25, 45, and 60 on each of the 9 classes (9 x 3 = 27)"
+      },
+      {
+        "category": "Tradeskills",
+        "points": 18,
+        "criteria": "Reach 150, 225, and 300 skill in each of the 6 non-gathering primary professions (6 x 3 = 18)"
+      },
+      {
+        "category": "Player vs. Player",
+        "points": 12,
+        "criteria": "Ranks 3, 7, 10, 13, 14 (5 pts) + Exalted with each of 4 BG reputations (4 pts) + Field of Honor PvP Season Journey Weeks 4, 7, 10 (3 pts)"
+      },
+      {
+        "category": "Adventure",
+        "points": 2,
+        "criteria": "Explore entire world map on one character (1 pt) + Complete Lord Valthalak dungeon set questline (1 pt)"
+      },
+      {
+        "category": "Dungeons",
+        "points": 3,
+        "criteria": "Defeat final boss in all Lv15-25 dungeons (1 pt), all Lv26-45 dungeons (1 pt), all Lv46-60 dungeons (1 pt)"
+      },
+      {
+        "category": "Raids",
+        "points": 3,
+        "criteria": "Defeat Onyxia (1 pt), all 13 Hyjal Summit bosses (1 pt), all 8 Barrow Deeps bosses (1 pt)"
+      }
+    ],
+    "trait_system_db2": [
+      {
+        "ID": "45",
+        "Flags": "0",
+        "WidgetSetID": "0",
+        "TraitChangeSpell": "0",
+        "ItemID": "0",
+        "VariationType": "0"
+      }
+    ],
+    "legacy_perk_trees_db2": [
+      {
+        "trait_tree_id": 1118,
+        "branch_name": "Unused / Root Placeholder (TraitSystemID=45, 0 nodes)",
+        "trait_system_id": 45,
+        "node_count": 0,
+        "nodes": []
+      },
+      {
+        "trait_tree_id": 1187,
+        "branch_name": "Professions",
+        "trait_system_id": 45,
+        "node_count": 9,
+        "nodes": [
+          {
+            "trait_node_id": 110290,
+            "pos_x": 2400,
+            "pos_y": 1750,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136841,
+                "max_ranks": 5,
+                "node_entry_type": 1,
+                "trait_definition_id": 141604,
+                "spell_id": 1225451,
+                "name": "Working Overtime",
+                "description_lang": "Increases your chance to gain a skill increase from using any primary, secondary, or class-based tradeskill by $s1%.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 657,
+                    "base_points_f": 10.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110291,
+            "pos_x": 2400,
+            "pos_y": 2650,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136848,
+                "max_ranks": 5,
+                "node_entry_type": 1,
+                "trait_definition_id": 141611,
+                "spell_id": 1225435,
+                "name": "Bountiful Harvest",
+                "description_lang": "You are $s1% more likely to discover Scarce materials from Mining, Herbalism, and Skinning.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 100.0,
+                    "misc_value_0": 0
+                  },
+                  {
+                    "effect_index": 1,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": -10.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110289,
+            "pos_x": 3300,
+            "pos_y": 850,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136850,
+                "max_ranks": 5,
+                "node_entry_type": 1,
+                "trait_definition_id": 141613,
+                "spell_id": 1225457,
+                "name": "Master Chef",
+                "description_lang": "Your cooking recipes have a $s1% chance to create an extra result.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 30.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110286,
+            "pos_x": 3300,
+            "pos_y": 1750,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136843,
+                "max_ranks": 2,
+                "node_entry_type": 1,
+                "trait_definition_id": 141606,
+                "spell_id": 1225459,
+                "name": "Bartering",
+                "description_lang": "Reduces the gold price of items from all vendors by $s1%.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 620,
+                    "base_points_f": -10.0,
+                    "misc_value_0": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110292,
+            "pos_x": 3300,
+            "pos_y": 2650,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136842,
+                "max_ranks": 3,
+                "node_entry_type": 1,
+                "trait_definition_id": 141605,
+                "spell_id": 1225456,
+                "name": "Performance Bonus",
+                "description_lang": "You have a $s1% chance to receive 100% increased Merchant's Favor when you turn in a crate to the Azeroth Commerce Authority or Durotar Supply and Logistics.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 15.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110293,
+            "pos_x": 3300,
+            "pos_y": 3550,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136849,
+                "max_ranks": 2,
+                "node_entry_type": 1,
+                "trait_definition_id": 141612,
+                "spell_id": 1225455,
+                "name": "Luremaster",
+                "description_lang": "While fishing with a Lure active, you have a $s1% chance to catch an extra fish.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 50.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110284,
+            "pos_x": 4200,
+            "pos_y": 1750,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136844,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 141607,
+                "spell_id": 1225469,
+                "name": "Dedicated Study",
+                "description_lang": "Increases your skill by 1 in your lowest tradeskill among your Primary and Secondary tradeskills. If you have already reached 300 skill in your two current Primary Tradeskills and all three Secondary Tradeskills, you will gain $s1 of a random Elemental Essence.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 3,
+                    "effect_aura": 0,
+                    "base_points_f": 3.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 113508,
+            "pos_x": 4200,
+            "pos_y": 2650,
+            "type": 0,
+            "flags": 10,
+            "entries": [
+              {
+                "trait_node_entry_id": 140814,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 145487,
+                "spell_id": 1317256,
+                "name": "Unknown",
+                "description_lang": "To be added in a future update.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 3,
+                    "effect_aura": 0,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 113506,
+            "pos_x": 5100,
+            "pos_y": 2650,
+            "type": 0,
+            "flags": 10,
+            "entries": [
+              {
+                "trait_node_entry_id": 140812,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 145485,
+                "spell_id": 1317256,
+                "name": "Unknown",
+                "description_lang": "To be added in a future update.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 3,
+                    "effect_aura": 0,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "trait_tree_id": 1188,
+        "branch_name": "Adventure",
+        "trait_system_id": 45,
+        "node_count": 9,
+        "nodes": [
+          {
+            "trait_node_id": 110301,
+            "pos_x": 2400,
+            "pos_y": 1750,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136855,
+                "max_ranks": 5,
+                "node_entry_type": 1,
+                "trait_definition_id": 141618,
+                "spell_id": 1225478,
+                "name": "Well Rested",
+                "description_lang": "Your rested experience accumulates $s1% faster and your rested experience cap is increased by $s2%.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 386,
+                    "base_points_f": 20.0,
+                    "misc_value_0": 0
+                  },
+                  {
+                    "effect_index": 1,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 20.0,
+                    "misc_value_0": 0
+                  },
+                  {
+                    "effect_index": 2,
+                    "effect": 6,
+                    "effect_aura": 656,
+                    "base_points_f": 20.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110296,
+            "pos_x": 2400,
+            "pos_y": 2650,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136864,
+                "max_ranks": 5,
+                "node_entry_type": 1,
+                "trait_definition_id": 141627,
+                "spell_id": 1225472,
+                "name": "Thrill of Adventure",
+                "description_lang": "You gain $s1% of your maximum Health and Mana over $1261483d each time you deliver the killing blow to a non-trivial enemy. Ineffective in dungeons, raids, and battlegrounds.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 5.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110305,
+            "pos_x": 3300,
+            "pos_y": 850,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136861,
+                "max_ranks": 2,
+                "node_entry_type": 1,
+                "trait_definition_id": 141624,
+                "spell_id": 1225477,
+                "name": "High Alert",
+                "description_lang": "Increases your ability to detect nearby targets with Stealth as if your level were increased by ${$m1/5}. Ineffective in Battlegrounds.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 17,
+                    "base_points_f": 10.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110298,
+            "pos_x": 3300,
+            "pos_y": 1750,
+            "type": 1,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136852,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 141615,
+                "spell_id": 1225474,
+                "name": "Talented",
+                "description_lang": "You gain talent points every level starting at level $s1 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 5.0,
+                    "misc_value_0": 0
+                  },
+                  {
+                    "effect_index": 1,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              },
+              {
+                "trait_node_entry_id": 137374,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 142134,
+                "spell_id": 1225474,
+                "name": "Talented",
+                "description_lang": "You gain talent points every level starting at level $s1 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 5.0,
+                    "misc_value_0": 0
+                  },
+                  {
+                    "effect_index": 1,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              },
+              {
+                "trait_node_entry_id": 137373,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 142133,
+                "spell_id": 1225474,
+                "name": "Talented",
+                "description_lang": "You gain talent points every level starting at level $s1 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 5.0,
+                    "misc_value_0": 0
+                  },
+                  {
+                    "effect_index": 1,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              },
+              {
+                "trait_node_entry_id": 137372,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 142132,
+                "spell_id": 1225474,
+                "name": "Talented",
+                "description_lang": "You gain talent points every level starting at level $s1 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 5.0,
+                    "misc_value_0": 0
+                  },
+                  {
+                    "effect_index": 1,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              },
+              {
+                "trait_node_entry_id": 137371,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 142131,
+                "spell_id": 1225474,
+                "name": "Talented",
+                "description_lang": "You gain talent points every level starting at level $s1 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 5.0,
+                    "misc_value_0": 0
+                  },
+                  {
+                    "effect_index": 1,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110304,
+            "pos_x": 3300,
+            "pos_y": 2650,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136856,
+                "max_ranks": 3,
+                "node_entry_type": 1,
+                "trait_definition_id": 141619,
+                "spell_id": 1225479,
+                "name": "Field Guide",
+                "description_lang": "Reduces your cooldown on adding Camp features by ${$m1/-36000}%",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 341,
+                    "base_points_f": -900000.0,
+                    "misc_value_0": 97
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110303,
+            "pos_x": 3300,
+            "pos_y": 3550,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136858,
+                "max_ranks": 2,
+                "node_entry_type": 1,
+                "trait_definition_id": 141621,
+                "spell_id": 1225475,
+                "name": "Field Medicine",
+                "description_lang": "Reduces the duration of the Recently Bandaged effect by ${$m1/-1000} sec when you use a bandage. Ineffective in dungeons, raids, and battlegrounds.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": -10000.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 113511,
+            "pos_x": 4200,
+            "pos_y": 1750,
+            "type": 0,
+            "flags": 10,
+            "entries": [
+              {
+                "trait_node_entry_id": 140817,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 145490,
+                "spell_id": 1317256,
+                "name": "Unknown",
+                "description_lang": "To be added in a future update.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 3,
+                    "effect_aura": 0,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110300,
+            "pos_x": 4200,
+            "pos_y": 2650,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136853,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 141616,
+                "spell_id": 1225490,
+                "name": "Frequent Flier",
+                "description_lang": "You receive a $s1% discount on all flight paths, and your flight path mount flies $s2% faster.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 620,
+                    "base_points_f": -50.0,
+                    "misc_value_0": 4
+                  },
+                  {
+                    "effect_index": 1,
+                    "effect": 6,
+                    "effect_aura": 388,
+                    "base_points_f": 20.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 113510,
+            "pos_x": 5100,
+            "pos_y": 1750,
+            "type": 0,
+            "flags": 10,
+            "entries": [
+              {
+                "trait_node_entry_id": 140816,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 145489,
+                "spell_id": 1317256,
+                "name": "Unknown",
+                "description_lang": "To be added in a future update.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 3,
+                    "effect_aura": 0,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "trait_tree_id": 1189,
+        "branch_name": "Resourcefulness",
+        "trait_system_id": 45,
+        "node_count": 9,
+        "nodes": [
+          {
+            "trait_node_id": 110313,
+            "pos_x": 2400,
+            "pos_y": 1750,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136867,
+                "max_ranks": 3,
+                "node_entry_type": 1,
+                "trait_definition_id": 141630,
+                "spell_id": 1225499,
+                "name": "Gourmand",
+                "description_lang": "Increases the duration of beneficial effects from eating food by $s1%.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 100.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110315,
+            "pos_x": 2400,
+            "pos_y": 2650,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136866,
+                "max_ranks": 2,
+                "node_entry_type": 1,
+                "trait_definition_id": 141629,
+                "spell_id": 1225500,
+                "name": "The Quick and the Dead",
+                "description_lang": "Increases movement speed while dead by $s1% and your helpful spells and abilities cost no resources for ${$m2/60000} min after being resurrected or until you enter combat.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 10.0,
+                    "misc_value_0": 0
+                  },
+                  {
+                    "effect_index": 1,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 120000.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110318,
+            "pos_x": 2400,
+            "pos_y": 3550,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136865,
+                "max_ranks": 5,
+                "node_entry_type": 1,
+                "trait_definition_id": 141628,
+                "spell_id": 1225497,
+                "name": "Reinforce",
+                "description_lang": "You take $s1% less durability loss when you die.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 338,
+                    "base_points_f": 20.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110319,
+            "pos_x": 3300,
+            "pos_y": 850,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136869,
+                "max_ranks": 5,
+                "node_entry_type": 1,
+                "trait_definition_id": 141632,
+                "spell_id": 1225501,
+                "name": "For Great Honor",
+                "description_lang": "Increases Honor Points gained by $s1%.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 349,
+                    "base_points_f": 10.0,
+                    "misc_value_0": 1792
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110316,
+            "pos_x": 3300,
+            "pos_y": 1750,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136870,
+                "max_ranks": 2,
+                "node_entry_type": 1,
+                "trait_definition_id": 141633,
+                "spell_id": 1225502,
+                "name": "Permanence",
+                "description_lang": "Your class abilities which grant long-duration stat or attribute benefits to all party or raid members last $s1% longer, and the benefits you gain from resting at a camp last $s2% longer.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 100.0,
+                    "misc_value_0": 0
+                  },
+                  {
+                    "effect_index": 1,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 50.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110314,
+            "pos_x": 3300,
+            "pos_y": 3550,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136868,
+                "max_ranks": 5,
+                "node_entry_type": 1,
+                "trait_definition_id": 141631,
+                "spell_id": 1225485,
+                "name": "Diplomat",
+                "description_lang": "Increases your reputation gains by $s1%.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 156,
+                    "base_points_f": 10.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 113513,
+            "pos_x": 4200,
+            "pos_y": 1750,
+            "type": 0,
+            "flags": 10,
+            "entries": [
+              {
+                "trait_node_entry_id": 140819,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 145492,
+                "spell_id": 1317256,
+                "name": "Unknown",
+                "description_lang": "To be added in a future update.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 3,
+                    "effect_aura": 0,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110309,
+            "pos_x": 4200,
+            "pos_y": 2650,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136871,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 141634,
+                "spell_id": 1225503,
+                "name": "Reagent Economy",
+                "description_lang": "Your class abilities no longer require reagents purchaseable from vendors.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 215,
+                    "base_points_f": 50.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 113512,
+            "pos_x": 5100,
+            "pos_y": 1750,
+            "type": 0,
+            "flags": 10,
+            "entries": [
+              {
+                "trait_node_entry_id": 140818,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 145491,
+                "spell_id": 1317256,
+                "name": "Unknown",
+                "description_lang": "To be added in a future update.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 3,
+                    "effect_aura": 0,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "legacy_trait_edges_db2": [
+      {
+        "ID": "131716",
+        "VisualStyle": "1",
+        "LeftTraitNodeID": "110291",
+        "RightTraitNodeID": "110292",
+        "Type": "2"
+      },
+      {
+        "ID": "131717",
+        "VisualStyle": "1",
+        "LeftTraitNodeID": "110286",
+        "RightTraitNodeID": "110284",
+        "Type": "2"
+      },
+      {
+        "ID": "131718",
+        "VisualStyle": "1",
+        "LeftTraitNodeID": "110304",
+        "RightTraitNodeID": "110300",
+        "Type": "2"
+      },
+      {
+        "ID": "131719",
+        "VisualStyle": "1",
+        "LeftTraitNodeID": "110301",
+        "RightTraitNodeID": "110298",
+        "Type": "2"
+      },
+      {
+        "ID": "131721",
+        "VisualStyle": "1",
+        "LeftTraitNodeID": "110313",
+        "RightTraitNodeID": "110316",
+        "Type": "2"
+      },
+      {
+        "ID": "131722",
+        "VisualStyle": "1",
+        "LeftTraitNodeID": "110315",
+        "RightTraitNodeID": "110309",
+        "Type": "2"
+      },
+      {
+        "ID": "136550",
+        "VisualStyle": "1",
+        "LeftTraitNodeID": "113508",
+        "RightTraitNodeID": "113506",
+        "Type": "2"
+      },
+      {
+        "ID": "136551",
+        "VisualStyle": "1",
+        "LeftTraitNodeID": "113511",
+        "RightTraitNodeID": "113510",
+        "Type": "2"
+      },
+      {
+        "ID": "136552",
+        "VisualStyle": "1",
+        "LeftTraitNodeID": "113513",
+        "RightTraitNodeID": "113512",
+        "Type": "2"
+      }
+    ],
+    "legacy_trait_conds_db2": [
+      {
+        "ID": "49251",
+        "CondType": "0",
+        "TraitTreeID": "1187",
+        "GrantedRanks": "0",
+        "QuestID": "0",
+        "AchievementID": "0",
+        "SpecSetID": "0",
+        "TraitNodeGroupID": "12440",
+        "TraitNodeID": "0",
+        "TraitNodeEntryID": "0",
+        "TraitCurrencyID": "4225",
+        "SpentAmountRequired": "10",
+        "Flags": "0",
+        "RequiredLevel": "0",
+        "FreeSharedStringID": "0",
+        "SpendMoreSharedStringID": "1318",
+        "TraitCondAccountElementID": "0"
+      },
+      {
+        "ID": "49252",
+        "CondType": "0",
+        "TraitTreeID": "1187",
+        "GrantedRanks": "0",
+        "QuestID": "0",
+        "AchievementID": "0",
+        "SpecSetID": "0",
+        "TraitNodeGroupID": "12440",
+        "TraitNodeID": "0",
+        "TraitNodeEntryID": "0",
+        "TraitCurrencyID": "4225",
+        "SpentAmountRequired": "5",
+        "Flags": "0",
+        "RequiredLevel": "0",
+        "FreeSharedStringID": "0",
+        "SpendMoreSharedStringID": "1318",
+        "TraitCondAccountElementID": "0"
+      },
+      {
+        "ID": "49259",
+        "CondType": "0",
+        "TraitTreeID": "1188",
+        "GrantedRanks": "0",
+        "QuestID": "0",
+        "AchievementID": "0",
+        "SpecSetID": "0",
+        "TraitNodeGroupID": "12449",
+        "TraitNodeID": "0",
+        "TraitNodeEntryID": "0",
+        "TraitCurrencyID": "4225",
+        "SpentAmountRequired": "10",
+        "Flags": "0",
+        "RequiredLevel": "0",
+        "FreeSharedStringID": "0",
+        "SpendMoreSharedStringID": "911",
+        "TraitCondAccountElementID": "0"
+      },
+      {
+        "ID": "49260",
+        "CondType": "0",
+        "TraitTreeID": "1188",
+        "GrantedRanks": "0",
+        "QuestID": "0",
+        "AchievementID": "0",
+        "SpecSetID": "0",
+        "TraitNodeGroupID": "12449",
+        "TraitNodeID": "0",
+        "TraitNodeEntryID": "0",
+        "TraitCurrencyID": "4225",
+        "SpentAmountRequired": "5",
+        "Flags": "0",
+        "RequiredLevel": "0",
+        "FreeSharedStringID": "0",
+        "SpendMoreSharedStringID": "911",
+        "TraitCondAccountElementID": "0"
+      },
+      {
+        "ID": "49263",
+        "CondType": "0",
+        "TraitTreeID": "1189",
+        "GrantedRanks": "0",
+        "QuestID": "0",
+        "AchievementID": "0",
+        "SpecSetID": "0",
+        "TraitNodeGroupID": "12450",
+        "TraitNodeID": "0",
+        "TraitNodeEntryID": "0",
+        "TraitCurrencyID": "4225",
+        "SpentAmountRequired": "10",
+        "Flags": "0",
+        "RequiredLevel": "0",
+        "FreeSharedStringID": "0",
+        "SpendMoreSharedStringID": "1318",
+        "TraitCondAccountElementID": "0"
+      },
+      {
+        "ID": "49264",
+        "CondType": "0",
+        "TraitTreeID": "1189",
+        "GrantedRanks": "0",
+        "QuestID": "0",
+        "AchievementID": "0",
+        "SpecSetID": "0",
+        "TraitNodeGroupID": "12450",
+        "TraitNodeID": "0",
+        "TraitNodeEntryID": "0",
+        "TraitCurrencyID": "4225",
+        "SpentAmountRequired": "5",
+        "Flags": "0",
+        "RequiredLevel": "0",
+        "FreeSharedStringID": "0",
+        "SpendMoreSharedStringID": "1318",
+        "TraitCondAccountElementID": "0"
+      }
+    ],
+    "legacy_trait_currency_db2": [
+      {
+        "ID": "3820",
+        "Type": "2",
+        "CurrencyTypesID": "0",
+        "Flags": "4",
+        "Icon": "0",
+        "PlayerDataElementAccountID": "0",
+        "PlayerDataElementCharacterID": "0",
+        "SourcedMax": "51"
+      },
+      {
+        "ID": "4225",
+        "Type": "2",
+        "CurrencyTypesID": "0",
+        "Flags": "0",
+        "Icon": "135884",
+        "PlayerDataElementAccountID": "0",
+        "PlayerDataElementCharacterID": "0",
+        "SourcedMax": "16"
+      }
+    ],
+    "legacy_trait_costs_db2": [
+      {
+        "InternalName": "",
+        "ID": "4038",
+        "Amount": "1",
+        "TraitCurrencyID": "3820",
+        "CurveID": "0"
+      },
+      {
+        "InternalName": "Tree cost",
+        "ID": "4039",
+        "Amount": "1",
+        "TraitCurrencyID": "3820",
+        "CurveID": "0"
+      },
+      {
+        "InternalName": "Tree cost",
+        "ID": "4040",
+        "Amount": "1",
+        "TraitCurrencyID": "3820",
+        "CurveID": "0"
+      },
+      {
+        "InternalName": "Tree cost",
+        "ID": "4041",
+        "Amount": "1",
+        "TraitCurrencyID": "3820",
+        "CurveID": "0"
+      },
+      {
+        "InternalName": "Tree cost",
+        "ID": "4044",
+        "Amount": "1",
+        "TraitCurrencyID": "3820",
+        "CurveID": "0"
+      },
+      {
+        "InternalName": "Tree cost",
+        "ID": "4114",
+        "Amount": "1",
+        "TraitCurrencyID": "3820",
+        "CurveID": "0"
+      },
+      {
+        "InternalName": "Tree cost",
+        "ID": "4843",
+        "Amount": "1",
+        "TraitCurrencyID": "4225",
+        "CurveID": "0"
+      },
+      {
+        "InternalName": "Tree cost",
+        "ID": "4844",
+        "Amount": "1",
+        "TraitCurrencyID": "4225",
+        "CurveID": "0"
+      },
+      {
+        "InternalName": "1 Legacy Point",
+        "ID": "4845",
+        "Amount": "1",
+        "TraitCurrencyID": "4225",
+        "CurveID": "0"
+      },
+      {
+        "InternalName": "Tree cost",
+        "ID": "4846",
+        "Amount": "1",
+        "TraitCurrencyID": "4225",
+        "CurveID": "0"
+      },
+      {
+        "InternalName": "Node cost",
+        "ID": "4955",
+        "Amount": "1",
+        "TraitCurrencyID": "3820",
+        "CurveID": "0"
+      }
+    ],
+    "legacy_trait_tree_x_currency_db2": [
+      {
+        "ID": "5100",
+        "_Index": "0",
+        "TraitTreeID": "1187",
+        "TraitCurrencyID": "4225"
+      },
+      {
+        "ID": "5101",
+        "_Index": "0",
+        "TraitTreeID": "1188",
+        "TraitCurrencyID": "4225"
+      },
+      {
+        "ID": "5102",
+        "_Index": "0",
+        "TraitTreeID": "1189",
+        "TraitCurrencyID": "4225"
+      }
+    ],
+    "legacy_trait_tree_x_cost_db2": [
+      {
+        "ID": "46",
+        "TraitTreeID": "1187",
+        "TraitCostID": "4843"
+      },
+      {
+        "ID": "47",
+        "TraitTreeID": "1188",
+        "TraitCostID": "4844"
+      },
+      {
+        "ID": "48",
+        "TraitTreeID": "1189",
+        "TraitCostID": "4846"
+      }
+    ],
+    "legacy_rewards_ptr_1602_db2": [
+      {
+        "ID": "1",
+        "Field_12_1_7_70986_000_lang": "",
+        "Field_12_1_7_70986_001_lang": "Join a shootout with your air rifle. You and other players with this rifle can Stun each other. Even keeps score!|n|n|cFFFFFFFFVisit Innkeeper Wiley in Ratchet to claim your reward.|R",
+        "Field_12_1_7_70986_002_lang": "Replica Ironforge Air Rifle",
+        "Field_12_1_7_70986_003": "15",
+        "Field_12_1_7_70986_004": "0",
+        "Field_12_1_7_70986_005": "276236",
+        "Field_12_1_7_70986_006": "96339",
+        "Field_12_1_7_70986_007": "99996",
+        "Field_12_1_7_70986_008": "0",
+        "Field_12_1_7_70986_009": "135614"
+      },
+      {
+        "ID": "2",
+        "Field_12_1_7_70986_000_lang": "Spectral Bear Cub",
+        "Field_12_1_7_70986_001_lang": "Summons a tiny spectral bear cub as your companion.|n|n|cFFFFFFFFVisit Innkeeper Wiley in Ratchet to claim your reward.|R",
+        "Field_12_1_7_70986_002_lang": "Spectral Bear Cub",
+        "Field_12_1_7_70986_003": "25",
+        "Field_12_1_7_70986_004": "0",
+        "Field_12_1_7_70986_005": "277714",
+        "Field_12_1_7_70986_006": "96383",
+        "Field_12_1_7_70986_007": "99997",
+        "Field_12_1_7_70986_008": "0",
+        "Field_12_1_7_70986_009": "294471"
+      },
+      {
+        "ID": "3",
+        "Field_12_1_7_70986_000_lang": "Spectral Bear Tabard",
+        "Field_12_1_7_70986_001_lang": "Show your dedication with this spectral bear-themed tabard.|n|n|cFFFFFFFFVisit Innkeeper Wiley in Ratchet to claim your reward.|R",
+        "Field_12_1_7_70986_002_lang": "Spectral Bear Tabard",
+        "Field_12_1_7_70986_003": "40",
+        "Field_12_1_7_70986_004": "0",
+        "Field_12_1_7_70986_005": "277717",
+        "Field_12_1_7_70986_006": "96384",
+        "Field_12_1_7_70986_007": "99998",
+        "Field_12_1_7_70986_008": "0",
+        "Field_12_1_7_70986_009": "7941423"
+      },
+      {
+        "ID": "4",
+        "Field_12_1_7_70986_000_lang": "Reins of the Spectral Bear",
+        "Field_12_1_7_70986_001_lang": "Summons and dismisses an Epic rideable spectral bear mount that moves at 100% increased speed.|n|n|cFFFFFFFFVisit Innkeeper Wiley in Ratchet to claim your reward.|R",
+        "Field_12_1_7_70986_002_lang": "Reins of the Spectral Bear",
+        "Field_12_1_7_70986_003": "55",
+        "Field_12_1_7_70986_004": "0",
+        "Field_12_1_7_70986_005": "277718",
+        "Field_12_1_7_70986_006": "96385",
+        "Field_12_1_7_70986_007": "99999",
+        "Field_12_1_7_70986_008": "0",
+        "Field_12_1_7_70986_009": "3753812"
+      }
+    ],
+    "legacy_hotfixes": [
+      {
+        "date": "2026-11-13",
+        "post_id": 30899768,
+        "note": "Quick and the Dead reduces Divine Spirit mana cost; Balnazzar counts toward Master Spelunker"
+      },
+      {
+        "date": "2026-11-17",
+        "post_id": 30961910,
+        "note": "Reagent Economy should no longer randomly stop working"
+      },
+      {
+        "date": "2026-11-25",
+        "post_id": 31066529,
+        "note": "Fixed PvP Legacy achievements when already Exalted; Lord Valthalak Laid to Rest grants Legacy credit; Reinforce reduces durability loss by 8/16/24/32/40%; Quick and the Dead makes Shadowform, Moonkin Form, Travel Form, Trueshot Aura free"
+      },
+      {
+        "date": "2026-12-17",
+        "post_id": 31374554,
+        "note": "Fixed Conquerer of the Deeps credit for Del'lynar Songwood and Sonya Darkhallow"
+      }
+    ]
+  },
+  "metaforge_legacy_perks": {
+    "_meta": {
+      "verified_at": "2026-12-18T15:38:19+05:30",
+      "verified_at_utc": "2026-12-18T10:08:19Z",
+      "collected_at": "2026-12-18T15:32:52+05:30",
+      "collected_at_utc": "2026-12-18T10:02:52Z",
+      "source_page_url": "https://metaforge.app/wow-forever/database/legacy-perks",
+      "source_data_url": "https://metaforge.app/wow-forever/database/legacy-perks/__data.json",
+      "trimmed": false,
+      "list_count": null
+    },
+    "slug": "legacy-perks",
+    "root_meta": {
+      "latestReleaseDate": "2026-12-15",
+      "recentReleaseIds": [
+        "web-2026-12-15",
+        "overwolf-1.12.4",
+        "web-2026-12-14",
+        "web-2026-12-13",
+        "web-2026-12-12",
+        "web-2026-12-11",
+        "web-2026-12-10",
+        "web-2026-12-08",
+        "web-2026-12-07",
+        "overwolf-1.12.2",
+        "web-2026-12-06",
+        "web-2026-12-05",
+        "web-2026-12-04",
+        "overwolf-1.12.0",
+        "web-2026-12-03",
+        "overwolf-1.11.0",
+        "web-2026-12-02",
+        "web-2026-12-01",
+        "web-2026-11-28",
+        "web-2026-11-27"
+      ]
+    },
+    "database_nav": {
+      "tabs": [
+        {
+          "tab": "achievements",
+          "count": 274,
+          "icon": "achievement_zone_dunmorogh"
+        },
+        {
+          "tab": "companions",
+          "count": 129,
+          "icon": "inv_crate_01"
+        },
+        {
+          "tab": "creatures",
+          "count": 3527,
+          "icon": "spell_shadow_raisedead"
+        },
+        {
+          "tab": "currencies",
+          "count": 5,
+          "icon": "inv_misc_ticket_darkmoon_01"
+        },
+        {
+          "tab": "dungeons",
+          "count": 43,
+          "icon": "lfgicon-shadowfangkeep"
+        },
+        {
+          "tab": "enchants",
+          "count": 551,
+          "icon": "temp"
+        },
+        {
+          "tab": "events",
+          "count": 24,
+          "icon": "calendar_fireworks"
+        },
+        {
+          "tab": "factions",
+          "count": 75,
+          "icon": null
+        },
+        {
+          "tab": "item_sets",
+          "count": 221,
+          "icon": "inv_chest_leather_07"
+        },
+        {
+          "tab": "legacy_perks",
+          "count": 26,
+          "icon": "achievement_profession_chefhat"
+        },
+        {
+          "tab": "mounts",
+          "count": 155,
+          "icon": "ability_mount_ridinghorse"
+        },
+        {
+          "tab": "npcs",
+          "count": 3353,
+          "icon": "inv_misc_head_human_01"
+        },
+        {
+          "tab": "objects",
+          "count": 101,
+          "icon": "inv_misc_herb_13"
+        },
+        {
+          "tab": "pet_families",
+          "count": 19,
+          "icon": "ability_hunter_pet_bat"
+        },
+        {
+          "tab": "pets",
+          "count": 537,
+          "icon": "ability_hunter_pet_spider"
+        },
+        {
+          "tab": "quests",
+          "count": 4272,
+          "icon": null
+        },
+        {
+          "tab": "raids",
+          "count": 10,
+          "icon": "lfgicon-emeralddream"
+        },
+        {
+          "tab": "spells",
+          "count": 487,
+          "icon": "spell_nature_nullifypoison_02"
+        },
+        {
+          "tab": "statistics",
+          "count": 207,
+          "icon": "trade_engineering"
+        },
+        {
+          "tab": "titles",
+          "count": 43,
+          "icon": null
+        },
+        {
+          "tab": "toys",
+          "count": 12,
+          "icon": "inv_misc_orb_02"
+        },
+        {
+          "tab": "zones",
+          "count": 52,
+          "icon": "achievement_zone_durotar"
+        }
+      ],
+      "subcategories": {
+        "spells": [
+          "Druid - Balance",
+          "Druid - Feral Combat",
+          "Druid - Restoration",
+          "Hunter - Beast Mastery",
+          "Hunter - Marksmanship",
+          "Hunter - Survival",
+          "Mage - Arcane",
+          "Mage - Fire",
+          "Mage - Frost",
+          "Paladin - Holy",
+          "Paladin - Protection",
+          "Paladin - Retribution",
+          "Priest - Discipline",
+          "Priest - Holy",
+          "Priest - Shadow Magic",
+          "Rogue - Assassination",
+          "Rogue - Combat",
+          "Rogue - Subtlety",
+          "Shaman - Elemental Combat",
+          "Shaman - Enhancement",
+          "Shaman - Restoration",
+          "Warlock - Affliction",
+          "Warlock - Demonology",
+          "Warlock - Destruction",
+          "Warrior - Arms",
+          "Warrior - Fury",
+          "Warrior - Protection"
+        ],
+        "achievements": [
+          "Adventure",
+          "Alchemy",
+          "Blacksmithing",
+          "Boss Kills",
+          "Druid",
+          "Dungeons",
+          "Eastern Kingdoms",
+          "Enchanting",
+          "Engineering",
+          "Explorer",
+          "Hunter",
+          "Kalimdor",
+          "Leatherworking",
+          "Mage",
+          "Paladin",
+          "Priest",
+          "Raids",
+          "Ranks",
+          "Reputations",
+          "Rogue",
+          "Season Journey",
+          "Shaman",
+          "Statistics",
+          "Tailoring",
+          "Tier 1 Gear",
+          "Warlock",
+          "Warrior"
+        ],
+        "statistics": [
+          "Battlegrounds",
+          "Boss Kills",
+          "Character",
+          "Combat",
+          "Consumables",
+          "Creatures",
+          "Deaths",
+          "Dungeons & Raids",
+          "Dungeons and Raids",
+          "Gear",
+          "Honorable Kills",
+          "Killing Blows",
+          "Kills",
+          "Player vs. Player",
+          "Professions",
+          "Quests",
+          "Reputation",
+          "Resurrection",
+          "Secondary Skills",
+          "Skills",
+          "Social",
+          "Travel",
+          "Wealth",
+          "World"
+        ],
+        "pets": [
+          "Bat",
+          "Bear",
+          "Bird of Prey",
+          "Boar",
+          "Carrion Bird",
+          "Cat",
+          "Crab",
+          "Crocolisk",
+          "Gorilla",
+          "Hyena",
+          "Raptor",
+          "Scorpid",
+          "Spider",
+          "Tallstrider",
+          "Turtle",
+          "Wind Serpent",
+          "Wolf"
+        ],
+        "mounts": [
+          "Fast",
+          "Very fast",
+          "Very Fast"
+        ],
+        "quests": [
+          "Ahn'Qiraj",
+          "Ahn'Qiraj Temple",
+          "Ahn'Qiraj War",
+          "Alcaz Island",
+          "Alchemy",
+          "Alterac Mountains",
+          "Alterac Valley",
+          "Anvilmar",
+          "Arathi Basin",
+          "Arathi Highlands",
+          "Ashenvale",
+          "Azshara",
+          "Badlands",
+          "Blackfathom Deeps",
+          "Blackmaw Hold",
+          "Blackrock Depths",
+          "Blackrock Mountain",
+          "Blackrock Spire",
+          "Blacksmithing",
+          "Blackwing Lair",
+          "Blasted Lands",
+          "Booty Bay",
+          "Brewfest",
+          "Burning Steppes",
+          "Camping",
+          "Coldridge Valley",
+          "Crafting",
+          "Dalaran",
+          "Darkmoon Faire",
+          "Darkshore",
+          "Darkspear Islands",
+          "Darnassus",
+          "Deadmines",
+          "Deathknell",
+          "Deeprun Tram",
+          "Desolace",
+          "Dire Maul",
+          "Druid",
+          "Dun Morogh",
+          "Dungeon Finder",
+          "Durotar",
+          "Duskwood",
+          "Dustwallow Marsh",
+          "Eastern Plaguelands",
+          "Elwynn Forest",
+          "Engineering",
+          "Epic",
+          "Excavation Site: Wetlands",
+          "Feathermoon Stronghold",
+          "Felwood",
+          "Feralas",
+          "Field of Giants",
+          "Fishing",
+          "Gnomeregan",
+          "Herbalism",
+          "Hillsbrad Foothills",
+          "Hunter",
+          "Inscription",
+          "Ironforge",
+          "Kharanos",
+          "Leatherworking",
+          "Legendary",
+          "Loch Modan",
+          "Lunar Festival",
+          "Mage",
+          "Maraudon",
+          "Midsummer",
+          "Molten Core",
+          "Moonglade",
+          "Mulgore",
+          "Naxxramas",
+          "Night Elf",
+          "Northshire Abbey",
+          "Northshire Valley",
+          "Onyxia's Lair",
+          "Orgrimmar",
+          "Paladin",
+          "Pilgrim's Bounty",
+          "Priest",
+          "Ragefire Chasm",
+          "Razorfen Downs",
+          "Razorfen Kraul",
+          "Red Cloud Mesa",
+          "Redridge Mountains",
+          "Rogue",
+          "Ruins of Ahn'Qiraj",
+          "Ruins of Lordaeron",
+          "Rut'theran Village",
+          "Scarlet Monastery",
+          "Scholomance",
+          "Searing Gorge",
+          "Seasonal",
+          "Shadowfang Keep",
+          "Shadowglen",
+          "Shaman",
+          "Shen'dralas",
+          "Silithus",
+          "Silverpine Forest",
+          "Special",
+          "Special Quests",
+          "Stonetalon Mountains",
+          "Stonewrought Dam",
+          "Stormwind City",
+          "Stranglethorn Vale",
+          "Stratholme",
+          "Sunken Temple",
+          "Swamp of Sorrows",
+          "Tailoring",
+          "Tanaris",
+          "Teldrassil",
+          "The Barrens",
+          "The Deadmines",
+          "The Hall of Thanes",
+          "The Hinterlands",
+          "The Stockade",
+          "Thoradin's Wall",
+          "Thousand Needles",
+          "Thunder Bluff",
+          "Timbermaw Hold",
+          "Tirisfal Glades",
+          "Treasure Map",
+          "Uldaman",
+          "Un'Goro Crater",
+          "Undercity",
+          "Valley of Trials",
+          "Wailing Caverns",
+          "Warlock",
+          "Warrior",
+          "Warsong Gulch",
+          "Western Plaguelands",
+          "Westfall",
+          "Wetlands",
+          "Winterspring",
+          "Zephras Isle",
+          "Zone Quests",
+          "Zul'Farrak",
+          "Zul'Gurub"
+        ],
+        "creatures": [
+          "Beast",
+          "Critter",
+          "Demon",
+          "Dragonkin",
+          "Elemental",
+          "Giant",
+          "Humanoid",
+          "Mechanical",
+          "Other",
+          "Undead"
+        ],
+        "factions": [
+          "Alliance",
+          "Alliance Forces",
+          "Horde",
+          "Horde Forces",
+          "Other",
+          "Steamwheedle Cartel"
+        ],
+        "titles": [
+          "Title after name",
+          "Title before name"
+        ],
+        "companions": [
+          "Aquatic",
+          "Beast",
+          "Critter",
+          "Dragonkin",
+          "Elemental",
+          "Flying",
+          "Humanoid",
+          "Magic"
+        ],
+        "enchants": [
+          "Permanent",
+          "Temporary"
+        ],
+        "zones": [
+          "Eastern Kingdoms",
+          "Kalimdor",
+          "Zephras Isle"
+        ],
+        "npcs": [
+          "Flight Master",
+          "Quest Giver",
+          "Quest Givers",
+          "Trainer",
+          "Vendor"
+        ],
+        "item-sets": [
+          "Epic",
+          "Rare",
+          "Uncommon"
+        ],
+        "objects": [
+          "Fishing",
+          "Herbs",
+          "Mining",
+          "Treasure"
+        ],
+        "legacy-perks": [
+          "Adventure",
+          "Professions",
+          "Resourcefulness"
+        ],
+        "events": [
+          "Recurring",
+          "Scheduled"
+        ],
+        "weapons": [
+          "Axe",
+          "Bows",
+          "Crossbows",
+          "Dagger",
+          "Daggers",
+          "Fishing Pole",
+          "Fist Weapons",
+          "Guns",
+          "Mace",
+          "Miscellaneous",
+          "One-Handed Axes",
+          "One-Handed Maces",
+          "One-Handed Swords",
+          "Polearms",
+          "Staves",
+          "Thrown",
+          "Two-Handed Axes",
+          "Two-Handed Maces",
+          "Two-Handed Swords",
+          "Wands"
+        ],
+        "armor": [
+          "Cloaks",
+          "Cloth",
+          "Cosmetic",
+          "Idols",
+          "Leather",
+          "Librams",
+          "Mail",
+          "Miscellaneous",
+          "Necklaces",
+          "Off-hands",
+          "Plate",
+          "Rings",
+          "Shields",
+          "Shirts",
+          "Tabards",
+          "Totems",
+          "Trinkets"
+        ],
+        "recipes": [
+          "Alchemy",
+          "Blacksmithing",
+          "Book",
+          "Books",
+          "Class Books",
+          "Cooking",
+          "Enchanting",
+          "Engineering",
+          "First Aid",
+          "Fishing",
+          "Leatherworking",
+          "Tailoring"
+        ],
+        "miscellaneous": [
+          "Holiday",
+          "Junk",
+          "Mount",
+          "Other",
+          "Pet",
+          "Reagent"
+        ],
+        "trade-goods": [
+          "Cloth",
+          "Cooking",
+          "Dyes",
+          "Elemental",
+          "Enchanting",
+          "Flux",
+          "Gems",
+          "Herb",
+          "Leather",
+          "Metal & Stone",
+          "Other",
+          "Parts",
+          "Spices",
+          "Vials"
+        ],
+        "consumables": [
+          "Bandages",
+          "Devices",
+          "Elixirs",
+          "Explosives",
+          "Flasks",
+          "Food & Drink",
+          "Item Enhancements",
+          "Other",
+          "Permanent",
+          "Poisons",
+          "Potions",
+          "Scrolls",
+          "Temporary"
+        ],
+        "projectiles": [
+          "Arrow",
+          "Bullet"
+        ],
+        "containers": [
+          "Bag",
+          "Enchanting Bag",
+          "Herb Bag",
+          "Leatherworking Bag",
+          "Mining Bag",
+          "Reagent Bag",
+          "Soul Bag"
+        ],
+        "quivers": [
+          "Ammo Pouch",
+          "Quiver"
+        ]
+      },
+      "subcategoryLabels": {}
+    },
+    "page_data": {
+      "kind": "entries",
+      "tab": "legacy-perks",
+      "list": {
+        "tab": "legacy_perks",
+        "subcategories": [
+          "Adventure",
+          "Professions",
+          "Resourcefulness"
+        ],
+        "zones": [],
+        "levelled": false,
+        "sided": false,
+        "entries": [
+          {
+            "row": 2,
+            "tab": "legacy_perks",
+            "icon": "inv_misc_coin_06",
+            "name": "Bartering",
+            "slug": "bartering",
+            "tree": "Professions",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "Reduces the gold price of items from all vendors by 5%."
+              },
+              {
+                "rank": 2,
+                "description": "Reduces the gold price of items from all vendors by 10%."
+              }
+            ],
+            "column": 2,
+            "summary": "Bartering is a Legacy perk in the Professions tree with 2 ranks. It unlocks after 5 points spent in Professions.",
+            "used_in": [],
+            "max_ranks": 2,
+            "dropped_by": [],
+            "tree_index": 1,
+            "description": "Reduces the gold price of items from all vendors by 5%.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Professions",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [],
+            "points_required_in_tree": 5,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 3,
+            "tab": "legacy_perks",
+            "icon": "inv_misc_bag_18",
+            "name": "Bountiful Harvest",
+            "slug": "bountiful-harvest",
+            "tree": "Professions",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "You are 20% more likely to discover Scarce materials from Mining, Herbalism, and Skinning."
+              },
+              {
+                "rank": 2,
+                "description": "You are 40% more likely to discover Scarce materials from Mining, Herbalism, and Skinning."
+              },
+              {
+                "rank": 3,
+                "description": "You are 60% more likely to discover Scarce materials from Mining, Herbalism, and Skinning."
+              },
+              {
+                "rank": 4,
+                "description": "You are 80% more likely to discover Scarce materials from Mining, Herbalism, and Skinning."
+              },
+              {
+                "rank": 5,
+                "description": "You are 100% more likely to discover Scarce materials from Mining, Herbalism, and Skinning."
+              }
+            ],
+            "column": 1,
+            "summary": "Bountiful Harvest is a Legacy perk in the Professions tree with 5 ranks.",
+            "used_in": [],
+            "max_ranks": 5,
+            "dropped_by": [],
+            "tree_index": 1,
+            "description": "You are 20% more likely to discover Scarce materials from Mining, Herbalism, and Skinning.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Professions",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [],
+            "points_required_in_tree": 0,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 2,
+            "tab": "legacy_perks",
+            "icon": "inv_misc_book_08",
+            "name": "Dedicated Study",
+            "slug": "dedicated-study",
+            "tree": "Professions",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "Increases your skill by 1 in your lowest tradeskill among your Primary and Secondary tradeskills. If you have already reached 300 skill in your two current Primary Tradeskills and all three Secondary Tradeskills, you will gain 2 to 4 of a random Elemental Essence."
+              }
+            ],
+            "column": 3,
+            "summary": "Dedicated Study is a Legacy perk in the Professions tree with 1 rank. It unlocks after 10 points spent in Professions.",
+            "used_in": [],
+            "max_ranks": 1,
+            "dropped_by": [],
+            "tree_index": 1,
+            "description": "Increases your skill by 1 in your lowest tradeskill among your Primary and Secondary tradeskills. If you have already reached 300 skill in your two current Primary Tradeskills and all three Secondary Tradeskills, you will gain 2 to 4 of a random Elemental Essence.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Professions",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [
+              {
+                "name": "Bartering",
+                "slug": "bartering"
+              }
+            ],
+            "points_required_in_tree": 10,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 5,
+            "tab": "legacy_perks",
+            "icon": "inv_scroll_03",
+            "name": "Diplomat",
+            "slug": "diplomat",
+            "tree": "Resourcefulness",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "Increases your reputation gains by 2%."
+              },
+              {
+                "rank": 2,
+                "description": "Increases your reputation gains by 4%."
+              },
+              {
+                "rank": 3,
+                "description": "Increases your reputation gains by 6%."
+              },
+              {
+                "rank": 4,
+                "description": "Increases your reputation gains by 8%."
+              },
+              {
+                "rank": 5,
+                "description": "Increases your reputation gains by 10%."
+              }
+            ],
+            "column": 2,
+            "summary": "Diplomat is a Legacy perk in the Resourcefulness tree with 5 ranks. It unlocks after 5 points spent in Resourcefulness.",
+            "used_in": [],
+            "max_ranks": 5,
+            "dropped_by": [],
+            "tree_index": 3,
+            "description": "Increases your reputation gains by 2%.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Resourcefulness",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [],
+            "points_required_in_tree": 5,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 3,
+            "tab": "legacy_perks",
+            "icon": "inv_fishingchair",
+            "name": "Field Guide",
+            "slug": "field-guide",
+            "tree": "Adventure",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "Reduces your cooldown on adding Camp features by 8%"
+              },
+              {
+                "rank": 2,
+                "description": "Reduces your cooldown on adding Camp features by 17%"
+              },
+              {
+                "rank": 3,
+                "description": "Reduces your cooldown on adding Camp features by 25%"
+              }
+            ],
+            "column": 2,
+            "summary": "Field Guide is a Legacy perk in the Adventure tree with 3 ranks. It unlocks after 5 points spent in Adventure.",
+            "used_in": [],
+            "max_ranks": 3,
+            "dropped_by": [],
+            "tree_index": 2,
+            "description": "Reduces your cooldown on adding Camp features by 8%",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Adventure",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [],
+            "points_required_in_tree": 5,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 5,
+            "tab": "legacy_perks",
+            "icon": "inv_misc_bandage_05",
+            "name": "Field Medicine",
+            "slug": "field-medicine",
+            "tree": "Adventure",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "Reduces the duration of the Recently Bandaged effect by 5 sec when you use a bandage. Ineffective in dungeons, raids, and battlegrounds."
+              },
+              {
+                "rank": 2,
+                "description": "Reduces the duration of the Recently Bandaged effect by 10 sec when you use a bandage. Ineffective in dungeons, raids, and battlegrounds."
+              }
+            ],
+            "column": 2,
+            "summary": "Field Medicine is a Legacy perk in the Adventure tree with 2 ranks. It unlocks after 5 points spent in Adventure.",
+            "used_in": [],
+            "max_ranks": 2,
+            "dropped_by": [],
+            "tree_index": 2,
+            "description": "Reduces the duration of the Recently Bandaged effect by 5 sec when you use a bandage. Ineffective in dungeons, raids, and battlegrounds.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Adventure",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [],
+            "points_required_in_tree": 5,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 1,
+            "tab": "legacy_perks",
+            "icon": "achievement_bg_winwsg",
+            "name": "For Great Honor",
+            "slug": "for-great-honor",
+            "tree": "Resourcefulness",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "Increases Honor Points gained by 2%."
+              },
+              {
+                "rank": 2,
+                "description": "Increases Honor Points gained by 4%."
+              },
+              {
+                "rank": 3,
+                "description": "Increases Honor Points gained by 6%."
+              },
+              {
+                "rank": 4,
+                "description": "Increases Honor Points gained by 8%."
+              },
+              {
+                "rank": 5,
+                "description": "Increases Honor Points gained by 10%."
+              }
+            ],
+            "column": 2,
+            "summary": "For Great Honor is a Legacy perk in the Resourcefulness tree with 5 ranks. It unlocks after 5 points spent in Resourcefulness.",
+            "used_in": [],
+            "max_ranks": 5,
+            "dropped_by": [],
+            "tree_index": 3,
+            "description": "Increases Honor Points gained by 2%.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Resourcefulness",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [],
+            "points_required_in_tree": 5,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 3,
+            "tab": "legacy_perks",
+            "icon": "achievement_guild_ridelikethewind",
+            "name": "Frequent Flier",
+            "slug": "frequent-flier",
+            "tree": "Adventure",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "You receive a 50% discount on all flight paths, and your flight path mount flies 20% faster."
+              }
+            ],
+            "column": 3,
+            "summary": "Frequent Flier is a Legacy perk in the Adventure tree with 1 rank. It unlocks after 10 points spent in Adventure.",
+            "used_in": [],
+            "max_ranks": 1,
+            "dropped_by": [],
+            "tree_index": 2,
+            "description": "You receive a 50% discount on all flight paths, and your flight path mount flies 20% faster.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Adventure",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [
+              {
+                "name": "Field Guide",
+                "slug": "field-guide"
+              }
+            ],
+            "points_required_in_tree": 10,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 2,
+            "tab": "legacy_perks",
+            "icon": "inv_misc_food_64",
+            "name": "Gourmand",
+            "slug": "gourmand",
+            "tree": "Resourcefulness",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "Increases the duration of beneficial effects from eating food by 33%."
+              },
+              {
+                "rank": 2,
+                "description": "Increases the duration of beneficial effects from eating food by 67%."
+              },
+              {
+                "rank": 3,
+                "description": "Increases the duration of beneficial effects from eating food by 100%."
+              }
+            ],
+            "column": 1,
+            "summary": "Gourmand is a Legacy perk in the Resourcefulness tree with 3 ranks.",
+            "used_in": [],
+            "max_ranks": 3,
+            "dropped_by": [],
+            "tree_index": 3,
+            "description": "Increases the duration of beneficial effects from eating food by 33%.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Resourcefulness",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [],
+            "points_required_in_tree": 0,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 1,
+            "tab": "legacy_perks",
+            "icon": "spell_shadow_detectlesserinvisibility",
+            "name": "High Alert",
+            "slug": "high-alert",
+            "tree": "Adventure",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "Increases your ability to detect nearby targets with Stealth as if your level were increased by 1. Ineffective in Battlegrounds."
+              },
+              {
+                "rank": 2,
+                "description": "Increases your ability to detect nearby targets with Stealth as if your level were increased by 2. Ineffective in Battlegrounds."
+              }
+            ],
+            "column": 2,
+            "summary": "High Alert is a Legacy perk in the Adventure tree with 2 ranks. It unlocks after 5 points spent in Adventure.",
+            "used_in": [],
+            "max_ranks": 2,
+            "dropped_by": [],
+            "tree_index": 2,
+            "description": "Increases your ability to detect nearby targets with Stealth as if your level were increased by 1. Ineffective in Battlegrounds.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Adventure",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [],
+            "points_required_in_tree": 5,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 5,
+            "tab": "legacy_perks",
+            "icon": "inv_misc_basket_04",
+            "name": "Luremaster",
+            "slug": "luremaster",
+            "tree": "Professions",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "While fishing with a Lure active, you have a 25% chance to catch an extra fish."
+              },
+              {
+                "rank": 2,
+                "description": "While fishing with a Lure active, you have a 50% chance to catch an extra fish."
+              }
+            ],
+            "column": 2,
+            "summary": "Luremaster is a Legacy perk in the Professions tree with 2 ranks. It unlocks after 5 points spent in Professions.",
+            "used_in": [],
+            "max_ranks": 2,
+            "dropped_by": [],
+            "tree_index": 1,
+            "description": "While fishing with a Lure active, you have a 25% chance to catch an extra fish.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Professions",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [],
+            "points_required_in_tree": 5,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 1,
+            "tab": "legacy_perks",
+            "icon": "achievement_profession_chefhat",
+            "name": "Master Chef",
+            "slug": "master-chef",
+            "tree": "Professions",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "Your cooking recipes have a 10% chance to create an extra result."
+              },
+              {
+                "rank": 2,
+                "description": "Your cooking recipes have a 20% chance to create an extra result."
+              },
+              {
+                "rank": 3,
+                "description": "Your cooking recipes have a 30% chance to create an extra result."
+              },
+              {
+                "rank": 4,
+                "description": "Your cooking recipes have a 40% chance to create an extra result."
+              },
+              {
+                "rank": 5,
+                "description": "Your cooking recipes have a 50% chance to create an extra result."
+              }
+            ],
+            "column": 2,
+            "summary": "Master Chef is a Legacy perk in the Professions tree with 5 ranks. It unlocks after 5 points spent in Professions.",
+            "used_in": [],
+            "max_ranks": 5,
+            "dropped_by": [],
+            "tree_index": 1,
+            "description": "Your cooking recipes have a 10% chance to create an extra result.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Professions",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [],
+            "points_required_in_tree": 5,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 3,
+            "tab": "legacy_perks",
+            "icon": "racial_dwarf_findtreasure",
+            "name": "Performance Bonus",
+            "slug": "performance-bonus",
+            "tree": "Professions",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "You have a 5% chance to receive 100% increased Merchant's Favor when you turn in a crate to the Azeroth Commerce Authority or Durotar Supply and Logistics."
+              },
+              {
+                "rank": 2,
+                "description": "You have a 10% chance to receive 100% increased Merchant's Favor when you turn in a crate to the Azeroth Commerce Authority or Durotar Supply and Logistics."
+              },
+              {
+                "rank": 3,
+                "description": "You have a 15% chance to receive 100% increased Merchant's Favor when you turn in a crate to the Azeroth Commerce Authority or Durotar Supply and Logistics."
+              }
+            ],
+            "column": 2,
+            "summary": "Performance Bonus is a Legacy perk in the Professions tree with 3 ranks. It unlocks after 5 points spent in Professions.",
+            "used_in": [],
+            "max_ranks": 3,
+            "dropped_by": [],
+            "tree_index": 1,
+            "description": "You have a 5% chance to receive 100% increased Merchant's Favor when you turn in a crate to the Azeroth Commerce Authority or Durotar Supply and Logistics.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Professions",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [
+              {
+                "name": "Bountiful Harvest",
+                "slug": "bountiful-harvest"
+              }
+            ],
+            "points_required_in_tree": 5,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 2,
+            "tab": "legacy_perks",
+            "icon": "spell_misc_emotionhappy",
+            "name": "Permanence",
+            "slug": "permanence",
+            "tree": "Resourcefulness",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "Your class abilities which grant long-duration stat or attribute benefits to all party or raid members last 50% longer, and the benefits you gain from resting at a camp last 50% longer."
+              },
+              {
+                "rank": 2,
+                "description": "Your class abilities which grant long-duration stat or attribute benefits to all party or raid members last 100% longer, and the benefits you gain from resting at a camp last 100% longer."
+              }
+            ],
+            "column": 2,
+            "summary": "Permanence is a Legacy perk in the Resourcefulness tree with 2 ranks. It unlocks after 5 points spent in Resourcefulness.",
+            "used_in": [],
+            "max_ranks": 2,
+            "dropped_by": [],
+            "tree_index": 3,
+            "description": "Your class abilities which grant long-duration stat or attribute benefits to all party or raid members last 50% longer, and the benefits you gain from resting at a camp last 50% longer.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Resourcefulness",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [
+              {
+                "name": "Gourmand",
+                "slug": "gourmand"
+              }
+            ],
+            "points_required_in_tree": 5,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 3,
+            "tab": "legacy_perks",
+            "icon": "inv_misc_candle_02",
+            "name": "Reagent Economy",
+            "slug": "reagent-economy",
+            "tree": "Resourcefulness",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "Your class abilities no longer require reagents purchaseable from vendors."
+              }
+            ],
+            "column": 3,
+            "summary": "Reagent Economy is a Legacy perk in the Resourcefulness tree with 1 rank. It unlocks after 10 points spent in Resourcefulness.",
+            "used_in": [],
+            "max_ranks": 1,
+            "dropped_by": [],
+            "tree_index": 3,
+            "description": "Your class abilities no longer require reagents purchaseable from vendors.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Resourcefulness",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [
+              {
+                "name": "The Quick and the Dead",
+                "slug": "the-quick-and-the-dead"
+              }
+            ],
+            "points_required_in_tree": 10,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 5,
+            "tab": "legacy_perks",
+            "icon": "inv_misc_armorkit_17",
+            "name": "Reinforce",
+            "slug": "reinforce",
+            "tree": "Resourcefulness",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "You take 8% less durability loss when you die."
+              },
+              {
+                "rank": 2,
+                "description": "You take 16% less durability loss when you die."
+              },
+              {
+                "rank": 3,
+                "description": "You take 24% less durability loss when you die."
+              },
+              {
+                "rank": 4,
+                "description": "You take 32% less durability loss when you die."
+              },
+              {
+                "rank": 5,
+                "description": "You take 40% less durability loss when you die."
+              }
+            ],
+            "column": 1,
+            "summary": "Reinforce is a Legacy perk in the Resourcefulness tree with 5 ranks.",
+            "used_in": [],
+            "max_ranks": 5,
+            "dropped_by": [],
+            "tree_index": 3,
+            "description": "You take 8% less durability loss when you die.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Resourcefulness",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [],
+            "points_required_in_tree": 0,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 2,
+            "tab": "legacy_perks",
+            "icon": "ability_marksmanship",
+            "name": "Talented",
+            "slug": "talented",
+            "tree": "Adventure",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "You gain talent points every level starting at level 9 instead of starting at level 10, but you still may not have more than 51 total talent points."
+              }
+            ],
+            "column": 2,
+            "summary": "Talented is a Legacy perk in the Adventure tree with 1 rank. It unlocks after 5 points spent in Adventure.",
+            "used_in": null,
+            "max_ranks": 1,
+            "dropped_by": null,
+            "tree_index": 2,
+            "description": "You gain talent points every level starting at level 9 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+            "placeholder": null,
+            "produced_by": null,
+            "subcategory": "Adventure",
+            "shop_sources": null,
+            "chest_sources": null,
+            "gather_points": null,
+            "obtained_from": null,
+            "prerequisites": [
+              {
+                "name": "Well Rested",
+                "slug": "well-rested"
+              }
+            ],
+            "points_required_in_tree": 5,
+            "reward_for_achievements": null
+          },
+          {
+            "row": 2,
+            "tab": "legacy_perks",
+            "icon": "ability_marksmanship",
+            "name": "Talented",
+            "slug": "talented-2",
+            "tree": "Adventure",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "You gain talent points every level starting at level 9 instead of starting at level 10, but you still may not have more than 51 total talent points."
+              }
+            ],
+            "column": 2,
+            "summary": "Talented is a Legacy perk in the Adventure tree with 1 rank. It unlocks after 5 points spent in Adventure.",
+            "used_in": [],
+            "max_ranks": 1,
+            "dropped_by": [],
+            "tree_index": 2,
+            "description": "You gain talent points every level starting at level 9 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Adventure",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [
+              {
+                "name": "Well Rested",
+                "slug": "well-rested"
+              }
+            ],
+            "points_required_in_tree": 5,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 2,
+            "tab": "legacy_perks",
+            "icon": "ability_marksmanship",
+            "name": "Talented",
+            "slug": "talented-3",
+            "tree": "Adventure",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "You gain talent points every level starting at level 8 instead of starting at level 10, but you still may not have more than 51 total talent points."
+              }
+            ],
+            "column": 2,
+            "summary": "Talented is a Legacy perk in the Adventure tree with 1 rank. It unlocks after 5 points spent in Adventure.",
+            "used_in": [],
+            "max_ranks": 1,
+            "dropped_by": [],
+            "tree_index": 2,
+            "description": "You gain talent points every level starting at level 8 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Adventure",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [
+              {
+                "name": "Well Rested",
+                "slug": "well-rested"
+              }
+            ],
+            "points_required_in_tree": 5,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 2,
+            "tab": "legacy_perks",
+            "icon": "ability_marksmanship",
+            "name": "Talented",
+            "slug": "talented-4",
+            "tree": "Adventure",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "You gain talent points every level starting at level 7 instead of starting at level 10, but you still may not have more than 51 total talent points."
+              }
+            ],
+            "column": 2,
+            "summary": "Talented is a Legacy perk in the Adventure tree with 1 rank. It unlocks after 5 points spent in Adventure.",
+            "used_in": [],
+            "max_ranks": 1,
+            "dropped_by": [],
+            "tree_index": 2,
+            "description": "You gain talent points every level starting at level 7 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Adventure",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [
+              {
+                "name": "Well Rested",
+                "slug": "well-rested"
+              }
+            ],
+            "points_required_in_tree": 5,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 2,
+            "tab": "legacy_perks",
+            "icon": "ability_marksmanship",
+            "name": "Talented",
+            "slug": "talented-5",
+            "tree": "Adventure",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "You gain talent points every level starting at level 6 instead of starting at level 10, but you still may not have more than 51 total talent points."
+              }
+            ],
+            "column": 2,
+            "summary": "Talented is a Legacy perk in the Adventure tree with 1 rank. It unlocks after 5 points spent in Adventure.",
+            "used_in": [],
+            "max_ranks": 1,
+            "dropped_by": [],
+            "tree_index": 2,
+            "description": "You gain talent points every level starting at level 6 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Adventure",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [
+              {
+                "name": "Well Rested",
+                "slug": "well-rested"
+              }
+            ],
+            "points_required_in_tree": 5,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 2,
+            "tab": "legacy_perks",
+            "icon": "ability_marksmanship",
+            "name": "Talented",
+            "slug": "talented-6",
+            "tree": "Adventure",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "You gain talent points every level starting at level 5 instead of starting at level 10, but you still may not have more than 51 total talent points."
+              }
+            ],
+            "column": 2,
+            "summary": "Talented is a Legacy perk in the Adventure tree with 1 rank. It unlocks after 5 points spent in Adventure.",
+            "used_in": [],
+            "max_ranks": 1,
+            "dropped_by": [],
+            "tree_index": 2,
+            "description": "You gain talent points every level starting at level 5 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Adventure",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [
+              {
+                "name": "Well Rested",
+                "slug": "well-rested"
+              }
+            ],
+            "points_required_in_tree": 5,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 3,
+            "tab": "legacy_perks",
+            "icon": "spell_shadow_deadofnight",
+            "name": "The Quick and the Dead",
+            "slug": "the-quick-and-the-dead",
+            "tree": "Resourcefulness",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "Increases movement speed while dead by 5% and your helpful spells and abilities cost no resources for 1 min after being resurrected or until you enter combat."
+              },
+              {
+                "rank": 2,
+                "description": "Increases movement speed while dead by 10% and your helpful spells and abilities cost no resources for 2 min after being resurrected or until you enter combat."
+              }
+            ],
+            "column": 1,
+            "summary": "The Quick and the Dead is a Legacy perk in the Resourcefulness tree with 2 ranks.",
+            "used_in": [],
+            "max_ranks": 2,
+            "dropped_by": [],
+            "tree_index": 3,
+            "description": "Increases movement speed while dead by 5% and your helpful spells and abilities cost no resources for 1 min after being resurrected or until you enter combat.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Resourcefulness",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [],
+            "points_required_in_tree": 0,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 3,
+            "tab": "legacy_perks",
+            "icon": "ability_hunter_huntervswild",
+            "name": "Thrill of Adventure",
+            "slug": "thrill-of-adventure",
+            "tree": "Adventure",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "You gain 1% of your maximum Health and Mana over 10 sec each time you deliver the killing blow to a non-trivial enemy. Ineffective in dungeons, raids, and battlegrounds."
+              },
+              {
+                "rank": 2,
+                "description": "You gain 2% of your maximum Health and Mana over 10 sec each time you deliver the killing blow to a non-trivial enemy. Ineffective in dungeons, raids, and battlegrounds."
+              },
+              {
+                "rank": 3,
+                "description": "You gain 3% of your maximum Health and Mana over 10 sec each time you deliver the killing blow to a non-trivial enemy. Ineffective in dungeons, raids, and battlegrounds."
+              },
+              {
+                "rank": 4,
+                "description": "You gain 4% of your maximum Health and Mana over 10 sec each time you deliver the killing blow to a non-trivial enemy. Ineffective in dungeons, raids, and battlegrounds."
+              },
+              {
+                "rank": 5,
+                "description": "You gain 5% of your maximum Health and Mana over 10 sec each time you deliver the killing blow to a non-trivial enemy. Ineffective in dungeons, raids, and battlegrounds."
+              }
+            ],
+            "column": 1,
+            "summary": "Thrill of Adventure is a Legacy perk in the Adventure tree with 5 ranks.",
+            "used_in": [],
+            "max_ranks": 5,
+            "dropped_by": [],
+            "tree_index": 2,
+            "description": "You gain 1% of your maximum Health and Mana over 10 sec each time you deliver the killing blow to a non-trivial enemy. Ineffective in dungeons, raids, and battlegrounds.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Adventure",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [],
+            "points_required_in_tree": 0,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 2,
+            "tab": "legacy_perks",
+            "icon": "spell_nature_sleep",
+            "name": "Well Rested",
+            "slug": "well-rested",
+            "tree": "Adventure",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "Your rested experience accumulates 4% faster and your rested experience cap is increased by 4%."
+              },
+              {
+                "rank": 2,
+                "description": "Your rested experience accumulates 8% faster and your rested experience cap is increased by 8%."
+              },
+              {
+                "rank": 3,
+                "description": "Your rested experience accumulates 12% faster and your rested experience cap is increased by 12%."
+              },
+              {
+                "rank": 4,
+                "description": "Your rested experience accumulates 16% faster and your rested experience cap is increased by 16%."
+              },
+              {
+                "rank": 5,
+                "description": "Your rested experience accumulates 20% faster and your rested experience cap is increased by 20%."
+              }
+            ],
+            "column": 1,
+            "summary": "Well Rested is a Legacy perk in the Adventure tree with 5 ranks.",
+            "used_in": [],
+            "max_ranks": 5,
+            "dropped_by": [],
+            "tree_index": 2,
+            "description": "Your rested experience accumulates 4% faster and your rested experience cap is increased by 4%.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Adventure",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [],
+            "points_required_in_tree": 0,
+            "reward_for_achievements": []
+          },
+          {
+            "row": 2,
+            "tab": "legacy_perks",
+            "icon": "inv_misc_pocketwatch_03",
+            "name": "Working Overtime",
+            "slug": "working-overtime",
+            "tree": "Professions",
+            "ranks": [
+              {
+                "rank": 1,
+                "description": "Increases your chance to gain a skill increase from using any primary, secondary, or class-based tradeskill by 4%."
+              },
+              {
+                "rank": 2,
+                "description": "Increases your chance to gain a skill increase from using any primary, secondary, or class-based tradeskill by 8%."
+              },
+              {
+                "rank": 3,
+                "description": "Increases your chance to gain a skill increase from using any primary, secondary, or class-based tradeskill by 12%."
+              },
+              {
+                "rank": 4,
+                "description": "Increases your chance to gain a skill increase from using any primary, secondary, or class-based tradeskill by 16%."
+              },
+              {
+                "rank": 5,
+                "description": "Increases your chance to gain a skill increase from using any primary, secondary, or class-based tradeskill by 20%."
+              }
+            ],
+            "column": 1,
+            "summary": "Working Overtime is a Legacy perk in the Professions tree with 5 ranks.",
+            "used_in": [],
+            "max_ranks": 5,
+            "dropped_by": [],
+            "tree_index": 1,
+            "description": "Increases your chance to gain a skill increase from using any primary, secondary, or class-based tradeskill by 4%.",
+            "placeholder": false,
+            "produced_by": [],
+            "subcategory": "Professions",
+            "shop_sources": [],
+            "chest_sources": [],
+            "gather_points": [],
+            "obtained_from": [],
+            "prerequisites": [],
+            "points_required_in_tree": 0,
+            "reward_for_achievements": []
+          }
+        ],
+        "total": 26,
+        "page": 1,
+        "pages": 1,
+        "perPage": 60
+      },
+      "filters": {
+        "q": "",
+        "sub": "",
+        "zone": "",
+        "minLevel": "",
+        "maxLevel": "",
+        "side": ""
+      }
+    },
+    "all_decoded_nodes": [
+      {
+        "session": null,
+        "user": null,
+        "livestreams": [],
+        "latestReleaseDate": "2026-12-15",
+        "recentReleaseIds": [
+          "web-2026-12-15",
+          "overwolf-1.12.4",
+          "web-2026-12-14",
+          "web-2026-12-13",
+          "web-2026-12-12",
+          "web-2026-12-11",
+          "web-2026-12-10",
+          "web-2026-12-08",
+          "web-2026-12-07",
+          "overwolf-1.12.2",
+          "web-2026-12-06",
+          "web-2026-12-05",
+          "web-2026-12-04",
+          "overwolf-1.12.0",
+          "web-2026-12-03",
+          "overwolf-1.11.0",
+          "web-2026-12-02",
+          "web-2026-12-01",
+          "web-2026-11-28",
+          "web-2026-11-27"
+        ]
+      },
+      null,
+      {
+        "tabs": [
+          {
+            "tab": "achievements",
+            "count": 274,
+            "icon": "achievement_zone_dunmorogh"
+          },
+          {
+            "tab": "companions",
+            "count": 129,
+            "icon": "inv_crate_01"
+          },
+          {
+            "tab": "creatures",
+            "count": 3527,
+            "icon": "spell_shadow_raisedead"
+          },
+          {
+            "tab": "currencies",
+            "count": 5,
+            "icon": "inv_misc_ticket_darkmoon_01"
+          },
+          {
+            "tab": "dungeons",
+            "count": 43,
+            "icon": "lfgicon-shadowfangkeep"
+          },
+          {
+            "tab": "enchants",
+            "count": 551,
+            "icon": "temp"
+          },
+          {
+            "tab": "events",
+            "count": 24,
+            "icon": "calendar_fireworks"
+          },
+          {
+            "tab": "factions",
+            "count": 75,
+            "icon": null
+          },
+          {
+            "tab": "item_sets",
+            "count": 221,
+            "icon": "inv_chest_leather_07"
+          },
+          {
+            "tab": "legacy_perks",
+            "count": 26,
+            "icon": "achievement_profession_chefhat"
+          },
+          {
+            "tab": "mounts",
+            "count": 155,
+            "icon": "ability_mount_ridinghorse"
+          },
+          {
+            "tab": "npcs",
+            "count": 3353,
+            "icon": "inv_misc_head_human_01"
+          },
+          {
+            "tab": "objects",
+            "count": 101,
+            "icon": "inv_misc_herb_13"
+          },
+          {
+            "tab": "pet_families",
+            "count": 19,
+            "icon": "ability_hunter_pet_bat"
+          },
+          {
+            "tab": "pets",
+            "count": 537,
+            "icon": "ability_hunter_pet_spider"
+          },
+          {
+            "tab": "quests",
+            "count": 4272,
+            "icon": null
+          },
+          {
+            "tab": "raids",
+            "count": 10,
+            "icon": "lfgicon-emeralddream"
+          },
+          {
+            "tab": "spells",
+            "count": 487,
+            "icon": "spell_nature_nullifypoison_02"
+          },
+          {
+            "tab": "statistics",
+            "count": 207,
+            "icon": "trade_engineering"
+          },
+          {
+            "tab": "titles",
+            "count": 43,
+            "icon": null
+          },
+          {
+            "tab": "toys",
+            "count": 12,
+            "icon": "inv_misc_orb_02"
+          },
+          {
+            "tab": "zones",
+            "count": 52,
+            "icon": "achievement_zone_durotar"
+          }
+        ],
+        "subcategories": {
+          "spells": [
+            "Druid - Balance",
+            "Druid - Feral Combat",
+            "Druid - Restoration",
+            "Hunter - Beast Mastery",
+            "Hunter - Marksmanship",
+            "Hunter - Survival",
+            "Mage - Arcane",
+            "Mage - Fire",
+            "Mage - Frost",
+            "Paladin - Holy",
+            "Paladin - Protection",
+            "Paladin - Retribution",
+            "Priest - Discipline",
+            "Priest - Holy",
+            "Priest - Shadow Magic",
+            "Rogue - Assassination",
+            "Rogue - Combat",
+            "Rogue - Subtlety",
+            "Shaman - Elemental Combat",
+            "Shaman - Enhancement",
+            "Shaman - Restoration",
+            "Warlock - Affliction",
+            "Warlock - Demonology",
+            "Warlock - Destruction",
+            "Warrior - Arms",
+            "Warrior - Fury",
+            "Warrior - Protection"
+          ],
+          "achievements": [
+            "Adventure",
+            "Alchemy",
+            "Blacksmithing",
+            "Boss Kills",
+            "Druid",
+            "Dungeons",
+            "Eastern Kingdoms",
+            "Enchanting",
+            "Engineering",
+            "Explorer",
+            "Hunter",
+            "Kalimdor",
+            "Leatherworking",
+            "Mage",
+            "Paladin",
+            "Priest",
+            "Raids",
+            "Ranks",
+            "Reputations",
+            "Rogue",
+            "Season Journey",
+            "Shaman",
+            "Statistics",
+            "Tailoring",
+            "Tier 1 Gear",
+            "Warlock",
+            "Warrior"
+          ],
+          "statistics": [
+            "Battlegrounds",
+            "Boss Kills",
+            "Character",
+            "Combat",
+            "Consumables",
+            "Creatures",
+            "Deaths",
+            "Dungeons & Raids",
+            "Dungeons and Raids",
+            "Gear",
+            "Honorable Kills",
+            "Killing Blows",
+            "Kills",
+            "Player vs. Player",
+            "Professions",
+            "Quests",
+            "Reputation",
+            "Resurrection",
+            "Secondary Skills",
+            "Skills",
+            "Social",
+            "Travel",
+            "Wealth",
+            "World"
+          ],
+          "pets": [
+            "Bat",
+            "Bear",
+            "Bird of Prey",
+            "Boar",
+            "Carrion Bird",
+            "Cat",
+            "Crab",
+            "Crocolisk",
+            "Gorilla",
+            "Hyena",
+            "Raptor",
+            "Scorpid",
+            "Spider",
+            "Tallstrider",
+            "Turtle",
+            "Wind Serpent",
+            "Wolf"
+          ],
+          "mounts": [
+            "Fast",
+            "Very fast",
+            "Very Fast"
+          ],
+          "quests": [
+            "Ahn'Qiraj",
+            "Ahn'Qiraj Temple",
+            "Ahn'Qiraj War",
+            "Alcaz Island",
+            "Alchemy",
+            "Alterac Mountains",
+            "Alterac Valley",
+            "Anvilmar",
+            "Arathi Basin",
+            "Arathi Highlands",
+            "Ashenvale",
+            "Azshara",
+            "Badlands",
+            "Blackfathom Deeps",
+            "Blackmaw Hold",
+            "Blackrock Depths",
+            "Blackrock Mountain",
+            "Blackrock Spire",
+            "Blacksmithing",
+            "Blackwing Lair",
+            "Blasted Lands",
+            "Booty Bay",
+            "Brewfest",
+            "Burning Steppes",
+            "Camping",
+            "Coldridge Valley",
+            "Crafting",
+            "Dalaran",
+            "Darkmoon Faire",
+            "Darkshore",
+            "Darkspear Islands",
+            "Darnassus",
+            "Deadmines",
+            "Deathknell",
+            "Deeprun Tram",
+            "Desolace",
+            "Dire Maul",
+            "Druid",
+            "Dun Morogh",
+            "Dungeon Finder",
+            "Durotar",
+            "Duskwood",
+            "Dustwallow Marsh",
+            "Eastern Plaguelands",
+            "Elwynn Forest",
+            "Engineering",
+            "Epic",
+            "Excavation Site: Wetlands",
+            "Feathermoon Stronghold",
+            "Felwood",
+            "Feralas",
+            "Field of Giants",
+            "Fishing",
+            "Gnomeregan",
+            "Herbalism",
+            "Hillsbrad Foothills",
+            "Hunter",
+            "Inscription",
+            "Ironforge",
+            "Kharanos",
+            "Leatherworking",
+            "Legendary",
+            "Loch Modan",
+            "Lunar Festival",
+            "Mage",
+            "Maraudon",
+            "Midsummer",
+            "Molten Core",
+            "Moonglade",
+            "Mulgore",
+            "Naxxramas",
+            "Night Elf",
+            "Northshire Abbey",
+            "Northshire Valley",
+            "Onyxia's Lair",
+            "Orgrimmar",
+            "Paladin",
+            "Pilgrim's Bounty",
+            "Priest",
+            "Ragefire Chasm",
+            "Razorfen Downs",
+            "Razorfen Kraul",
+            "Red Cloud Mesa",
+            "Redridge Mountains",
+            "Rogue",
+            "Ruins of Ahn'Qiraj",
+            "Ruins of Lordaeron",
+            "Rut'theran Village",
+            "Scarlet Monastery",
+            "Scholomance",
+            "Searing Gorge",
+            "Seasonal",
+            "Shadowfang Keep",
+            "Shadowglen",
+            "Shaman",
+            "Shen'dralas",
+            "Silithus",
+            "Silverpine Forest",
+            "Special",
+            "Special Quests",
+            "Stonetalon Mountains",
+            "Stonewrought Dam",
+            "Stormwind City",
+            "Stranglethorn Vale",
+            "Stratholme",
+            "Sunken Temple",
+            "Swamp of Sorrows",
+            "Tailoring",
+            "Tanaris",
+            "Teldrassil",
+            "The Barrens",
+            "The Deadmines",
+            "The Hall of Thanes",
+            "The Hinterlands",
+            "The Stockade",
+            "Thoradin's Wall",
+            "Thousand Needles",
+            "Thunder Bluff",
+            "Timbermaw Hold",
+            "Tirisfal Glades",
+            "Treasure Map",
+            "Uldaman",
+            "Un'Goro Crater",
+            "Undercity",
+            "Valley of Trials",
+            "Wailing Caverns",
+            "Warlock",
+            "Warrior",
+            "Warsong Gulch",
+            "Western Plaguelands",
+            "Westfall",
+            "Wetlands",
+            "Winterspring",
+            "Zephras Isle",
+            "Zone Quests",
+            "Zul'Farrak",
+            "Zul'Gurub"
+          ],
+          "creatures": [
+            "Beast",
+            "Critter",
+            "Demon",
+            "Dragonkin",
+            "Elemental",
+            "Giant",
+            "Humanoid",
+            "Mechanical",
+            "Other",
+            "Undead"
+          ],
+          "factions": [
+            "Alliance",
+            "Alliance Forces",
+            "Horde",
+            "Horde Forces",
+            "Other",
+            "Steamwheedle Cartel"
+          ],
+          "titles": [
+            "Title after name",
+            "Title before name"
+          ],
+          "companions": [
+            "Aquatic",
+            "Beast",
+            "Critter",
+            "Dragonkin",
+            "Elemental",
+            "Flying",
+            "Humanoid",
+            "Magic"
+          ],
+          "enchants": [
+            "Permanent",
+            "Temporary"
+          ],
+          "zones": [
+            "Eastern Kingdoms",
+            "Kalimdor",
+            "Zephras Isle"
+          ],
+          "npcs": [
+            "Flight Master",
+            "Quest Giver",
+            "Quest Givers",
+            "Trainer",
+            "Vendor"
+          ],
+          "item-sets": [
+            "Epic",
+            "Rare",
+            "Uncommon"
+          ],
+          "objects": [
+            "Fishing",
+            "Herbs",
+            "Mining",
+            "Treasure"
+          ],
+          "legacy-perks": [
+            "Adventure",
+            "Professions",
+            "Resourcefulness"
+          ],
+          "events": [
+            "Recurring",
+            "Scheduled"
+          ],
+          "weapons": [
+            "Axe",
+            "Bows",
+            "Crossbows",
+            "Dagger",
+            "Daggers",
+            "Fishing Pole",
+            "Fist Weapons",
+            "Guns",
+            "Mace",
+            "Miscellaneous",
+            "One-Handed Axes",
+            "One-Handed Maces",
+            "One-Handed Swords",
+            "Polearms",
+            "Staves",
+            "Thrown",
+            "Two-Handed Axes",
+            "Two-Handed Maces",
+            "Two-Handed Swords",
+            "Wands"
+          ],
+          "armor": [
+            "Cloaks",
+            "Cloth",
+            "Cosmetic",
+            "Idols",
+            "Leather",
+            "Librams",
+            "Mail",
+            "Miscellaneous",
+            "Necklaces",
+            "Off-hands",
+            "Plate",
+            "Rings",
+            "Shields",
+            "Shirts",
+            "Tabards",
+            "Totems",
+            "Trinkets"
+          ],
+          "recipes": [
+            "Alchemy",
+            "Blacksmithing",
+            "Book",
+            "Books",
+            "Class Books",
+            "Cooking",
+            "Enchanting",
+            "Engineering",
+            "First Aid",
+            "Fishing",
+            "Leatherworking",
+            "Tailoring"
+          ],
+          "miscellaneous": [
+            "Holiday",
+            "Junk",
+            "Mount",
+            "Other",
+            "Pet",
+            "Reagent"
+          ],
+          "trade-goods": [
+            "Cloth",
+            "Cooking",
+            "Dyes",
+            "Elemental",
+            "Enchanting",
+            "Flux",
+            "Gems",
+            "Herb",
+            "Leather",
+            "Metal & Stone",
+            "Other",
+            "Parts",
+            "Spices",
+            "Vials"
+          ],
+          "consumables": [
+            "Bandages",
+            "Devices",
+            "Elixirs",
+            "Explosives",
+            "Flasks",
+            "Food & Drink",
+            "Item Enhancements",
+            "Other",
+            "Permanent",
+            "Poisons",
+            "Potions",
+            "Scrolls",
+            "Temporary"
+          ],
+          "projectiles": [
+            "Arrow",
+            "Bullet"
+          ],
+          "containers": [
+            "Bag",
+            "Enchanting Bag",
+            "Herb Bag",
+            "Leatherworking Bag",
+            "Mining Bag",
+            "Reagent Bag",
+            "Soul Bag"
+          ],
+          "quivers": [
+            "Ammo Pouch",
+            "Quiver"
+          ]
+        },
+        "subcategoryLabels": {}
+      },
+      {
+        "kind": "entries",
+        "tab": "legacy-perks",
+        "list": {
+          "tab": "legacy_perks",
+          "subcategories": [
+            "Adventure",
+            "Professions",
+            "Resourcefulness"
+          ],
+          "zones": [],
+          "levelled": false,
+          "sided": false,
+          "entries": [
+            {
+              "row": 2,
+              "tab": "legacy_perks",
+              "icon": "inv_misc_coin_06",
+              "name": "Bartering",
+              "slug": "bartering",
+              "tree": "Professions",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "Reduces the gold price of items from all vendors by 5%."
+                },
+                {
+                  "rank": 2,
+                  "description": "Reduces the gold price of items from all vendors by 10%."
+                }
+              ],
+              "column": 2,
+              "summary": "Bartering is a Legacy perk in the Professions tree with 2 ranks. It unlocks after 5 points spent in Professions.",
+              "used_in": [],
+              "max_ranks": 2,
+              "dropped_by": [],
+              "tree_index": 1,
+              "description": "Reduces the gold price of items from all vendors by 5%.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Professions",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [],
+              "points_required_in_tree": 5,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 3,
+              "tab": "legacy_perks",
+              "icon": "inv_misc_bag_18",
+              "name": "Bountiful Harvest",
+              "slug": "bountiful-harvest",
+              "tree": "Professions",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "You are 20% more likely to discover Scarce materials from Mining, Herbalism, and Skinning."
+                },
+                {
+                  "rank": 2,
+                  "description": "You are 40% more likely to discover Scarce materials from Mining, Herbalism, and Skinning."
+                },
+                {
+                  "rank": 3,
+                  "description": "You are 60% more likely to discover Scarce materials from Mining, Herbalism, and Skinning."
+                },
+                {
+                  "rank": 4,
+                  "description": "You are 80% more likely to discover Scarce materials from Mining, Herbalism, and Skinning."
+                },
+                {
+                  "rank": 5,
+                  "description": "You are 100% more likely to discover Scarce materials from Mining, Herbalism, and Skinning."
+                }
+              ],
+              "column": 1,
+              "summary": "Bountiful Harvest is a Legacy perk in the Professions tree with 5 ranks.",
+              "used_in": [],
+              "max_ranks": 5,
+              "dropped_by": [],
+              "tree_index": 1,
+              "description": "You are 20% more likely to discover Scarce materials from Mining, Herbalism, and Skinning.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Professions",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [],
+              "points_required_in_tree": 0,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 2,
+              "tab": "legacy_perks",
+              "icon": "inv_misc_book_08",
+              "name": "Dedicated Study",
+              "slug": "dedicated-study",
+              "tree": "Professions",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "Increases your skill by 1 in your lowest tradeskill among your Primary and Secondary tradeskills. If you have already reached 300 skill in your two current Primary Tradeskills and all three Secondary Tradeskills, you will gain 2 to 4 of a random Elemental Essence."
+                }
+              ],
+              "column": 3,
+              "summary": "Dedicated Study is a Legacy perk in the Professions tree with 1 rank. It unlocks after 10 points spent in Professions.",
+              "used_in": [],
+              "max_ranks": 1,
+              "dropped_by": [],
+              "tree_index": 1,
+              "description": "Increases your skill by 1 in your lowest tradeskill among your Primary and Secondary tradeskills. If you have already reached 300 skill in your two current Primary Tradeskills and all three Secondary Tradeskills, you will gain 2 to 4 of a random Elemental Essence.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Professions",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [
+                {
+                  "name": "Bartering",
+                  "slug": "bartering"
+                }
+              ],
+              "points_required_in_tree": 10,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 5,
+              "tab": "legacy_perks",
+              "icon": "inv_scroll_03",
+              "name": "Diplomat",
+              "slug": "diplomat",
+              "tree": "Resourcefulness",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "Increases your reputation gains by 2%."
+                },
+                {
+                  "rank": 2,
+                  "description": "Increases your reputation gains by 4%."
+                },
+                {
+                  "rank": 3,
+                  "description": "Increases your reputation gains by 6%."
+                },
+                {
+                  "rank": 4,
+                  "description": "Increases your reputation gains by 8%."
+                },
+                {
+                  "rank": 5,
+                  "description": "Increases your reputation gains by 10%."
+                }
+              ],
+              "column": 2,
+              "summary": "Diplomat is a Legacy perk in the Resourcefulness tree with 5 ranks. It unlocks after 5 points spent in Resourcefulness.",
+              "used_in": [],
+              "max_ranks": 5,
+              "dropped_by": [],
+              "tree_index": 3,
+              "description": "Increases your reputation gains by 2%.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Resourcefulness",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [],
+              "points_required_in_tree": 5,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 3,
+              "tab": "legacy_perks",
+              "icon": "inv_fishingchair",
+              "name": "Field Guide",
+              "slug": "field-guide",
+              "tree": "Adventure",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "Reduces your cooldown on adding Camp features by 8%"
+                },
+                {
+                  "rank": 2,
+                  "description": "Reduces your cooldown on adding Camp features by 17%"
+                },
+                {
+                  "rank": 3,
+                  "description": "Reduces your cooldown on adding Camp features by 25%"
+                }
+              ],
+              "column": 2,
+              "summary": "Field Guide is a Legacy perk in the Adventure tree with 3 ranks. It unlocks after 5 points spent in Adventure.",
+              "used_in": [],
+              "max_ranks": 3,
+              "dropped_by": [],
+              "tree_index": 2,
+              "description": "Reduces your cooldown on adding Camp features by 8%",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Adventure",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [],
+              "points_required_in_tree": 5,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 5,
+              "tab": "legacy_perks",
+              "icon": "inv_misc_bandage_05",
+              "name": "Field Medicine",
+              "slug": "field-medicine",
+              "tree": "Adventure",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "Reduces the duration of the Recently Bandaged effect by 5 sec when you use a bandage. Ineffective in dungeons, raids, and battlegrounds."
+                },
+                {
+                  "rank": 2,
+                  "description": "Reduces the duration of the Recently Bandaged effect by 10 sec when you use a bandage. Ineffective in dungeons, raids, and battlegrounds."
+                }
+              ],
+              "column": 2,
+              "summary": "Field Medicine is a Legacy perk in the Adventure tree with 2 ranks. It unlocks after 5 points spent in Adventure.",
+              "used_in": [],
+              "max_ranks": 2,
+              "dropped_by": [],
+              "tree_index": 2,
+              "description": "Reduces the duration of the Recently Bandaged effect by 5 sec when you use a bandage. Ineffective in dungeons, raids, and battlegrounds.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Adventure",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [],
+              "points_required_in_tree": 5,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 1,
+              "tab": "legacy_perks",
+              "icon": "achievement_bg_winwsg",
+              "name": "For Great Honor",
+              "slug": "for-great-honor",
+              "tree": "Resourcefulness",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "Increases Honor Points gained by 2%."
+                },
+                {
+                  "rank": 2,
+                  "description": "Increases Honor Points gained by 4%."
+                },
+                {
+                  "rank": 3,
+                  "description": "Increases Honor Points gained by 6%."
+                },
+                {
+                  "rank": 4,
+                  "description": "Increases Honor Points gained by 8%."
+                },
+                {
+                  "rank": 5,
+                  "description": "Increases Honor Points gained by 10%."
+                }
+              ],
+              "column": 2,
+              "summary": "For Great Honor is a Legacy perk in the Resourcefulness tree with 5 ranks. It unlocks after 5 points spent in Resourcefulness.",
+              "used_in": [],
+              "max_ranks": 5,
+              "dropped_by": [],
+              "tree_index": 3,
+              "description": "Increases Honor Points gained by 2%.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Resourcefulness",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [],
+              "points_required_in_tree": 5,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 3,
+              "tab": "legacy_perks",
+              "icon": "achievement_guild_ridelikethewind",
+              "name": "Frequent Flier",
+              "slug": "frequent-flier",
+              "tree": "Adventure",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "You receive a 50% discount on all flight paths, and your flight path mount flies 20% faster."
+                }
+              ],
+              "column": 3,
+              "summary": "Frequent Flier is a Legacy perk in the Adventure tree with 1 rank. It unlocks after 10 points spent in Adventure.",
+              "used_in": [],
+              "max_ranks": 1,
+              "dropped_by": [],
+              "tree_index": 2,
+              "description": "You receive a 50% discount on all flight paths, and your flight path mount flies 20% faster.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Adventure",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [
+                {
+                  "name": "Field Guide",
+                  "slug": "field-guide"
+                }
+              ],
+              "points_required_in_tree": 10,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 2,
+              "tab": "legacy_perks",
+              "icon": "inv_misc_food_64",
+              "name": "Gourmand",
+              "slug": "gourmand",
+              "tree": "Resourcefulness",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "Increases the duration of beneficial effects from eating food by 33%."
+                },
+                {
+                  "rank": 2,
+                  "description": "Increases the duration of beneficial effects from eating food by 67%."
+                },
+                {
+                  "rank": 3,
+                  "description": "Increases the duration of beneficial effects from eating food by 100%."
+                }
+              ],
+              "column": 1,
+              "summary": "Gourmand is a Legacy perk in the Resourcefulness tree with 3 ranks.",
+              "used_in": [],
+              "max_ranks": 3,
+              "dropped_by": [],
+              "tree_index": 3,
+              "description": "Increases the duration of beneficial effects from eating food by 33%.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Resourcefulness",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [],
+              "points_required_in_tree": 0,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 1,
+              "tab": "legacy_perks",
+              "icon": "spell_shadow_detectlesserinvisibility",
+              "name": "High Alert",
+              "slug": "high-alert",
+              "tree": "Adventure",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "Increases your ability to detect nearby targets with Stealth as if your level were increased by 1. Ineffective in Battlegrounds."
+                },
+                {
+                  "rank": 2,
+                  "description": "Increases your ability to detect nearby targets with Stealth as if your level were increased by 2. Ineffective in Battlegrounds."
+                }
+              ],
+              "column": 2,
+              "summary": "High Alert is a Legacy perk in the Adventure tree with 2 ranks. It unlocks after 5 points spent in Adventure.",
+              "used_in": [],
+              "max_ranks": 2,
+              "dropped_by": [],
+              "tree_index": 2,
+              "description": "Increases your ability to detect nearby targets with Stealth as if your level were increased by 1. Ineffective in Battlegrounds.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Adventure",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [],
+              "points_required_in_tree": 5,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 5,
+              "tab": "legacy_perks",
+              "icon": "inv_misc_basket_04",
+              "name": "Luremaster",
+              "slug": "luremaster",
+              "tree": "Professions",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "While fishing with a Lure active, you have a 25% chance to catch an extra fish."
+                },
+                {
+                  "rank": 2,
+                  "description": "While fishing with a Lure active, you have a 50% chance to catch an extra fish."
+                }
+              ],
+              "column": 2,
+              "summary": "Luremaster is a Legacy perk in the Professions tree with 2 ranks. It unlocks after 5 points spent in Professions.",
+              "used_in": [],
+              "max_ranks": 2,
+              "dropped_by": [],
+              "tree_index": 1,
+              "description": "While fishing with a Lure active, you have a 25% chance to catch an extra fish.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Professions",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [],
+              "points_required_in_tree": 5,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 1,
+              "tab": "legacy_perks",
+              "icon": "achievement_profession_chefhat",
+              "name": "Master Chef",
+              "slug": "master-chef",
+              "tree": "Professions",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "Your cooking recipes have a 10% chance to create an extra result."
+                },
+                {
+                  "rank": 2,
+                  "description": "Your cooking recipes have a 20% chance to create an extra result."
+                },
+                {
+                  "rank": 3,
+                  "description": "Your cooking recipes have a 30% chance to create an extra result."
+                },
+                {
+                  "rank": 4,
+                  "description": "Your cooking recipes have a 40% chance to create an extra result."
+                },
+                {
+                  "rank": 5,
+                  "description": "Your cooking recipes have a 50% chance to create an extra result."
+                }
+              ],
+              "column": 2,
+              "summary": "Master Chef is a Legacy perk in the Professions tree with 5 ranks. It unlocks after 5 points spent in Professions.",
+              "used_in": [],
+              "max_ranks": 5,
+              "dropped_by": [],
+              "tree_index": 1,
+              "description": "Your cooking recipes have a 10% chance to create an extra result.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Professions",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [],
+              "points_required_in_tree": 5,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 3,
+              "tab": "legacy_perks",
+              "icon": "racial_dwarf_findtreasure",
+              "name": "Performance Bonus",
+              "slug": "performance-bonus",
+              "tree": "Professions",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "You have a 5% chance to receive 100% increased Merchant's Favor when you turn in a crate to the Azeroth Commerce Authority or Durotar Supply and Logistics."
+                },
+                {
+                  "rank": 2,
+                  "description": "You have a 10% chance to receive 100% increased Merchant's Favor when you turn in a crate to the Azeroth Commerce Authority or Durotar Supply and Logistics."
+                },
+                {
+                  "rank": 3,
+                  "description": "You have a 15% chance to receive 100% increased Merchant's Favor when you turn in a crate to the Azeroth Commerce Authority or Durotar Supply and Logistics."
+                }
+              ],
+              "column": 2,
+              "summary": "Performance Bonus is a Legacy perk in the Professions tree with 3 ranks. It unlocks after 5 points spent in Professions.",
+              "used_in": [],
+              "max_ranks": 3,
+              "dropped_by": [],
+              "tree_index": 1,
+              "description": "You have a 5% chance to receive 100% increased Merchant's Favor when you turn in a crate to the Azeroth Commerce Authority or Durotar Supply and Logistics.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Professions",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [
+                {
+                  "name": "Bountiful Harvest",
+                  "slug": "bountiful-harvest"
+                }
+              ],
+              "points_required_in_tree": 5,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 2,
+              "tab": "legacy_perks",
+              "icon": "spell_misc_emotionhappy",
+              "name": "Permanence",
+              "slug": "permanence",
+              "tree": "Resourcefulness",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "Your class abilities which grant long-duration stat or attribute benefits to all party or raid members last 50% longer, and the benefits you gain from resting at a camp last 50% longer."
+                },
+                {
+                  "rank": 2,
+                  "description": "Your class abilities which grant long-duration stat or attribute benefits to all party or raid members last 100% longer, and the benefits you gain from resting at a camp last 100% longer."
+                }
+              ],
+              "column": 2,
+              "summary": "Permanence is a Legacy perk in the Resourcefulness tree with 2 ranks. It unlocks after 5 points spent in Resourcefulness.",
+              "used_in": [],
+              "max_ranks": 2,
+              "dropped_by": [],
+              "tree_index": 3,
+              "description": "Your class abilities which grant long-duration stat or attribute benefits to all party or raid members last 50% longer, and the benefits you gain from resting at a camp last 50% longer.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Resourcefulness",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [
+                {
+                  "name": "Gourmand",
+                  "slug": "gourmand"
+                }
+              ],
+              "points_required_in_tree": 5,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 3,
+              "tab": "legacy_perks",
+              "icon": "inv_misc_candle_02",
+              "name": "Reagent Economy",
+              "slug": "reagent-economy",
+              "tree": "Resourcefulness",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "Your class abilities no longer require reagents purchaseable from vendors."
+                }
+              ],
+              "column": 3,
+              "summary": "Reagent Economy is a Legacy perk in the Resourcefulness tree with 1 rank. It unlocks after 10 points spent in Resourcefulness.",
+              "used_in": [],
+              "max_ranks": 1,
+              "dropped_by": [],
+              "tree_index": 3,
+              "description": "Your class abilities no longer require reagents purchaseable from vendors.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Resourcefulness",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [
+                {
+                  "name": "The Quick and the Dead",
+                  "slug": "the-quick-and-the-dead"
+                }
+              ],
+              "points_required_in_tree": 10,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 5,
+              "tab": "legacy_perks",
+              "icon": "inv_misc_armorkit_17",
+              "name": "Reinforce",
+              "slug": "reinforce",
+              "tree": "Resourcefulness",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "You take 8% less durability loss when you die."
+                },
+                {
+                  "rank": 2,
+                  "description": "You take 16% less durability loss when you die."
+                },
+                {
+                  "rank": 3,
+                  "description": "You take 24% less durability loss when you die."
+                },
+                {
+                  "rank": 4,
+                  "description": "You take 32% less durability loss when you die."
+                },
+                {
+                  "rank": 5,
+                  "description": "You take 40% less durability loss when you die."
+                }
+              ],
+              "column": 1,
+              "summary": "Reinforce is a Legacy perk in the Resourcefulness tree with 5 ranks.",
+              "used_in": [],
+              "max_ranks": 5,
+              "dropped_by": [],
+              "tree_index": 3,
+              "description": "You take 8% less durability loss when you die.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Resourcefulness",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [],
+              "points_required_in_tree": 0,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 2,
+              "tab": "legacy_perks",
+              "icon": "ability_marksmanship",
+              "name": "Talented",
+              "slug": "talented",
+              "tree": "Adventure",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "You gain talent points every level starting at level 9 instead of starting at level 10, but you still may not have more than 51 total talent points."
+                }
+              ],
+              "column": 2,
+              "summary": "Talented is a Legacy perk in the Adventure tree with 1 rank. It unlocks after 5 points spent in Adventure.",
+              "used_in": null,
+              "max_ranks": 1,
+              "dropped_by": null,
+              "tree_index": 2,
+              "description": "You gain talent points every level starting at level 9 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+              "placeholder": null,
+              "produced_by": null,
+              "subcategory": "Adventure",
+              "shop_sources": null,
+              "chest_sources": null,
+              "gather_points": null,
+              "obtained_from": null,
+              "prerequisites": [
+                {
+                  "name": "Well Rested",
+                  "slug": "well-rested"
+                }
+              ],
+              "points_required_in_tree": 5,
+              "reward_for_achievements": null
+            },
+            {
+              "row": 2,
+              "tab": "legacy_perks",
+              "icon": "ability_marksmanship",
+              "name": "Talented",
+              "slug": "talented-2",
+              "tree": "Adventure",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "You gain talent points every level starting at level 9 instead of starting at level 10, but you still may not have more than 51 total talent points."
+                }
+              ],
+              "column": 2,
+              "summary": "Talented is a Legacy perk in the Adventure tree with 1 rank. It unlocks after 5 points spent in Adventure.",
+              "used_in": [],
+              "max_ranks": 1,
+              "dropped_by": [],
+              "tree_index": 2,
+              "description": "You gain talent points every level starting at level 9 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Adventure",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [
+                {
+                  "name": "Well Rested",
+                  "slug": "well-rested"
+                }
+              ],
+              "points_required_in_tree": 5,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 2,
+              "tab": "legacy_perks",
+              "icon": "ability_marksmanship",
+              "name": "Talented",
+              "slug": "talented-3",
+              "tree": "Adventure",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "You gain talent points every level starting at level 8 instead of starting at level 10, but you still may not have more than 51 total talent points."
+                }
+              ],
+              "column": 2,
+              "summary": "Talented is a Legacy perk in the Adventure tree with 1 rank. It unlocks after 5 points spent in Adventure.",
+              "used_in": [],
+              "max_ranks": 1,
+              "dropped_by": [],
+              "tree_index": 2,
+              "description": "You gain talent points every level starting at level 8 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Adventure",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [
+                {
+                  "name": "Well Rested",
+                  "slug": "well-rested"
+                }
+              ],
+              "points_required_in_tree": 5,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 2,
+              "tab": "legacy_perks",
+              "icon": "ability_marksmanship",
+              "name": "Talented",
+              "slug": "talented-4",
+              "tree": "Adventure",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "You gain talent points every level starting at level 7 instead of starting at level 10, but you still may not have more than 51 total talent points."
+                }
+              ],
+              "column": 2,
+              "summary": "Talented is a Legacy perk in the Adventure tree with 1 rank. It unlocks after 5 points spent in Adventure.",
+              "used_in": [],
+              "max_ranks": 1,
+              "dropped_by": [],
+              "tree_index": 2,
+              "description": "You gain talent points every level starting at level 7 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Adventure",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [
+                {
+                  "name": "Well Rested",
+                  "slug": "well-rested"
+                }
+              ],
+              "points_required_in_tree": 5,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 2,
+              "tab": "legacy_perks",
+              "icon": "ability_marksmanship",
+              "name": "Talented",
+              "slug": "talented-5",
+              "tree": "Adventure",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "You gain talent points every level starting at level 6 instead of starting at level 10, but you still may not have more than 51 total talent points."
+                }
+              ],
+              "column": 2,
+              "summary": "Talented is a Legacy perk in the Adventure tree with 1 rank. It unlocks after 5 points spent in Adventure.",
+              "used_in": [],
+              "max_ranks": 1,
+              "dropped_by": [],
+              "tree_index": 2,
+              "description": "You gain talent points every level starting at level 6 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Adventure",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [
+                {
+                  "name": "Well Rested",
+                  "slug": "well-rested"
+                }
+              ],
+              "points_required_in_tree": 5,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 2,
+              "tab": "legacy_perks",
+              "icon": "ability_marksmanship",
+              "name": "Talented",
+              "slug": "talented-6",
+              "tree": "Adventure",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "You gain talent points every level starting at level 5 instead of starting at level 10, but you still may not have more than 51 total talent points."
+                }
+              ],
+              "column": 2,
+              "summary": "Talented is a Legacy perk in the Adventure tree with 1 rank. It unlocks after 5 points spent in Adventure.",
+              "used_in": [],
+              "max_ranks": 1,
+              "dropped_by": [],
+              "tree_index": 2,
+              "description": "You gain talent points every level starting at level 5 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Adventure",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [
+                {
+                  "name": "Well Rested",
+                  "slug": "well-rested"
+                }
+              ],
+              "points_required_in_tree": 5,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 3,
+              "tab": "legacy_perks",
+              "icon": "spell_shadow_deadofnight",
+              "name": "The Quick and the Dead",
+              "slug": "the-quick-and-the-dead",
+              "tree": "Resourcefulness",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "Increases movement speed while dead by 5% and your helpful spells and abilities cost no resources for 1 min after being resurrected or until you enter combat."
+                },
+                {
+                  "rank": 2,
+                  "description": "Increases movement speed while dead by 10% and your helpful spells and abilities cost no resources for 2 min after being resurrected or until you enter combat."
+                }
+              ],
+              "column": 1,
+              "summary": "The Quick and the Dead is a Legacy perk in the Resourcefulness tree with 2 ranks.",
+              "used_in": [],
+              "max_ranks": 2,
+              "dropped_by": [],
+              "tree_index": 3,
+              "description": "Increases movement speed while dead by 5% and your helpful spells and abilities cost no resources for 1 min after being resurrected or until you enter combat.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Resourcefulness",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [],
+              "points_required_in_tree": 0,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 3,
+              "tab": "legacy_perks",
+              "icon": "ability_hunter_huntervswild",
+              "name": "Thrill of Adventure",
+              "slug": "thrill-of-adventure",
+              "tree": "Adventure",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "You gain 1% of your maximum Health and Mana over 10 sec each time you deliver the killing blow to a non-trivial enemy. Ineffective in dungeons, raids, and battlegrounds."
+                },
+                {
+                  "rank": 2,
+                  "description": "You gain 2% of your maximum Health and Mana over 10 sec each time you deliver the killing blow to a non-trivial enemy. Ineffective in dungeons, raids, and battlegrounds."
+                },
+                {
+                  "rank": 3,
+                  "description": "You gain 3% of your maximum Health and Mana over 10 sec each time you deliver the killing blow to a non-trivial enemy. Ineffective in dungeons, raids, and battlegrounds."
+                },
+                {
+                  "rank": 4,
+                  "description": "You gain 4% of your maximum Health and Mana over 10 sec each time you deliver the killing blow to a non-trivial enemy. Ineffective in dungeons, raids, and battlegrounds."
+                },
+                {
+                  "rank": 5,
+                  "description": "You gain 5% of your maximum Health and Mana over 10 sec each time you deliver the killing blow to a non-trivial enemy. Ineffective in dungeons, raids, and battlegrounds."
+                }
+              ],
+              "column": 1,
+              "summary": "Thrill of Adventure is a Legacy perk in the Adventure tree with 5 ranks.",
+              "used_in": [],
+              "max_ranks": 5,
+              "dropped_by": [],
+              "tree_index": 2,
+              "description": "You gain 1% of your maximum Health and Mana over 10 sec each time you deliver the killing blow to a non-trivial enemy. Ineffective in dungeons, raids, and battlegrounds.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Adventure",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [],
+              "points_required_in_tree": 0,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 2,
+              "tab": "legacy_perks",
+              "icon": "spell_nature_sleep",
+              "name": "Well Rested",
+              "slug": "well-rested",
+              "tree": "Adventure",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "Your rested experience accumulates 4% faster and your rested experience cap is increased by 4%."
+                },
+                {
+                  "rank": 2,
+                  "description": "Your rested experience accumulates 8% faster and your rested experience cap is increased by 8%."
+                },
+                {
+                  "rank": 3,
+                  "description": "Your rested experience accumulates 12% faster and your rested experience cap is increased by 12%."
+                },
+                {
+                  "rank": 4,
+                  "description": "Your rested experience accumulates 16% faster and your rested experience cap is increased by 16%."
+                },
+                {
+                  "rank": 5,
+                  "description": "Your rested experience accumulates 20% faster and your rested experience cap is increased by 20%."
+                }
+              ],
+              "column": 1,
+              "summary": "Well Rested is a Legacy perk in the Adventure tree with 5 ranks.",
+              "used_in": [],
+              "max_ranks": 5,
+              "dropped_by": [],
+              "tree_index": 2,
+              "description": "Your rested experience accumulates 4% faster and your rested experience cap is increased by 4%.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Adventure",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [],
+              "points_required_in_tree": 0,
+              "reward_for_achievements": []
+            },
+            {
+              "row": 2,
+              "tab": "legacy_perks",
+              "icon": "inv_misc_pocketwatch_03",
+              "name": "Working Overtime",
+              "slug": "working-overtime",
+              "tree": "Professions",
+              "ranks": [
+                {
+                  "rank": 1,
+                  "description": "Increases your chance to gain a skill increase from using any primary, secondary, or class-based tradeskill by 4%."
+                },
+                {
+                  "rank": 2,
+                  "description": "Increases your chance to gain a skill increase from using any primary, secondary, or class-based tradeskill by 8%."
+                },
+                {
+                  "rank": 3,
+                  "description": "Increases your chance to gain a skill increase from using any primary, secondary, or class-based tradeskill by 12%."
+                },
+                {
+                  "rank": 4,
+                  "description": "Increases your chance to gain a skill increase from using any primary, secondary, or class-based tradeskill by 16%."
+                },
+                {
+                  "rank": 5,
+                  "description": "Increases your chance to gain a skill increase from using any primary, secondary, or class-based tradeskill by 20%."
+                }
+              ],
+              "column": 1,
+              "summary": "Working Overtime is a Legacy perk in the Professions tree with 5 ranks.",
+              "used_in": [],
+              "max_ranks": 5,
+              "dropped_by": [],
+              "tree_index": 1,
+              "description": "Increases your chance to gain a skill increase from using any primary, secondary, or class-based tradeskill by 4%.",
+              "placeholder": false,
+              "produced_by": [],
+              "subcategory": "Professions",
+              "shop_sources": [],
+              "chest_sources": [],
+              "gather_points": [],
+              "obtained_from": [],
+              "prerequisites": [],
+              "points_required_in_tree": 0,
+              "reward_for_achievements": []
+            }
+          ],
+          "total": 26,
+          "page": 1,
+          "pages": 1,
+          "perPage": 60
+        },
+        "filters": {
+          "q": "",
+          "sub": "",
+          "zone": "",
+          "minLevel": "",
+          "maxLevel": "",
+          "side": ""
+        }
+      }
+    ]
+  },
+  "ptr_1602_vs_live_1601_diff": {
+    "_meta": {
+      "verified_at": "2026-12-18T15:31:34+05:30",
+      "verified_at_utc": "2026-12-18T10:01:34Z",
+      "collected_at": "2026-12-18T15:31:29+05:30",
+      "collected_at_utc": "2026-12-18T10:01:29Z",
+      "live_build": "1.60.1.71542",
+      "ptr_build": "1.60.2.71347",
+      "compared_table_count": 13
+    },
+    "verified_at": "2026-12-18T15:31:34+05:30",
+    "verified_at_utc": "2026-12-18T10:01:34Z",
+    "collected_at": "2026-12-18T15:31:29+05:30",
+    "collected_at_utc": "2026-12-18T10:01:29Z",
+    "diffs": [
+      {
+        "table": "LegacyReward",
+        "live_source": "transient_live_fetch",
+        "live_http_status": 400,
+        "live_error": "HTTP 400: Bad Request",
+        "live_row_count": 0,
+        "ptr_row_count": 4,
+        "row_delta": 4,
+        "ptr_columns": [
+          "ID",
+          "Field_12_1_7_70986_000_lang",
+          "Field_12_1_7_70986_001_lang",
+          "Field_12_1_7_70986_002_lang",
+          "Field_12_1_7_70986_003",
+          "Field_12_1_7_70986_004",
+          "Field_12_1_7_70986_005",
+          "Field_12_1_7_70986_006",
+          "Field_12_1_7_70986_007",
+          "Field_12_1_7_70986_008",
+          "Field_12_1_7_70986_009"
+        ],
+        "live_columns": [],
+        "schema_changed": true,
+        "added_count": 4,
+        "removed_count": 0,
+        "modified_count": 0,
+        "note": "Table absent on Live build 1.60.1.71542; all PTR rows are new/PTR-only.",
+        "ptr_records_sample_or_all": [
+          {
+            "ID": "1",
+            "Field_12_1_7_70986_000_lang": "",
+            "Field_12_1_7_70986_001_lang": "Join a shootout with your air rifle. You and other players with this rifle can Stun each other. Even keeps score!|n|n|cFFFFFFFFVisit Innkeeper Wiley in Ratchet to claim your reward.|R",
+            "Field_12_1_7_70986_002_lang": "Replica Ironforge Air Rifle",
+            "Field_12_1_7_70986_003": "15",
+            "Field_12_1_7_70986_004": "0",
+            "Field_12_1_7_70986_005": "276236",
+            "Field_12_1_7_70986_006": "96339",
+            "Field_12_1_7_70986_007": "99996",
+            "Field_12_1_7_70986_008": "0",
+            "Field_12_1_7_70986_009": "135614"
+          },
+          {
+            "ID": "2",
+            "Field_12_1_7_70986_000_lang": "Spectral Bear Cub",
+            "Field_12_1_7_70986_001_lang": "Summons a tiny spectral bear cub as your companion.|n|n|cFFFFFFFFVisit Innkeeper Wiley in Ratchet to claim your reward.|R",
+            "Field_12_1_7_70986_002_lang": "Spectral Bear Cub",
+            "Field_12_1_7_70986_003": "25",
+            "Field_12_1_7_70986_004": "0",
+            "Field_12_1_7_70986_005": "277714",
+            "Field_12_1_7_70986_006": "96383",
+            "Field_12_1_7_70986_007": "99997",
+            "Field_12_1_7_70986_008": "0",
+            "Field_12_1_7_70986_009": "294471"
+          },
+          {
+            "ID": "3",
+            "Field_12_1_7_70986_000_lang": "Spectral Bear Tabard",
+            "Field_12_1_7_70986_001_lang": "Show your dedication with this spectral bear-themed tabard.|n|n|cFFFFFFFFVisit Innkeeper Wiley in Ratchet to claim your reward.|R",
+            "Field_12_1_7_70986_002_lang": "Spectral Bear Tabard",
+            "Field_12_1_7_70986_003": "40",
+            "Field_12_1_7_70986_004": "0",
+            "Field_12_1_7_70986_005": "277717",
+            "Field_12_1_7_70986_006": "96384",
+            "Field_12_1_7_70986_007": "99998",
+            "Field_12_1_7_70986_008": "0",
+            "Field_12_1_7_70986_009": "7941423"
+          },
+          {
+            "ID": "4",
+            "Field_12_1_7_70986_000_lang": "Reins of the Spectral Bear",
+            "Field_12_1_7_70986_001_lang": "Summons and dismisses an Epic rideable spectral bear mount that moves at 100% increased speed.|n|n|cFFFFFFFFVisit Innkeeper Wiley in Ratchet to claim your reward.|R",
+            "Field_12_1_7_70986_002_lang": "Reins of the Spectral Bear",
+            "Field_12_1_7_70986_003": "55",
+            "Field_12_1_7_70986_004": "0",
+            "Field_12_1_7_70986_005": "277718",
+            "Field_12_1_7_70986_006": "96385",
+            "Field_12_1_7_70986_007": "99999",
+            "Field_12_1_7_70986_008": "0",
+            "Field_12_1_7_70986_009": "3753812"
+          }
+        ]
+      },
+      {
+        "table": "CreatureDisplayInfoAltVariant",
+        "live_source": "transient_live_fetch",
+        "live_http_status": 400,
+        "live_error": "HTTP 400: Bad Request",
+        "live_row_count": 0,
+        "ptr_row_count": 17,
+        "row_delta": 17,
+        "ptr_columns": [
+          "Field_12_1_7_71087_000",
+          "Field_12_1_7_71087_001",
+          "Field_12_1_7_71087_002"
+        ],
+        "live_columns": [],
+        "schema_changed": true,
+        "added_count": 17,
+        "removed_count": 0,
+        "modified_count": 0,
+        "note": "Table absent on Live build 1.60.1.71542; all PTR rows are new/PTR-only.",
+        "ptr_records_sample_or_all": [
+          {
+            "Field_12_1_7_71087_000": "1",
+            "Field_12_1_7_71087_001": "150002",
+            "Field_12_1_7_71087_002": "145729"
+          },
+          {
+            "Field_12_1_7_71087_000": "2",
+            "Field_12_1_7_71087_001": "150007",
+            "Field_12_1_7_71087_002": "145730"
+          },
+          {
+            "Field_12_1_7_71087_000": "3",
+            "Field_12_1_7_71087_001": "150008",
+            "Field_12_1_7_71087_002": "145732"
+          },
+          {
+            "Field_12_1_7_71087_000": "4",
+            "Field_12_1_7_71087_001": "150010",
+            "Field_12_1_7_71087_002": "145731"
+          },
+          {
+            "Field_12_1_7_71087_000": "5",
+            "Field_12_1_7_71087_001": "150051",
+            "Field_12_1_7_71087_002": "144331"
+          },
+          {
+            "Field_12_1_7_71087_000": "6",
+            "Field_12_1_7_71087_001": "150052",
+            "Field_12_1_7_71087_002": "145280"
+          },
+          {
+            "Field_12_1_7_71087_000": "7",
+            "Field_12_1_7_71087_001": "150053",
+            "Field_12_1_7_71087_002": "145281"
+          },
+          {
+            "Field_12_1_7_71087_000": "8",
+            "Field_12_1_7_71087_001": "150054",
+            "Field_12_1_7_71087_002": "145282"
+          },
+          {
+            "Field_12_1_7_71087_000": "9",
+            "Field_12_1_7_71087_001": "150059",
+            "Field_12_1_7_71087_002": "144330"
+          },
+          {
+            "Field_12_1_7_71087_000": "10",
+            "Field_12_1_7_71087_001": "150060",
+            "Field_12_1_7_71087_002": "144908"
+          },
+          {
+            "Field_12_1_7_71087_000": "11",
+            "Field_12_1_7_71087_001": "150061",
+            "Field_12_1_7_71087_002": "145276"
+          },
+          {
+            "Field_12_1_7_71087_000": "12",
+            "Field_12_1_7_71087_001": "150062",
+            "Field_12_1_7_71087_002": "145279"
+          },
+          {
+            "Field_12_1_7_71087_000": "13",
+            "Field_12_1_7_71087_001": "150063",
+            "Field_12_1_7_71087_002": "144900"
+          },
+          {
+            "Field_12_1_7_71087_000": "14",
+            "Field_12_1_7_71087_001": "150064",
+            "Field_12_1_7_71087_002": "145284"
+          },
+          {
+            "Field_12_1_7_71087_000": "15",
+            "Field_12_1_7_71087_001": "150065",
+            "Field_12_1_7_71087_002": "145285"
+          },
+          {
+            "Field_12_1_7_71087_000": "16",
+            "Field_12_1_7_71087_001": "150066",
+            "Field_12_1_7_71087_002": "145286"
+          },
+          {
+            "Field_12_1_7_71087_000": "17",
+            "Field_12_1_7_71087_001": "150067",
+            "Field_12_1_7_71087_002": "145287"
+          }
+        ]
+      },
+      {
+        "table": "ChrRaces",
+        "live_source": "local_live_csv",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 58,
+        "ptr_row_count": 58,
+        "row_delta": 0,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "modified_count": 2,
+        "added_records": [],
+        "added_records_truncated": false,
+        "removed_records": [],
+        "removed_records_truncated": false,
+        "modified_records": [
+          {
+            "ID": "95",
+            "changed_fields": {
+              "Flags": {
+                "live": "14704772",
+                "ptr": "14704644"
+              }
+            },
+            "ptr_record": {
+              "ID": "95",
+              "ClientPrefix": "Sb",
+              "ClientFileString": "Skyborne",
+              "Name_lang": "High Order Skyborne",
+              "Name_female_lang": "",
+              "Name_lowercase_lang": "skyborne",
+              "Name_female_lowercase_lang": "",
+              "Lore_name_lang": "Shen'dorei",
+              "Lore_name_female_lang": "",
+              "Lore_name_lower_lang": "shen'dorei",
+              "Lore_name_lower_female_lang": "",
+              "LoreDescription_lang": "The High Order is made up of the descendants of the ancient Highborne scholars of Eldre'Thalas. When the wind spirits disappeared from Zephras Isle, the High Order realized that the Skyborne's utter dependence upon their elemental patrons had left them dangerously vulnerable. A new generation of High Order has now been called upon to return to Azeroth to reclaim the arcane knowledge that they have lost, and use that power to ensure that the shen'dorei have the self-reliance to survive on their own.",
+              "Short_name_lang": "Elf",
+              "Short_name_female_lang": "",
+              "Short_name_lower_lang": "elf",
+              "Short_name_lower_female_lang": "",
+              "Flags": "14704644",
+              "FactionID": "3629",
+              "CinematicSequenceID": "0",
+              "ResSicknessSpellID": "15007",
+              "SplashSoundID": "1096",
+              "CreateScreenFileDataID": "8035354",
+              "SelectScreenFileDataID": "8035354",
+              "LowResScreenFileDataID": "8035354",
+              "AlteredFormStartVisualKitID_0": "0",
+              "AlteredFormStartVisualKitID_1": "0",
+              "AlteredFormStartVisualKitID_2": "0",
+              "AlteredFormFinishVisualKitID_0": "0",
+              "AlteredFormFinishVisualKitID_1": "0",
+              "AlteredFormFinishVisualKitID_2": "0",
+              "HeritageArmorAchievementID": "0",
+              "StartingLevel": "1",
+              "UiDisplayOrder": "0",
+              "PlayableRaceBit": "32",
+              "TransmogrifyDisabledSlotMask": "0",
+              "AlteredFormCustomizeOffsetFallback_0": "0",
+              "AlteredFormCustomizeOffsetFallback_1": "0",
+              "AlteredFormCustomizeOffsetFallback_2": "0",
+              "AlteredFormCustomizeRotationFallback": "0",
+              "Field_9_1_0_38312_030_0": "0",
+              "Field_9_1_0_38312_030_1": "0",
+              "Field_9_1_0_38312_030_2": "0",
+              "Field_9_1_0_38312_031_0": "0",
+              "Field_9_1_0_38312_031_1": "0",
+              "Field_9_1_0_38312_031_2": "0",
+              "BaseLanguage": "7",
+              "CreatureType": "7",
+              "Alliance": "0",
+              "Race_related": "96",
+              "UnalteredVisualRaceID": "0",
+              "DefaultClassID": "8",
+              "NeutralRaceID": "0",
+              "MaleModelFallbackRaceID": "10",
+              "MaleModelFallbackSex": "0",
+              "FemaleModelFallbackRaceID": "10",
+              "FemaleModelFallbackSex": "1",
+              "MaleTextureFallbackRaceID": "10",
+              "MaleTextureFallbackSex": "0",
+              "FemaleTextureFallbackRaceID": "10",
+              "FemaleTextureFallbackSex": "1",
+              "HelmetAnimScalingRaceID": "10",
+              "UnalteredVisualCustomizationRaceID": "0"
+            }
+          },
+          {
+            "ID": "96",
+            "changed_fields": {
+              "Flags": {
+                "live": "6291588",
+                "ptr": "6291460"
+              }
+            },
+            "ptr_record": {
+              "ID": "96",
+              "ClientPrefix": "Sb",
+              "ClientFileString": "Skyborne",
+              "Name_lang": "Windshaper Skyborne",
+              "Name_female_lang": "",
+              "Name_lowercase_lang": "skyborne",
+              "Name_female_lowercase_lang": "",
+              "Lore_name_lang": "Shen'dorei",
+              "Lore_name_female_lang": "",
+              "Lore_name_lower_lang": "shen'dorei",
+              "Lore_name_lower_female_lang": "",
+              "LoreDescription_lang": "The Windshapers are the descendants of the first shen'dorei high elves to receive the wind spirits' gift of elemental skysight. A new generation of Windshapers is called to Azeroth from their home within Skywall to solve the mystery of what became of their missing elemental mentors, and will stop at nothing to see the wind spirits restored and their way of life preserved.",
+              "Short_name_lang": "Elf",
+              "Short_name_female_lang": "",
+              "Short_name_lower_lang": "elf",
+              "Short_name_lower_female_lang": "",
+              "Flags": "6291460",
+              "FactionID": "3628",
+              "CinematicSequenceID": "0",
+              "ResSicknessSpellID": "15007",
+              "SplashSoundID": "1096",
+              "CreateScreenFileDataID": "8035354",
+              "SelectScreenFileDataID": "8035354",
+              "LowResScreenFileDataID": "8035354",
+              "AlteredFormStartVisualKitID_0": "0",
+              "AlteredFormStartVisualKitID_1": "0",
+              "AlteredFormStartVisualKitID_2": "0",
+              "AlteredFormFinishVisualKitID_0": "0",
+              "AlteredFormFinishVisualKitID_1": "0",
+              "AlteredFormFinishVisualKitID_2": "0",
+              "HeritageArmorAchievementID": "0",
+              "StartingLevel": "1",
+              "UiDisplayOrder": "0",
+              "PlayableRaceBit": "33",
+              "TransmogrifyDisabledSlotMask": "0",
+              "AlteredFormCustomizeOffsetFallback_0": "0",
+              "AlteredFormCustomizeOffsetFallback_1": "0",
+              "AlteredFormCustomizeOffsetFallback_2": "0",
+              "AlteredFormCustomizeRotationFallback": "0",
+              "Field_9_1_0_38312_030_0": "0",
+              "Field_9_1_0_38312_030_1": "0",
+              "Field_9_1_0_38312_030_2": "0",
+              "Field_9_1_0_38312_031_0": "0",
+              "Field_9_1_0_38312_031_1": "0",
+              "Field_9_1_0_38312_031_2": "0",
+              "BaseLanguage": "1",
+              "CreatureType": "7",
+              "Alliance": "1",
+              "Race_related": "95",
+              "UnalteredVisualRaceID": "0",
+              "DefaultClassID": "7",
+              "NeutralRaceID": "0",
+              "MaleModelFallbackRaceID": "10",
+              "MaleModelFallbackSex": "0",
+              "FemaleModelFallbackRaceID": "10",
+              "FemaleModelFallbackSex": "1",
+              "MaleTextureFallbackRaceID": "10",
+              "MaleTextureFallbackSex": "0",
+              "FemaleTextureFallbackRaceID": "10",
+              "FemaleTextureFallbackSex": "1",
+              "HelmetAnimScalingRaceID": "10",
+              "UnalteredVisualCustomizationRaceID": "0"
+            }
+          }
+        ],
+        "modified_records_truncated": false
+      },
+      {
+        "table": "ChrClasses",
+        "live_source": "local_live_csv",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 9,
+        "ptr_row_count": 9,
+        "row_delta": 0,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "modified_count": 0,
+        "added_records": [],
+        "added_records_truncated": false,
+        "removed_records": [],
+        "removed_records_truncated": false,
+        "modified_records": [],
+        "modified_records_truncated": false
+      },
+      {
+        "table": "CharBaseInfo",
+        "live_source": "local_live_csv",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 56,
+        "ptr_row_count": 56,
+        "row_delta": 0,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "modified_count": 0,
+        "added_records": [],
+        "added_records_truncated": false,
+        "removed_records": [],
+        "removed_records_truncated": false,
+        "modified_records": [],
+        "modified_records_truncated": false
+      },
+      {
+        "table": "ChrRaceRacialAbility",
+        "live_source": "local_live_csv",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 40,
+        "ptr_row_count": 40,
+        "row_delta": 0,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "modified_count": 0,
+        "added_records": [],
+        "added_records_truncated": false,
+        "removed_records": [],
+        "removed_records_truncated": false,
+        "modified_records": [],
+        "modified_records_truncated": false
+      },
+      {
+        "table": "Talent",
+        "live_source": "local_live_csv",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 432,
+        "ptr_row_count": 432,
+        "row_delta": 0,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "modified_count": 0,
+        "added_records": [],
+        "added_records_truncated": false,
+        "removed_records": [],
+        "removed_records_truncated": false,
+        "modified_records": [],
+        "modified_records_truncated": false
+      },
+      {
+        "table": "TalentTab",
+        "live_source": "local_live_csv",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 27,
+        "ptr_row_count": 27,
+        "row_delta": 0,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "modified_count": 0,
+        "added_records": [],
+        "added_records_truncated": false,
+        "removed_records": [],
+        "removed_records_truncated": false,
+        "modified_records": [],
+        "modified_records_truncated": false
+      },
+      {
+        "table": "SkillLine",
+        "live_source": "local_live_csv",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 154,
+        "ptr_row_count": 155,
+        "row_delta": 1,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 1,
+        "removed_count": 0,
+        "modified_count": 0,
+        "added_records": [
+          {
+            "DisplayName_lang": "Freelance Crafting",
+            "AlternateVerb_lang": "",
+            "Description_lang": "",
+            "HordeDisplayName_lang": "",
+            "NeutralDisplayName": "",
+            "ID": "3032",
+            "CategoryID": "11",
+            "SpellIconFileID": "618980",
+            "CanLink": "0",
+            "ParentSkillLineID": "0",
+            "ParentTierIndex": "0",
+            "Flags": "0",
+            "SpellBookSpellID": "0",
+            "ExpansionNameSharedStringID": "0",
+            "HordeExpansionNameSharedStringID": "0"
+          }
+        ],
+        "added_records_truncated": false,
+        "removed_records": [],
+        "removed_records_truncated": false,
+        "modified_records": [],
+        "modified_records_truncated": false
+      },
+      {
+        "table": "GameMode",
+        "live_source": "transient_live_fetch",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 6,
+        "ptr_row_count": 6,
+        "row_delta": 0,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "modified_count": 0,
+        "added_records": [],
+        "added_records_truncated": false,
+        "removed_records": [],
+        "removed_records_truncated": false,
+        "modified_records": [],
+        "modified_records_truncated": false
+      },
+      {
+        "table": "Cfg_GameRules",
+        "live_source": "transient_live_fetch",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 233,
+        "ptr_row_count": 232,
+        "row_delta": -1,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 0,
+        "removed_count": 1,
+        "modified_count": 0,
+        "added_records": [],
+        "added_records_truncated": false,
+        "removed_records": [
+          {
+            "ID": "281",
+            "RuleValue": "0",
+            "RuleType": "2"
+          }
+        ],
+        "removed_records_truncated": false,
+        "modified_records": [],
+        "modified_records_truncated": false
+      },
+      {
+        "table": "TraitTree",
+        "live_source": "local_live_csv",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 17,
+        "ptr_row_count": 17,
+        "row_delta": 0,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "modified_count": 0,
+        "added_records": [],
+        "added_records_truncated": false,
+        "removed_records": [],
+        "removed_records_truncated": false,
+        "modified_records": [],
+        "modified_records_truncated": false
+      },
+      {
+        "table": "TraitDefinition",
+        "live_source": "local_live_csv",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 665,
+        "ptr_row_count": 665,
+        "row_delta": 0,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "modified_count": 0,
+        "added_records": [],
+        "added_records_truncated": false,
+        "removed_records": [],
+        "removed_records_truncated": false,
+        "modified_records": [],
+        "modified_records_truncated": false
+      }
+    ]
+  }
+}

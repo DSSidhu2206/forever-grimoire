@@ -1,0 +1,20 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "world_dungeons_raids.json",
+  "rel_path": "core/world_dungeons_raids.json",
+  "bytes": 2644139,
+  "sha256": "ccb9313f2f952ff02cee3d0f853498a6aa6501057bc471941b4ff0a7a01e884a",
+  "sources": [
+    "stage2_raw/live_meta_and_systems/leveling_and_world/new_regions_and_zones.json",
+    "stage2_raw/live_meta_and_systems/leveling_and_world/dungeons_and_raids_complete.json",
+    "stage2_raw/live_meta_and_systems/leveling_and_world/flight_paths_alliance_horde.json"
+  ],
+  "notes": "Complete lossless world zones, 4 new regions, 9 new dungeons, classic dungeons, 3 raids, 9 BGs, and 101 flight nodes"
+}

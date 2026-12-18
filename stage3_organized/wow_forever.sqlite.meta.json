@@ -1,0 +1,19 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "wow_forever.sqlite",
+  "rel_path": "wow_forever.sqlite",
+  "bytes": 157642752,
+  "sha256": "ea479d9ad8e47b87373e86f1eb0c22ba721dcf56cdf0e3acce90eeba72ce7552",
+  "sources": [
+    "stage1_essentials/",
+    "stage2_raw/"
+  ],
+  "notes": "Indexed SQLite 3 database with FTS5 full-text search containing all lossless verified WoW: Forever 1.60.1.71542 datasets"
+}

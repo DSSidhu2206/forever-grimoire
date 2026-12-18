@@ -1,0 +1,19 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "alliance_1_to_60.json",
+  "rel_path": "leveling/alliance_1_to_60.json",
+  "bytes": 130239,
+  "sha256": "c775dae97ccca58bf42faa7c683fb23afdc696a1b5385bcf37c7329b586ea7a2",
+  "sources": [
+    "stage2_raw/live_meta_and_systems/leveling_and_world/leveling_routes_horde_and_alliance.json",
+    "stage2_raw/community_guides/wow_gg/post_launch_guides/wow-forever-leveling-alliance.json"
+  ],
+  "notes": "Complete Alliance 1-60 leveling roadmap (all 5 Alliance races incl. High Order Skyborne) + post-launch wow.gg cross-reference"
+}

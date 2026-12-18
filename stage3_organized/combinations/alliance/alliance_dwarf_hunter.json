@@ -1,0 +1,480 @@
+{
+  "_meta": {
+    "verified_at": "2026-12-18T15:54:35+05:30",
+    "verified_at_utc": "2026-12-18T10:24:35Z",
+    "collected_at": "2026-12-18T15:54:32+05:30",
+    "collected_at_utc": "2026-12-18T10:24:32Z",
+    "game_version_live": "1.60.1.71542",
+    "game_version_ptr": "1.60.2.71347",
+    "lossless": true,
+    "sources": [
+      "stage2_raw/live_meta_and_systems/classes_and_combos/all_56_race_class_combinations.json"
+    ],
+    "verification_status": "verified"
+  },
+  "combo_id": "alliance_dwarf_hunter",
+  "char_base_info_id": 15,
+  "faction": "Alliance",
+  "race_id": 3,
+  "race_name": "Dwarf",
+  "class_id": 3,
+  "class_name": "Hunter",
+  "is_new_in_forever": false,
+  "new_in_forever_category": "classic_combo",
+  "starting_zone": {
+    "starting_subzone": {
+      "AreaID": 132,
+      "name": "Coldridge Valley"
+    },
+    "starting_zone": {
+      "AreaID": 1,
+      "name": "Dun Morogh",
+      "level_range": "1-10"
+    },
+    "capital_city": {
+      "AreaID": 1537,
+      "name": "Ironforge"
+    },
+    "transition_to_10_20": "Kharanos -> Loch Modan (10-20), or Deeprun Tram to Stormwind -> Westfall (10-20)."
+  },
+  "base_stats": {
+    "race_stat_db2_row": {
+      "ID": "3",
+      "ChrRacesID": "3",
+      "Field_1_60_1_69876_002": "0"
+    },
+    "starting_attributes_exposed_in_client_racestat_db2": false,
+    "note": "Live 1.60.1.71542 RaceStat.csv sets Field_1_60_1_69876_002='0' for all races; per-race base Str/Agi/Sta/Int/Spi are not exposed in client CSVs and are not fabricated.",
+    "player_expected_stat_level_1": {
+      "base_mana": 65,
+      "hp_per_stamina": 15.0,
+      "crit_per_agility": 0.00217400002,
+      "spell_crit_per_intellect": 0.00069999998
+    },
+    "player_expected_stat_level_60": {
+      "base_mana": 1720,
+      "hp_per_stamina": 15.0,
+      "crit_per_agility": 0.000189,
+      "spell_crit_per_intellect": 0.000165
+    }
+  },
+  "racials": [
+    {
+      "chr_race_racial_ability_id": 666,
+      "order": 0,
+      "ui_name": "Dwarf - Active - Stoneform",
+      "ability_name": "Stoneform",
+      "ui_description": "Reduces Physical damage taken and instantly removes Bleeds, Poisons, and Diseases",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Stoneform:|r Gain immunity to Bleeds, Poisons, and Diseases and reduce Physical damage taken by 10% for 8 sec",
+      "icon_file_data_id": 136225,
+      "db2_spells": [
+        {
+          "spell_id": 20594,
+          "name": "Stoneform",
+          "name_subtext": "Racial",
+          "description_lang": "Instantly removes and grants immunity to all Bleed, Poison, and Disease effects, and reduces all Physical damage taken by $s1% for $d.",
+          "aura_description_lang": "Immune to Bleed, Poison, and Disease effects. Reduces Physical damage taken by $s1%.",
+          "cooldowns": {
+            "recovery_time_ms": 180000,
+            "category_recovery_time_ms": 0,
+            "start_recovery_time_ms": 1500
+          },
+          "duration": {
+            "duration_index": 31,
+            "duration_ms": 8000,
+            "duration_per_level_ms": 0,
+            "max_duration_ms": 8000
+          },
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 698063,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 87,
+              "base_points_f": -10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 1,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 698064,
+              "effect_index": 1,
+              "effect": 38,
+              "effect_aura": 0,
+              "base_points_f": 99.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 4,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1268915,
+              "effect_index": 2,
+              "effect": 38,
+              "effect_aura": 0,
+              "base_points_f": 99.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 3,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1268916,
+              "effect_index": 3,
+              "effect": 108,
+              "effect_aura": 0,
+              "base_points_f": 99.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 15,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1322970,
+              "effect_index": 4,
+              "effect": 6,
+              "effect_aura": 41,
+              "base_points_f": 0.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 3,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1322971,
+              "effect_index": 5,
+              "effect": 6,
+              "effect_aura": 41,
+              "base_points_f": 0.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 4,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1322972,
+              "effect_index": 6,
+              "effect": 6,
+              "effect_aura": 77,
+              "base_points_f": 0.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 15,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 667,
+      "order": 1,
+      "ui_name": "Dwarf - Active - Find Treasure",
+      "ability_name": "Find Treasure",
+      "ui_description": "Track nearby treasure chests on your minimap",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Find Treasure:|r Track nearby treasure chests and gain a chance to find more valuables in them",
+      "icon_file_data_id": 135725,
+      "db2_spells": [
+        {
+          "spell_id": 2481,
+          "name": "Find Treasure",
+          "name_subtext": "Racial",
+          "description_lang": "Allows the dwarf to sense nearby treasure, making it appear on the minimap and sometimes increase treasure found. Lasts $d.",
+          "aura_description_lang": "Finding treasure.",
+          "cooldowns": {
+            "recovery_time_ms": 0,
+            "category_recovery_time_ms": 0,
+            "start_recovery_time_ms": 1500
+          },
+          "duration": {
+            "duration_index": 21,
+            "duration_ms": -1,
+            "duration_per_level_ms": 0,
+            "max_duration_ms": -1
+          },
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 680540,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 45,
+              "base_points_f": 0.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 6,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 668,
+      "order": 2,
+      "ui_name": "Dwarf - Passive - Artisan's Precision",
+      "ability_name": "Artisan's Precision",
+      "ui_description": "Spell and attack hit chance increased by 1%",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Artisan's Precision (Passive):|r Spell and attack hit chance increased by 1%",
+      "icon_file_data_id": 133046,
+      "db2_spells": [
+        {
+          "spell_id": 1259719,
+          "name": "Artisan's Precision",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Increases your chance to hit with all spells and attacks by $s1%.\r\n",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 1268914,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 54,
+              "base_points_f": 1.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1363668,
+              "effect_index": 1,
+              "effect": 6,
+              "effect_aura": 55,
+              "base_points_f": 1.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 669,
+      "order": 3,
+      "ui_name": "Dwarf - Passive - Big Game Hunter",
+      "ability_name": "Big Game Hunter",
+      "ui_description": "Damage dealt versus Beasts increased by 5%",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Big Game Hunter (Passive):|r Damage to Beasts increased by 5%",
+      "icon_file_data_id": 135614,
+      "db2_spells": [
+        {
+          "spell_id": 1259721,
+          "name": "Big Game Hunter",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Damage dealt versus Beasts increased by $s1%.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 1268919,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 168,
+              "base_points_f": 5.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 1,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "priest_racial_spells": [],
+  "weapon_and_armor_proficiencies": {
+    "armor": [
+      "Mail",
+      "Leather",
+      "Cloth"
+    ],
+    "weapons": [
+      "Axes",
+      "Bows",
+      "Crossbows",
+      "Daggers",
+      "Defense",
+      "Dual Wield",
+      "Fist Weapons",
+      "Guns",
+      "Polearms",
+      "Staves",
+      "Swords",
+      "Thrown",
+      "Two-Handed Axes",
+      "Two-Handed Swords",
+      "Unarmed"
+    ]
+  },
+  "class_talent_trees": [
+    {
+      "talent_tab_id": 361,
+      "name": "Beast Mastery",
+      "order_index": 0,
+      "talents_count": 16
+    },
+    {
+      "talent_tab_id": 363,
+      "name": "Marksmanship",
+      "order_index": 1,
+      "talents_count": 14
+    },
+    {
+      "talent_tab_id": 362,
+      "name": "Survival",
+      "order_index": 2,
+      "talents_count": 16
+    }
+  ],
+  "available_specs": [
+    "Beast Mastery",
+    "Marksmanship",
+    "Survival"
+  ],
+  "bis_spec_slugs": [
+    "hunter"
+  ],
+  "bi_s_spec_slugs": [
+    "hunter"
+  ],
+  "bis_spec_slugs_level_40": [
+    "hunter"
+  ],
+  "verified_synergy_notes": "Stoneform (Bleed/Poison/Disease immunity + -10% Physical damage taken 8s), Artisan's Precision (+1% spell & attack hit), Big Game Hunter (+5% damage vs Beasts), Find Treasure.",
+  "linked_shards": {
+    "class_shard": "stage3_organized/classes/hunter.json",
+    "leveling_shard": "stage3_organized/leveling/alliance_1_to_60.json",
+    "racials_core_shard": "stage3_organized/core/factions_races_classes.json"
+  }
+}

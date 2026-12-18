@@ -1,0 +1,18 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "horde_orc_warlock.json",
+  "rel_path": "combinations/horde/horde_orc_warlock.json",
+  "bytes": 16061,
+  "sha256": "52300509c18311b943dccfcb186814c03b261c6149e451994352332446d366b0",
+  "sources": [
+    "stage2_raw/live_meta_and_systems/classes_and_combos/all_56_race_class_combinations.json"
+  ],
+  "notes": "Lossless combination shard for Horde Orc Warlock"
+}

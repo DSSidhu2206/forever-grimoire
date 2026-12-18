@@ -1,0 +1,19 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "raid_loot_and_bosses.json",
+  "rel_path": "catalogs/raid_loot_and_bosses.json",
+  "bytes": 8028645,
+  "sha256": "79a251eabf856cae4430ffbe64fc2cfc24981d889c3c08645ab7173257954557",
+  "sources": [
+    "stage2_raw/community_guides/foreverchanges/raids/",
+    "stage2_raw/live_meta_and_systems/leveling_and_world/dungeons_and_raids_complete.json"
+  ],
+  "notes": "Complete Barrow Deeps, Hyjal Summit, and Onyxia's Lair boss guides and loot tables"
+}

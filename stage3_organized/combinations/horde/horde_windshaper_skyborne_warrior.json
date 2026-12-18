@@ -1,0 +1,468 @@
+{
+  "_meta": {
+    "verified_at": "2026-12-18T15:54:35+05:30",
+    "verified_at_utc": "2026-12-18T10:24:35Z",
+    "collected_at": "2026-12-18T15:54:32+05:30",
+    "collected_at_utc": "2026-12-18T10:24:32Z",
+    "game_version_live": "1.60.1.71542",
+    "game_version_ptr": "1.60.2.71347",
+    "lossless": true,
+    "sources": [
+      "stage2_raw/live_meta_and_systems/classes_and_combos/all_56_race_class_combinations.json"
+    ],
+    "verification_status": "verified"
+  },
+  "combo_id": "horde_windshaper_skyborne_warrior",
+  "char_base_info_id": 901,
+  "faction": "Horde",
+  "race_id": 96,
+  "race_name": "Windshaper Skyborne",
+  "class_id": 1,
+  "class_name": "Warrior",
+  "is_new_in_forever": true,
+  "new_in_forever_category": "skyborne_race",
+  "starting_zone": {
+    "starting_subzone": {
+      "AreaID": 16622,
+      "name": "Thendal Grove"
+    },
+    "starting_zone": {
+      "AreaID": 16593,
+      "name": "Zephras Isle",
+      "map_id": 2991,
+      "level_range": "1-12"
+    },
+    "capital_city": {
+      "AreaID": 1638,
+      "name": "Thunder Bluff (arrival hub) / Orgrimmar"
+    },
+    "transition_to_10_20": "Valanaar Skydocks (SW dock ~58.1, 80.3) -> Horde Skycutter to cliffside pad outside Thunder Bluff -> Walk on Air glide to Thunder Bluff -> Flight Master to Orgrimmar / Crossroads (The Barrens 10-25)."
+  },
+  "base_stats": {
+    "race_stat_db2_row": {
+      "ID": "73",
+      "ChrRacesID": "96",
+      "Field_1_60_1_69876_002": "0"
+    },
+    "starting_attributes_exposed_in_client_racestat_db2": false,
+    "note": "Live 1.60.1.71542 RaceStat.csv sets Field_1_60_1_69876_002='0' for all races; per-race base Str/Agi/Sta/Int/Spi are not exposed in client CSVs and are not fabricated.",
+    "player_expected_stat_level_1": {
+      "base_mana": 0,
+      "hp_per_stamina": 15.0,
+      "crit_per_agility": 0.00249999994,
+      "spell_crit_per_intellect": 0.0
+    },
+    "player_expected_stat_level_60": {
+      "base_mana": 0,
+      "hp_per_stamina": 15.0,
+      "crit_per_agility": 0.00050000002,
+      "spell_crit_per_intellect": 0.0
+    }
+  },
+  "racials": [
+    {
+      "chr_race_racial_ability_id": 699,
+      "order": 0,
+      "ui_name": "Skyborne - Horde - Active - Walk on Air",
+      "ability_name": "Walk on Air",
+      "ui_description": "Glide downward through the air for 10 sec",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Walk on Air:|r Glide downward through the air for 10 sec",
+      "icon_file_data_id": 132845,
+      "db2_spells": [
+        {
+          "spell_id": 1259416,
+          "name": "Walk on Air",
+          "name_subtext": "Racial",
+          "description_lang": "Glide downward through the air for $d while controlling your direction of travel.",
+          "aura_description_lang": "Walking on air.",
+          "cooldowns": {
+            "recovery_time_ms": 90000,
+            "category_recovery_time_ms": 0,
+            "start_recovery_time_ms": 1500
+          },
+          "duration": {
+            "duration_index": 1,
+            "duration_ms": 10000,
+            "duration_per_level_ms": 0,
+            "max_duration_ms": 10000
+          },
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 1268506,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 105,
+              "base_points_f": 0.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1268507,
+              "effect_index": 1,
+              "effect": 64,
+              "effect_aura": 0,
+              "base_points_f": 0.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 1259417,
+              "trigger_spell_name": "Walking on Air",
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1268508,
+              "effect_index": 2,
+              "effect": 6,
+              "effect_aura": 409,
+              "base_points_f": 0.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1268509,
+              "effect_index": 3,
+              "effect": 6,
+              "effect_aura": 139,
+              "base_points_f": 0.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 2402,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1268510,
+              "effect_index": 4,
+              "effect": 6,
+              "effect_aura": 139,
+              "base_points_f": 0.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 2403,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1268511,
+              "effect_index": 5,
+              "effect": 6,
+              "effect_aura": 139,
+              "base_points_f": 0.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 2754,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 695,
+      "order": 1,
+      "ui_name": "Skyborne - Horde - Active - Skysight",
+      "ability_name": "Skysight",
+      "ui_description": "Receive an Elemental Blessing increasing movement speed by 15% for 15 sec",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Skysight:|r Receive an Elemental Blessing increasing run speed by 15% for 15 sec",
+      "icon_file_data_id": 1029587,
+      "db2_spells": [
+        {
+          "spell_id": 1259686,
+          "name": "Skysight",
+          "name_subtext": "Racial",
+          "description_lang": "Attempt to draw power from a convergence of elements and receive its blessing, increasing your movement and mounted movement speeds by $1259688s1% for $1259688d. If an elemental convergence is nearby, you will become Charged for the next $1270893d and the effect of this ability will be increased by $1270893s1%.",
+          "aura_description_lang": "",
+          "cooldowns": {
+            "recovery_time_ms": 120000,
+            "category_recovery_time_ms": 0,
+            "start_recovery_time_ms": 1500
+          },
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 3,
+            "base_ms": 500,
+            "minimum_ms": 500
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 1268881,
+              "effect_index": 0,
+              "effect": 64,
+              "effect_aura": 0,
+              "base_points_f": 0.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 1259688,
+              "trigger_spell_name": "Elemental Blessing",
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 700,
+      "order": 2,
+      "ui_name": "Skyborne - Horde - Passive - Wind Blessed",
+      "ability_name": "Wind Blessed",
+      "ui_description": "Gain 2% increased Haste",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Wind Blessed (Passive):|r 2% increased melee, ranged, and spellcasting Haste",
+      "icon_file_data_id": 463565,
+      "db2_spells": [
+        {
+          "spell_id": 1259710,
+          "name": "Wind Blessed",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Increases your spellcasting, melee, and ranged Haste by $s1%.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 1268898,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 342,
+              "base_points_f": 2.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1354094,
+              "effect_index": 1,
+              "effect": 6,
+              "effect_aura": 65,
+              "base_points_f": 2.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 701,
+      "order": 3,
+      "ui_name": "Skyborne - Horde - Passive - Elemental Insight",
+      "ability_name": "Elemental Insight",
+      "ui_description": "Damage dealt versus Elementals increased by 5%",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Elemental Insight (Passive):|r Damage to Elementals increased by 5%",
+      "icon_file_data_id": 4630367,
+      "db2_spells": [
+        {
+          "spell_id": 1259707,
+          "name": "Elemental Insight",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Damage dealt versus Elementals increased by $s1%.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 1268893,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 168,
+              "base_points_f": 5.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 8,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "priest_racial_spells": [],
+  "weapon_and_armor_proficiencies": {
+    "armor": [
+      "Plate Mail",
+      "Mail",
+      "Leather",
+      "Cloth",
+      "Shield"
+    ],
+    "weapons": [
+      "Axes",
+      "Bows",
+      "Crossbows",
+      "Daggers",
+      "Defense",
+      "Dual Wield",
+      "Fist Weapons",
+      "Guns",
+      "Maces",
+      "Polearms",
+      "Staves",
+      "Swords",
+      "Thrown",
+      "Two-Handed Axes",
+      "Two-Handed Maces",
+      "Two-Handed Swords",
+      "Unarmed"
+    ]
+  },
+  "class_talent_trees": [
+    {
+      "talent_tab_id": 161,
+      "name": "Arms",
+      "order_index": 0,
+      "talents_count": 18
+    },
+    {
+      "talent_tab_id": 164,
+      "name": "Fury",
+      "order_index": 1,
+      "talents_count": 17
+    },
+    {
+      "talent_tab_id": 163,
+      "name": "Protection",
+      "order_index": 2,
+      "talents_count": 17
+    }
+  ],
+  "available_specs": [
+    "Arms",
+    "Fury",
+    "Protection"
+  ],
+  "bis_spec_slugs": [
+    "warrior",
+    "warrior/fury",
+    "warrior/tank"
+  ],
+  "bi_s_spec_slugs": [
+    "warrior",
+    "warrior/fury",
+    "warrior/tank"
+  ],
+  "bis_spec_slugs_level_40": [
+    "warrior",
+    "warrior/fury",
+    "warrior/tank"
+  ],
+  "verified_synergy_notes": "Walk on Air (10s glide), Skysight (+15% run & mounted speed; 30s in live SpellDuration 1259688 vs 15s in UI short text; +30% when Charged for 1h), Wind Blessed (+2% melee/ranged/spell Haste in live DB2), Elemental Insight (+5% damage vs Elementals). Live 1.60.1.71542 DB2 Wind Blessed grants 2% Haste (superseding Sept 22 blog's 1%).",
+  "linked_shards": {
+    "class_shard": "stage3_organized/classes/warrior.json",
+    "leveling_shard": "stage3_organized/leveling/horde_1_to_60.json",
+    "racials_core_shard": "stage3_organized/core/factions_races_classes.json"
+  }
+}

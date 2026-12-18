@@ -1,0 +1,521 @@
+{
+  "_meta": {
+    "verified_at": "2026-12-18T15:54:35+05:30",
+    "verified_at_utc": "2026-12-18T10:24:35Z",
+    "collected_at": "2026-12-18T15:54:32+05:30",
+    "collected_at_utc": "2026-12-18T10:24:32Z",
+    "game_version_live": "1.60.1.71542",
+    "game_version_ptr": "1.60.2.71347",
+    "lossless": true,
+    "sources": [
+      "stage2_raw/live_meta_and_systems/classes_and_combos/all_56_race_class_combinations.json"
+    ],
+    "verification_status": "verified"
+  },
+  "combo_id": "horde_orc_mage",
+  "char_base_info_id": 921,
+  "faction": "Horde",
+  "race_id": 2,
+  "race_name": "Orc",
+  "class_id": 8,
+  "class_name": "Mage",
+  "is_new_in_forever": true,
+  "new_in_forever_category": "new_classic_combo",
+  "starting_zone": {
+    "starting_subzone": {
+      "AreaID": 363,
+      "name": "Valley of Trials"
+    },
+    "starting_zone": {
+      "AreaID": 14,
+      "name": "Durotar",
+      "level_range": "1-10"
+    },
+    "capital_city": {
+      "AreaID": 1637,
+      "name": "Orgrimmar"
+    },
+    "transition_to_10_20": "Sen'jin Village / Razor Hill -> The Barrens (Crossroads, 10-25), or Silverpine Forest (10-20) via Undercity Zeppelin."
+  },
+  "base_stats": {
+    "race_stat_db2_row": {
+      "ID": "2",
+      "ChrRacesID": "2",
+      "Field_1_60_1_69876_002": "0"
+    },
+    "starting_attributes_exposed_in_client_racestat_db2": false,
+    "note": "Live 1.60.1.71542 RaceStat.csv sets Field_1_60_1_69876_002='0' for all races; per-race base Str/Agi/Sta/Int/Spi are not exposed in client CSVs and are not fabricated.",
+    "player_expected_stat_level_1": {
+      "base_mana": 100,
+      "hp_per_stamina": 15.0,
+      "crit_per_agility": 0.00089999998,
+      "spell_crit_per_intellect": 0.00191999995
+    },
+    "player_expected_stat_level_60": {
+      "base_mana": 1213,
+      "hp_per_stamina": 15.0,
+      "crit_per_agility": 0.00051400001,
+      "spell_crit_per_intellect": 0.000168
+    }
+  },
+  "racials": [
+    {
+      "chr_race_racial_ability_id": 678,
+      "order": 0,
+      "ui_name": "Orc - Active - Blood Fury",
+      "ability_name": "Blood Fury",
+      "ui_description": "Increases Attack Power and Spell Power by 10%",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Blood Fury:|r Increases Attack Power and Spell Power by 10% for 15 sec",
+      "icon_file_data_id": 135726,
+      "db2_spells": [
+        {
+          "spell_id": 20572,
+          "name": "Blood Fury",
+          "name_subtext": "Racial",
+          "description_lang": "Increases Attack Power and Spell Power by $s1% for $d.",
+          "aura_description_lang": "Attack Power and Spell Power increased by $s1%.",
+          "cooldowns": {
+            "recovery_time_ms": 120000,
+            "category_recovery_time_ms": 0,
+            "start_recovery_time_ms": 0
+          },
+          "duration": {
+            "duration_index": 8,
+            "duration_ms": 15000,
+            "duration_per_level_ms": 0,
+            "max_duration_ms": 15000
+          },
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 698685,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 166,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1269203,
+              "effect_index": 1,
+              "effect": 6,
+              "effect_aura": 167,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1269204,
+              "effect_index": 2,
+              "effect": 6,
+              "effect_aura": 317,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 679,
+      "order": 1,
+      "ui_name": "Orc - Active - Shatter Curse",
+      "ability_name": "Shatter Curse",
+      "ui_description": "Removes Banes and Curses and reduces Magical damage taken for 8 sec.",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Shatter Curse:|r Removes Curses and Banes and reduces Magical damage taken by 5% for 8 sec",
+      "icon_file_data_id": 136082,
+      "db2_spells": [
+        {
+          "spell_id": 1299026,
+          "name": "Shatter Curse",
+          "name_subtext": "Racial",
+          "description_lang": "Instantly removes all Curses and Banes, and reduces all Magical damage taken by $s1% for $d.",
+          "aura_description_lang": "Reduces Magical damage taken by $s1%.",
+          "cooldowns": {
+            "recovery_time_ms": 180000,
+            "category_recovery_time_ms": 0,
+            "start_recovery_time_ms": 1500
+          },
+          "duration": {
+            "duration_index": 31,
+            "duration_ms": 8000,
+            "duration_per_level_ms": 0,
+            "max_duration_ms": 8000
+          },
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 1322979,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 87,
+              "base_points_f": -5.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 126,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1322980,
+              "effect_index": 1,
+              "effect": 38,
+              "effect_aura": 0,
+              "base_points_f": 99.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 2,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1322981,
+              "effect_index": 2,
+              "effect": 38,
+              "effect_aura": 0,
+              "base_points_f": 99.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 2,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 680,
+      "order": 2,
+      "ui_name": "Orc - Passive - Command",
+      "ability_name": "Command",
+      "ui_description": "Increases damage done by Hunter and Warlock pets by 5%",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Command (Passive):|r Increases damage done by Hunter and Warlock pets by 5%",
+      "icon_file_data_id": 132366,
+      "db2_spells": [
+        {
+          "spell_id": 20576,
+          "name": "Command",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Damage dealt by Hunter and Warlock pets increased by $s1%.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 697944,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 107,
+              "base_points_f": 5.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 8,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        },
+        {
+          "spell_id": 21563,
+          "name": "Command",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Damage dealt by Hunter and Warlock pets increased by $s1%.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 698201,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 0,
+              "base_points_f": 5.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        },
+        {
+          "spell_id": 20575,
+          "name": "Command",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Damage dealt by Hunter and Warlock pets increased by $s1%.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 697942,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 107,
+              "base_points_f": 5.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 8,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 697943,
+              "effect_index": 1,
+              "effect": 6,
+              "effect_aura": 108,
+              "base_points_f": 0.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 681,
+      "order": 3,
+      "ui_name": "Orc - Passive - Hardiness",
+      "ability_name": "Hardiness",
+      "ui_description": "Stun durations decreased by 20%",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Hardiness (Passive):|r Stun durations decreased by 20%",
+      "icon_file_data_id": 133125,
+      "db2_spells": [
+        {
+          "spell_id": 20573,
+          "name": "Hardiness",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Duration of Stun effects on you reduced by $s1%.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 697682,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 232,
+              "base_points_f": -20.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 12,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "priest_racial_spells": [],
+  "weapon_and_armor_proficiencies": {
+    "armor": [
+      "Cloth"
+    ],
+    "weapons": [
+      "Daggers",
+      "Defense",
+      "Staves",
+      "Swords",
+      "Unarmed",
+      "Wands"
+    ]
+  },
+  "class_talent_trees": [
+    {
+      "talent_tab_id": 81,
+      "name": "Arcane",
+      "order_index": 0,
+      "talents_count": 16
+    },
+    {
+      "talent_tab_id": 41,
+      "name": "Fire",
+      "order_index": 1,
+      "talents_count": 16
+    },
+    {
+      "talent_tab_id": 61,
+      "name": "Frost",
+      "order_index": 2,
+      "talents_count": 17
+    }
+  ],
+  "available_specs": [
+    "Arcane",
+    "Fire",
+    "Frost"
+  ],
+  "bis_spec_slugs": [
+    "mage",
+    "mage/arcane",
+    "mage/fire"
+  ],
+  "bi_s_spec_slugs": [
+    "mage",
+    "mage/arcane",
+    "mage/fire"
+  ],
+  "bis_spec_slugs_level_40": [
+    "mage",
+    "mage/arcane",
+    "mage/fire"
+  ],
+  "verified_synergy_notes": "Blood Fury (+10% Attack Power & Spell Power 15s), Shatter Curse (remove Curses/Banes + -5% Magical damage taken 8s), Command (+5% Hunter & Warlock pet damage), Hardiness (-20% Stun duration).",
+  "linked_shards": {
+    "class_shard": "stage3_organized/classes/mage.json",
+    "leveling_shard": "stage3_organized/leveling/horde_1_to_60.json",
+    "racials_core_shard": "stage3_organized/core/factions_races_classes.json"
+  }
+}

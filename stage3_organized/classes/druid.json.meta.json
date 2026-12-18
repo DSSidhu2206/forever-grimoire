@@ -1,0 +1,18 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "druid.json",
+  "rel_path": "classes/druid.json",
+  "bytes": 6550761,
+  "sha256": "08c3a8030b0382ee7d11254c827203b174ede4f456c5177b2369378131150ec4",
+  "sources": [
+    "stage2_raw/live_meta_and_systems/classes_and_combos/druid.json"
+  ],
+  "notes": "Complete lossless Druid class shard (talents, spells, deep dive, Dec 18 hotfixes, BiS Lv40/60, item sets)"
+}

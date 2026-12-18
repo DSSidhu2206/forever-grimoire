@@ -1,0 +1,18 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "item_sets.json",
+  "rel_path": "catalogs/item_sets.json",
+  "bytes": 2984638,
+  "sha256": "7e732f34fa19fa759f3b51c546d89c3e5f55259fd729625bae3713c05b998252",
+  "sources": [
+    "stage2_raw/live_meta_and_systems/forever_systems/item_sets_and_professions_db2.json"
+  ],
+  "notes": "All 545 live 1.60.1.71542 ItemSets with resolved pieces and set bonus spells"
+}

@@ -1,0 +1,20 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "legacy_and_ptr1602.json",
+  "rel_path": "core/legacy_and_ptr1602.json",
+  "bytes": 183625,
+  "sha256": "663baac379c08ab76c48edbf0a6b6e4d165e9b6be84c7bc8c78df505865ba9d4",
+  "sources": [
+    "stage2_raw/live_meta_and_systems/forever_systems/forever_core_systems.json",
+    "stage2_raw/community_guides/metaforge/legacy_perks_extracted.json",
+    "stage2_raw/db2_ptr_1.60.2.71347/ptr_1602_vs_live_1601_diff.json"
+  ],
+  "notes": "Complete Legacy System (DB2 TraitTrees + 26 MetaForge Perks) and PTR 1.60.2 diff (4 LegacyRewards + Freelance Crafting)"
+}

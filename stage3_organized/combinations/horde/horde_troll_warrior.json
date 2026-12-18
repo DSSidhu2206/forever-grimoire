@@ -1,0 +1,418 @@
+{
+  "_meta": {
+    "verified_at": "2026-12-18T15:54:35+05:30",
+    "verified_at_utc": "2026-12-18T10:24:35Z",
+    "collected_at": "2026-12-18T15:54:32+05:30",
+    "collected_at_utc": "2026-12-18T10:24:32Z",
+    "game_version_live": "1.60.1.71542",
+    "game_version_ptr": "1.60.2.71347",
+    "lossless": true,
+    "sources": [
+      "stage2_raw/live_meta_and_systems/classes_and_combos/all_56_race_class_combinations.json"
+    ],
+    "verification_status": "verified"
+  },
+  "combo_id": "horde_troll_warrior",
+  "char_base_info_id": 49,
+  "faction": "Horde",
+  "race_id": 8,
+  "race_name": "Troll",
+  "class_id": 1,
+  "class_name": "Warrior",
+  "is_new_in_forever": false,
+  "new_in_forever_category": "classic_combo",
+  "starting_zone": {
+    "starting_subzone": {
+      "AreaID": 363,
+      "name": "Valley of Trials"
+    },
+    "starting_zone": {
+      "AreaID": 14,
+      "name": "Durotar",
+      "level_range": "1-10"
+    },
+    "capital_city": {
+      "AreaID": 1637,
+      "name": "Orgrimmar"
+    },
+    "transition_to_10_20": "Sen'jin Village / Razor Hill -> The Barrens (Crossroads, 10-25)."
+  },
+  "base_stats": {
+    "race_stat_db2_row": {
+      "ID": "8",
+      "ChrRacesID": "8",
+      "Field_1_60_1_69876_002": "0"
+    },
+    "starting_attributes_exposed_in_client_racestat_db2": false,
+    "note": "Live 1.60.1.71542 RaceStat.csv sets Field_1_60_1_69876_002='0' for all races; per-race base Str/Agi/Sta/Int/Spi are not exposed in client CSVs and are not fabricated.",
+    "player_expected_stat_level_1": {
+      "base_mana": 0,
+      "hp_per_stamina": 15.0,
+      "crit_per_agility": 0.00249999994,
+      "spell_crit_per_intellect": 0.0
+    },
+    "player_expected_stat_level_60": {
+      "base_mana": 0,
+      "hp_per_stamina": 15.0,
+      "crit_per_agility": 0.00050000002,
+      "spell_crit_per_intellect": 0.0
+    }
+  },
+  "racials": [
+    {
+      "chr_race_racial_ability_id": 690,
+      "order": 0,
+      "ui_name": "Troll - Active - Berserking",
+      "ability_name": "Berserking",
+      "ui_description": "Increases casting and attack speed by 10%",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Berserking:|r Increases casting and attack speed by 10% for 10 sec",
+      "icon_file_data_id": 135727,
+      "db2_spells": [
+        {
+          "spell_id": 20554,
+          "name": "Berserking",
+          "name_subtext": "Racial",
+          "description_lang": "Increases your spellcasting and attack speed by $s1% for $26635d.",
+          "aura_description_lang": "Spellcasting and attack speed increased by $s1%.",
+          "cooldowns": {
+            "recovery_time_ms": 180000,
+            "category_recovery_time_ms": 0,
+            "start_recovery_time_ms": 0
+          },
+          "duration": {
+            "duration_index": 8,
+            "duration_ms": 15000,
+            "duration_per_level_ms": 0,
+            "max_duration_ms": 15000
+          },
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 697808,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 319,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1269659,
+              "effect_index": 1,
+              "effect": 6,
+              "effect_aura": 140,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1269660,
+              "effect_index": 2,
+              "effect": 6,
+              "effect_aura": 65,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 691,
+      "order": 1,
+      "ui_name": "Troll - Active - Rapid Regeneration",
+      "ability_name": "Rapid Regeneration",
+      "ui_description": "Regenerate 50% of maximum Health over 6 sec",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Rapid Regeneration:|r Regenerate 50% of maximum Health over time",
+      "icon_file_data_id": 1850550,
+      "db2_spells": [
+        {
+          "spell_id": 1260270,
+          "name": "Rapid Regeneration",
+          "name_subtext": "",
+          "description_lang": "Regenerate $o1% of your maximum Health over $d. Any movement, action, or damage taken will cancel the effect.",
+          "aura_description_lang": "Regenerating $o1% of maximum Health over $d.",
+          "cooldowns": {
+            "recovery_time_ms": 180000,
+            "category_recovery_time_ms": 0,
+            "start_recovery_time_ms": 0
+          },
+          "duration": {
+            "duration_index": 32,
+            "duration_ms": 6000,
+            "duration_per_level_ms": 0,
+            "max_duration_ms": 6000
+          },
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 1269670,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 20,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 1200,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 692,
+      "order": 2,
+      "ui_name": "Troll - Passive - Beast Slaying",
+      "ability_name": "Beast Slaying",
+      "ui_description": "Damage dealt versus Beasts increased by 5%",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Beast Slaying (Passive):|r Damage to Beasts increased by 5%",
+      "icon_file_data_id": 134357,
+      "db2_spells": [
+        {
+          "spell_id": 20557,
+          "name": "Beast Slaying",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Damage dealt versus Beasts increased by $s1%.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 697797,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 168,
+              "base_points_f": 5.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 1,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 693,
+      "order": 3,
+      "ui_name": "Troll - Passive - Regeneration",
+      "ability_name": "Regeneration",
+      "ui_description": "20% of Health regeneration continues during combat, and is increased by 20% at all times",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Regeneration (Passive):|r 20% of Health regeneration continues during combat",
+      "icon_file_data_id": 136077,
+      "db2_spells": [
+        {
+          "spell_id": 20555,
+          "name": "Regeneration",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Health regeneration rate increased by $s1%. In addition, $s2% of total Health regeneration will continue during combat.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 697794,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 88,
+              "base_points_f": 20.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 697795,
+              "effect_index": 1,
+              "effect": 6,
+              "effect_aura": 116,
+              "base_points_f": 20.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "priest_racial_spells": [],
+  "weapon_and_armor_proficiencies": {
+    "armor": [
+      "Plate Mail",
+      "Mail",
+      "Leather",
+      "Cloth",
+      "Shield"
+    ],
+    "weapons": [
+      "Axes",
+      "Bows",
+      "Crossbows",
+      "Daggers",
+      "Defense",
+      "Dual Wield",
+      "Fist Weapons",
+      "Guns",
+      "Maces",
+      "Polearms",
+      "Staves",
+      "Swords",
+      "Thrown",
+      "Two-Handed Axes",
+      "Two-Handed Maces",
+      "Two-Handed Swords",
+      "Unarmed"
+    ]
+  },
+  "class_talent_trees": [
+    {
+      "talent_tab_id": 161,
+      "name": "Arms",
+      "order_index": 0,
+      "talents_count": 18
+    },
+    {
+      "talent_tab_id": 164,
+      "name": "Fury",
+      "order_index": 1,
+      "talents_count": 17
+    },
+    {
+      "talent_tab_id": 163,
+      "name": "Protection",
+      "order_index": 2,
+      "talents_count": 17
+    }
+  ],
+  "available_specs": [
+    "Arms",
+    "Fury",
+    "Protection"
+  ],
+  "bis_spec_slugs": [
+    "warrior",
+    "warrior/fury",
+    "warrior/tank"
+  ],
+  "bi_s_spec_slugs": [
+    "warrior",
+    "warrior/fury",
+    "warrior/tank"
+  ],
+  "bis_spec_slugs_level_40": [
+    "warrior",
+    "warrior/fury",
+    "warrior/tank"
+  ],
+  "verified_synergy_notes": "Berserking (+10% casting & attack speed; 15s in live SpellDuration 20554 vs 10s in UI short text), Rapid Regeneration (50% max HP over 6s), Beast Slaying (+5% damage vs Beasts), Regeneration (+20% HP regen, 20% in combat).",
+  "linked_shards": {
+    "class_shard": "stage3_organized/classes/warrior.json",
+    "leveling_shard": "stage3_organized/leveling/horde_1_to_60.json",
+    "racials_core_shard": "stage3_organized/core/factions_races_classes.json"
+  }
+}

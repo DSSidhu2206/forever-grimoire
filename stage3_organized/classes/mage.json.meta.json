@@ -1,0 +1,18 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "mage.json",
+  "rel_path": "classes/mage.json",
+  "bytes": 5793396,
+  "sha256": "faa2c6fd37e9d86e2314f58d4128907f79871b329c50003f255d5332e9437088",
+  "sources": [
+    "stage2_raw/live_meta_and_systems/classes_and_combos/mage.json"
+  ],
+  "notes": "Complete lossless Mage class shard (talents, spells, deep dive, Dec 18 hotfixes, BiS Lv40/60, item sets)"
+}

@@ -1,0 +1,18 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "priest.json",
+  "rel_path": "classes/priest.json",
+  "bytes": 4804831,
+  "sha256": "a0d257f0c3f5c799d31036eb60b05c6f597ecab73c83d865ad7317f407adc4b0",
+  "sources": [
+    "stage2_raw/live_meta_and_systems/classes_and_combos/priest.json"
+  ],
+  "notes": "Complete lossless Priest class shard (talents, spells, deep dive, Dec 18 hotfixes, BiS Lv40/60, item sets)"
+}

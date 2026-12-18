@@ -1,0 +1,18 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "alliance_dwarf_rogue.json",
+  "rel_path": "combinations/alliance/alliance_dwarf_rogue.json",
+  "bytes": 15035,
+  "sha256": "224c878dec3f280203a63bd9e4e10c3bfded6430f94a30d514439e0d59459a9f",
+  "sources": [
+    "stage2_raw/live_meta_and_systems/classes_and_combos/all_56_race_class_combinations.json"
+  ],
+  "notes": "Lossless combination shard for Alliance Dwarf Rogue"
+}

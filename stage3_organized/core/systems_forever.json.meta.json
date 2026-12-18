@@ -1,0 +1,18 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "systems_forever.json",
+  "rel_path": "core/systems_forever.json",
+  "bytes": 178970,
+  "sha256": "d032cd244ec9872ac8d021a2065d8afa41718246e9fa0bc4e7c2a9fc9772f096",
+  "sources": [
+    "stage2_raw/live_meta_and_systems/forever_systems/forever_core_systems.json"
+  ],
+  "notes": "All verified WoW: Forever core & unique systems through Dec 18, 2026"
+}

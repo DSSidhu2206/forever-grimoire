@@ -1,0 +1,8 @@
+stage3_organized/wow_forever.sqlite filter=lfs diff=lfs merge=lfs -text
+stage3_organized/**/*.json -text
+stage3_organized/**/*.jsonl -text
+stage3_organized/*.json -text
+stage1_essentials/*.json -text
+DATA_MANIFEST.json -text
+DATA_MANIFEST.json.meta.json -text
+

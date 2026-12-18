@@ -1,0 +1,20 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "quests.jsonl",
+  "rel_path": "catalogs/quests.jsonl",
+  "bytes": 848108,
+  "sha256": "f45caca40d01d5bd5624707d2db8c6648de16431bc5ab6cdc67410325ada59ea",
+  "sources": [
+    "stage2_raw/db2_live_1.60.1.71542/world_items_quests/QuestV2.csv",
+    "stage2_raw/db2_live_1.60.1.71542/world_items_quests/QuestLine.csv"
+  ],
+  "notes": "All 6715 live 1.60.1.71542 QuestV2 records with QuestLine linkage",
+  "record_count": 6715
+}

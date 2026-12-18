@@ -1,0 +1,18 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "paladin.json",
+  "rel_path": "classes/paladin.json",
+  "bytes": 5313420,
+  "sha256": "7f5474c43c2bce6982929d35b7c752b384115cd82e57e11028b731fcfc561761",
+  "sources": [
+    "stage2_raw/live_meta_and_systems/classes_and_combos/paladin.json"
+  ],
+  "notes": "Complete lossless Paladin class shard (talents, spells, deep dive, Dec 18 hotfixes, BiS Lv40/60, item sets)"
+}

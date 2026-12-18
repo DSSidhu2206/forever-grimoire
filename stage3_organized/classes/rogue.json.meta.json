@@ -1,0 +1,18 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "rogue.json",
+  "rel_path": "classes/rogue.json",
+  "bytes": 4224694,
+  "sha256": "5846284935c5df19ea30060288ff5bfd5f4e15663182782edb6bc218170b970a",
+  "sources": [
+    "stage2_raw/live_meta_and_systems/classes_and_combos/rogue.json"
+  ],
+  "notes": "Complete lossless Rogue class shard (talents, spells, deep dive, Dec 18 hotfixes, BiS Lv40/60, item sets)"
+}

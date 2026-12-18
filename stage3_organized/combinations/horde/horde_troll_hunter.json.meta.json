@@ -1,0 +1,18 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "horde_troll_hunter.json",
+  "rel_path": "combinations/horde/horde_troll_hunter.json",
+  "bytes": 12641,
+  "sha256": "424623daaf491c8d340f3f746ffb3d2bdba435d007e9da3871c85948b8b7646d",
+  "sources": [
+    "stage2_raw/live_meta_and_systems/classes_and_combos/all_56_race_class_combinations.json"
+  ],
+  "notes": "Lossless combination shard for Horde Troll Hunter"
+}

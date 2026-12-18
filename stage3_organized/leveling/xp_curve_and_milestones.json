@@ -1,0 +1,3539 @@
+{
+  "_meta": {
+    "verified_at": "2026-12-18T15:54:35+05:30",
+    "verified_at_utc": "2026-12-18T10:24:35Z",
+    "collected_at": "2026-12-18T15:54:32+05:30",
+    "collected_at_utc": "2026-12-18T10:24:32Z",
+    "game_version_live": "1.60.1.71542",
+    "game_version_ptr": "1.60.2.71347",
+    "lossless": true,
+    "sources": [
+      "stage2_raw/live_meta_and_systems/leveling_and_world/leveling_routes_horde_and_alliance.json",
+      "stage2_raw/community_guides/wow_gg/post_launch_guides/cozy-sleeping-bag.json",
+      "stage2_raw/community_guides/wow_gg/post_launch_guides/wow-forever-darkmoon-faire.json"
+    ],
+    "verification_status": "verified"
+  },
+  "level_experience_full": {
+    "_meta": {
+      "verified_at": "2026-12-18T15:39:38.714+05:30",
+      "verified_at_utc": "2026-12-18T10:09:38.714Z",
+      "collected_at": "2026-12-18T15:39:38.537+05:30",
+      "collected_at_utc": "2026-12-18T10:09:38.537Z",
+      "game_version_live": "1.60.1.71542",
+      "target_date": "2026-12-18",
+      "description": "Complete verified 1-60 XP tables and Alliance & Horde leveling roadmaps for World of Warcraft: Forever as of Dec 18, 2026.",
+      "sources": [
+        "DB2 1.60.1.71542: LevelExperience.csv, QuestXP.csv, QuestMoneyReward.csv",
+        "Official Blizzard Forums Topics 2406595 (Nov 8 Dungeon XP +50%), 2416343 (Nov 14 >12-level XP nullification), 2408781 (PvP Faction Balance)",
+        "Official Blizzard Hotfix Thread 2403040 (Dec 1 Stamina/Health overhaul, Dec 11 Lower-rank absorbs/Drain Life, Dec 14 Summit of Eternity guards, Dec 17 Herbalism/Mana Pots)",
+        "ForeverChanges (foreverchanges.pro) dungeon quest XP tables & Cozy Sleeping Bag details"
+      ],
+      "verification_status": "verified",
+      "verification_method": "Verified JSON syntax, non-empty record counts, DB2 1.60.1.71542 alignment, official Blizzard blue posts/hotfixes through Dec 17 2026, and exact binary disk SHA-256."
+    },
+    "xp_curve_1_to_60": {
+      "total_xp_from_level_1_to_60": 4084700,
+      "note": "Level 60 row in LevelExperience.csv is XP toward theoretical 61; reaching Level 60 from Level 1 requires summing Levels 1..59 = 4,084,700 XP.",
+      "levels": [
+        {
+          "Level": 1,
+          "Experience_to_next_level": 400,
+          "Cumulative_XP_to_reach_this_level": 0,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 2,
+          "Experience_to_next_level": 900,
+          "Cumulative_XP_to_reach_this_level": 400,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 3,
+          "Experience_to_next_level": 1400,
+          "Cumulative_XP_to_reach_this_level": 1300,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 4,
+          "Experience_to_next_level": 2100,
+          "Cumulative_XP_to_reach_this_level": 2700,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 5,
+          "Experience_to_next_level": 2800,
+          "Cumulative_XP_to_reach_this_level": 4800,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 6,
+          "Experience_to_next_level": 3600,
+          "Cumulative_XP_to_reach_this_level": 7600,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 7,
+          "Experience_to_next_level": 4500,
+          "Cumulative_XP_to_reach_this_level": 11200,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 8,
+          "Experience_to_next_level": 5400,
+          "Cumulative_XP_to_reach_this_level": 15700,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 9,
+          "Experience_to_next_level": 6500,
+          "Cumulative_XP_to_reach_this_level": 21100,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 10,
+          "Experience_to_next_level": 7600,
+          "Cumulative_XP_to_reach_this_level": 27600,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 11,
+          "Experience_to_next_level": 8800,
+          "Cumulative_XP_to_reach_this_level": 35200,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 12,
+          "Experience_to_next_level": 10100,
+          "Cumulative_XP_to_reach_this_level": 44000,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 13,
+          "Experience_to_next_level": 11400,
+          "Cumulative_XP_to_reach_this_level": 54100,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 14,
+          "Experience_to_next_level": 12900,
+          "Cumulative_XP_to_reach_this_level": 65500,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 15,
+          "Experience_to_next_level": 14400,
+          "Cumulative_XP_to_reach_this_level": 78400,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 16,
+          "Experience_to_next_level": 16000,
+          "Cumulative_XP_to_reach_this_level": 92800,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 17,
+          "Experience_to_next_level": 17700,
+          "Cumulative_XP_to_reach_this_level": 108800,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 18,
+          "Experience_to_next_level": 19400,
+          "Cumulative_XP_to_reach_this_level": 126500,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 19,
+          "Experience_to_next_level": 21300,
+          "Cumulative_XP_to_reach_this_level": 145900,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 20,
+          "Experience_to_next_level": 23200,
+          "Cumulative_XP_to_reach_this_level": 167200,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 21,
+          "Experience_to_next_level": 25200,
+          "Cumulative_XP_to_reach_this_level": 190400,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 22,
+          "Experience_to_next_level": 27300,
+          "Cumulative_XP_to_reach_this_level": 215600,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 23,
+          "Experience_to_next_level": 29400,
+          "Cumulative_XP_to_reach_this_level": 242900,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 24,
+          "Experience_to_next_level": 31700,
+          "Cumulative_XP_to_reach_this_level": 272300,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 25,
+          "Experience_to_next_level": 34000,
+          "Cumulative_XP_to_reach_this_level": 304000,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 26,
+          "Experience_to_next_level": 36400,
+          "Cumulative_XP_to_reach_this_level": 338000,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 27,
+          "Experience_to_next_level": 38900,
+          "Cumulative_XP_to_reach_this_level": 374400,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 28,
+          "Experience_to_next_level": 41400,
+          "Cumulative_XP_to_reach_this_level": 413300,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 29,
+          "Experience_to_next_level": 44300,
+          "Cumulative_XP_to_reach_this_level": 454700,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 30,
+          "Experience_to_next_level": 47400,
+          "Cumulative_XP_to_reach_this_level": 499000,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 31,
+          "Experience_to_next_level": 50800,
+          "Cumulative_XP_to_reach_this_level": 546400,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 32,
+          "Experience_to_next_level": 54500,
+          "Cumulative_XP_to_reach_this_level": 597200,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 33,
+          "Experience_to_next_level": 58600,
+          "Cumulative_XP_to_reach_this_level": 651700,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 34,
+          "Experience_to_next_level": 62800,
+          "Cumulative_XP_to_reach_this_level": 710300,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 35,
+          "Experience_to_next_level": 67100,
+          "Cumulative_XP_to_reach_this_level": 773100,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 36,
+          "Experience_to_next_level": 71600,
+          "Cumulative_XP_to_reach_this_level": 840200,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 37,
+          "Experience_to_next_level": 76100,
+          "Cumulative_XP_to_reach_this_level": 911800,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 38,
+          "Experience_to_next_level": 80800,
+          "Cumulative_XP_to_reach_this_level": 987900,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 39,
+          "Experience_to_next_level": 85700,
+          "Cumulative_XP_to_reach_this_level": 1068700,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 40,
+          "Experience_to_next_level": 90700,
+          "Cumulative_XP_to_reach_this_level": 1154400,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 41,
+          "Experience_to_next_level": 95800,
+          "Cumulative_XP_to_reach_this_level": 1245100,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 42,
+          "Experience_to_next_level": 101000,
+          "Cumulative_XP_to_reach_this_level": 1340900,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 43,
+          "Experience_to_next_level": 106300,
+          "Cumulative_XP_to_reach_this_level": 1441900,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 44,
+          "Experience_to_next_level": 111800,
+          "Cumulative_XP_to_reach_this_level": 1548200,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 45,
+          "Experience_to_next_level": 117500,
+          "Cumulative_XP_to_reach_this_level": 1660000,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 46,
+          "Experience_to_next_level": 123200,
+          "Cumulative_XP_to_reach_this_level": 1777500,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 47,
+          "Experience_to_next_level": 129100,
+          "Cumulative_XP_to_reach_this_level": 1900700,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 48,
+          "Experience_to_next_level": 135100,
+          "Cumulative_XP_to_reach_this_level": 2029800,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 49,
+          "Experience_to_next_level": 141200,
+          "Cumulative_XP_to_reach_this_level": 2164900,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 50,
+          "Experience_to_next_level": 147500,
+          "Cumulative_XP_to_reach_this_level": 2306100,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 51,
+          "Experience_to_next_level": 153900,
+          "Cumulative_XP_to_reach_this_level": 2453600,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 52,
+          "Experience_to_next_level": 160400,
+          "Cumulative_XP_to_reach_this_level": 2607500,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 53,
+          "Experience_to_next_level": 167100,
+          "Cumulative_XP_to_reach_this_level": 2767900,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 54,
+          "Experience_to_next_level": 173900,
+          "Cumulative_XP_to_reach_this_level": 2935000,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 55,
+          "Experience_to_next_level": 180800,
+          "Cumulative_XP_to_reach_this_level": 3108900,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 56,
+          "Experience_to_next_level": 187900,
+          "Cumulative_XP_to_reach_this_level": 3289700,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 57,
+          "Experience_to_next_level": 195000,
+          "Cumulative_XP_to_reach_this_level": 3477600,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 58,
+          "Experience_to_next_level": 202300,
+          "Cumulative_XP_to_reach_this_level": 3672600,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 59,
+          "Experience_to_next_level": 209800,
+          "Cumulative_XP_to_reach_this_level": 3874900,
+          "ContentSetID": 0
+        },
+        {
+          "Level": 60,
+          "Experience_to_next_level": 217400,
+          "Cumulative_XP_to_reach_this_level": 4084700,
+          "ContentSetID": 0
+        }
+      ]
+    },
+    "quest_xp_table_db2": [
+      {
+        "ID": "1",
+        "Difficulty_0": "0",
+        "Difficulty_1": "10",
+        "Difficulty_2": "20",
+        "Difficulty_3": "40",
+        "Difficulty_4": "60",
+        "Difficulty_5": "80",
+        "Difficulty_6": "100",
+        "Difficulty_7": "120",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "2",
+        "Difficulty_0": "0",
+        "Difficulty_1": "15",
+        "Difficulty_2": "45",
+        "Difficulty_3": "85",
+        "Difficulty_4": "130",
+        "Difficulty_5": "170",
+        "Difficulty_6": "215",
+        "Difficulty_7": "255",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "3",
+        "Difficulty_0": "0",
+        "Difficulty_1": "25",
+        "Difficulty_2": "65",
+        "Difficulty_3": "125",
+        "Difficulty_4": "190",
+        "Difficulty_5": "250",
+        "Difficulty_6": "315",
+        "Difficulty_7": "380",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "4",
+        "Difficulty_0": "0",
+        "Difficulty_1": "35",
+        "Difficulty_2": "90",
+        "Difficulty_3": "180",
+        "Difficulty_4": "270",
+        "Difficulty_5": "355",
+        "Difficulty_6": "445",
+        "Difficulty_7": "540",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "5",
+        "Difficulty_0": "0",
+        "Difficulty_1": "45",
+        "Difficulty_2": "110",
+        "Difficulty_3": "225",
+        "Difficulty_4": "335",
+        "Difficulty_5": "450",
+        "Difficulty_6": "560",
+        "Difficulty_7": "670",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "6",
+        "Difficulty_0": "0",
+        "Difficulty_1": "55",
+        "Difficulty_2": "135",
+        "Difficulty_3": "270",
+        "Difficulty_4": "405",
+        "Difficulty_5": "540",
+        "Difficulty_6": "680",
+        "Difficulty_7": "810",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "7",
+        "Difficulty_0": "0",
+        "Difficulty_1": "65",
+        "Difficulty_2": "160",
+        "Difficulty_3": "315",
+        "Difficulty_4": "475",
+        "Difficulty_5": "630",
+        "Difficulty_6": "790",
+        "Difficulty_7": "950",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "8",
+        "Difficulty_0": "0",
+        "Difficulty_1": "70",
+        "Difficulty_2": "175",
+        "Difficulty_3": "350",
+        "Difficulty_4": "530",
+        "Difficulty_5": "700",
+        "Difficulty_6": "880",
+        "Difficulty_7": "1050",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "9",
+        "Difficulty_0": "0",
+        "Difficulty_1": "80",
+        "Difficulty_2": "195",
+        "Difficulty_3": "390",
+        "Difficulty_4": "590",
+        "Difficulty_5": "780",
+        "Difficulty_6": "980",
+        "Difficulty_7": "1150",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "10",
+        "Difficulty_0": "0",
+        "Difficulty_1": "85",
+        "Difficulty_2": "210",
+        "Difficulty_3": "420",
+        "Difficulty_4": "630",
+        "Difficulty_5": "840",
+        "Difficulty_6": "1050",
+        "Difficulty_7": "1250",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "11",
+        "Difficulty_0": "0",
+        "Difficulty_1": "90",
+        "Difficulty_2": "220",
+        "Difficulty_3": "440",
+        "Difficulty_4": "660",
+        "Difficulty_5": "880",
+        "Difficulty_6": "1100",
+        "Difficulty_7": "1300",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "12",
+        "Difficulty_0": "0",
+        "Difficulty_1": "90",
+        "Difficulty_2": "225",
+        "Difficulty_3": "455",
+        "Difficulty_4": "680",
+        "Difficulty_5": "910",
+        "Difficulty_6": "1150",
+        "Difficulty_7": "1350",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "13",
+        "Difficulty_0": "0",
+        "Difficulty_1": "90",
+        "Difficulty_2": "230",
+        "Difficulty_3": "455",
+        "Difficulty_4": "680",
+        "Difficulty_5": "910",
+        "Difficulty_6": "1150",
+        "Difficulty_7": "1350",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "14",
+        "Difficulty_0": "0",
+        "Difficulty_1": "100",
+        "Difficulty_2": "245",
+        "Difficulty_3": "490",
+        "Difficulty_4": "740",
+        "Difficulty_5": "980",
+        "Difficulty_6": "1250",
+        "Difficulty_7": "1450",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "15",
+        "Difficulty_0": "0",
+        "Difficulty_1": "105",
+        "Difficulty_2": "270",
+        "Difficulty_3": "540",
+        "Difficulty_4": "800",
+        "Difficulty_5": "1050",
+        "Difficulty_6": "1350",
+        "Difficulty_7": "1600",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "16",
+        "Difficulty_0": "0",
+        "Difficulty_1": "115",
+        "Difficulty_2": "290",
+        "Difficulty_3": "580",
+        "Difficulty_4": "880",
+        "Difficulty_5": "1150",
+        "Difficulty_6": "1450",
+        "Difficulty_7": "1750",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "17",
+        "Difficulty_0": "0",
+        "Difficulty_1": "125",
+        "Difficulty_2": "315",
+        "Difficulty_3": "630",
+        "Difficulty_4": "950",
+        "Difficulty_5": "1250",
+        "Difficulty_6": "1600",
+        "Difficulty_7": "1900",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "18",
+        "Difficulty_0": "0",
+        "Difficulty_1": "135",
+        "Difficulty_2": "340",
+        "Difficulty_3": "680",
+        "Difficulty_4": "1000",
+        "Difficulty_5": "1350",
+        "Difficulty_6": "1700",
+        "Difficulty_7": "2050",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "19",
+        "Difficulty_0": "0",
+        "Difficulty_1": "145",
+        "Difficulty_2": "365",
+        "Difficulty_3": "730",
+        "Difficulty_4": "1100",
+        "Difficulty_5": "1450",
+        "Difficulty_6": "1800",
+        "Difficulty_7": "2200",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "20",
+        "Difficulty_0": "0",
+        "Difficulty_1": "155",
+        "Difficulty_2": "390",
+        "Difficulty_3": "780",
+        "Difficulty_4": "1150",
+        "Difficulty_5": "1550",
+        "Difficulty_6": "1950",
+        "Difficulty_7": "2350",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "21",
+        "Difficulty_0": "0",
+        "Difficulty_1": "165",
+        "Difficulty_2": "415",
+        "Difficulty_3": "830",
+        "Difficulty_4": "1250",
+        "Difficulty_5": "1650",
+        "Difficulty_6": "2050",
+        "Difficulty_7": "2500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "22",
+        "Difficulty_0": "0",
+        "Difficulty_1": "175",
+        "Difficulty_2": "435",
+        "Difficulty_3": "870",
+        "Difficulty_4": "1300",
+        "Difficulty_5": "1750",
+        "Difficulty_6": "2200",
+        "Difficulty_7": "2600",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "23",
+        "Difficulty_0": "0",
+        "Difficulty_1": "185",
+        "Difficulty_2": "460",
+        "Difficulty_3": "920",
+        "Difficulty_4": "1400",
+        "Difficulty_5": "1850",
+        "Difficulty_6": "2300",
+        "Difficulty_7": "2750",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "24",
+        "Difficulty_0": "0",
+        "Difficulty_1": "195",
+        "Difficulty_2": "485",
+        "Difficulty_3": "970",
+        "Difficulty_4": "1450",
+        "Difficulty_5": "1950",
+        "Difficulty_6": "2400",
+        "Difficulty_7": "2900",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "25",
+        "Difficulty_0": "0",
+        "Difficulty_1": "200",
+        "Difficulty_2": "510",
+        "Difficulty_3": "1000",
+        "Difficulty_4": "1500",
+        "Difficulty_5": "2000",
+        "Difficulty_6": "2550",
+        "Difficulty_7": "3050",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "26",
+        "Difficulty_0": "0",
+        "Difficulty_1": "210",
+        "Difficulty_2": "530",
+        "Difficulty_3": "1050",
+        "Difficulty_4": "1600",
+        "Difficulty_5": "2100",
+        "Difficulty_6": "2650",
+        "Difficulty_7": "3150",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "27",
+        "Difficulty_0": "0",
+        "Difficulty_1": "220",
+        "Difficulty_2": "550",
+        "Difficulty_3": "1100",
+        "Difficulty_4": "1650",
+        "Difficulty_5": "2200",
+        "Difficulty_6": "2750",
+        "Difficulty_7": "3300",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "28",
+        "Difficulty_0": "0",
+        "Difficulty_1": "230",
+        "Difficulty_2": "570",
+        "Difficulty_3": "1150",
+        "Difficulty_4": "1700",
+        "Difficulty_5": "2300",
+        "Difficulty_6": "2850",
+        "Difficulty_7": "3400",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "29",
+        "Difficulty_0": "0",
+        "Difficulty_1": "235",
+        "Difficulty_2": "590",
+        "Difficulty_3": "1200",
+        "Difficulty_4": "1750",
+        "Difficulty_5": "2350",
+        "Difficulty_6": "2950",
+        "Difficulty_7": "3550",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "30",
+        "Difficulty_0": "0",
+        "Difficulty_1": "245",
+        "Difficulty_2": "610",
+        "Difficulty_3": "1200",
+        "Difficulty_4": "1850",
+        "Difficulty_5": "2450",
+        "Difficulty_6": "3050",
+        "Difficulty_7": "3650",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "31",
+        "Difficulty_0": "0",
+        "Difficulty_1": "250",
+        "Difficulty_2": "630",
+        "Difficulty_3": "1250",
+        "Difficulty_4": "1900",
+        "Difficulty_5": "2500",
+        "Difficulty_6": "3150",
+        "Difficulty_7": "3750",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "32",
+        "Difficulty_0": "0",
+        "Difficulty_1": "255",
+        "Difficulty_2": "640",
+        "Difficulty_3": "1300",
+        "Difficulty_4": "1950",
+        "Difficulty_5": "2550",
+        "Difficulty_6": "3200",
+        "Difficulty_7": "3850",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "33",
+        "Difficulty_0": "0",
+        "Difficulty_1": "265",
+        "Difficulty_2": "660",
+        "Difficulty_3": "1300",
+        "Difficulty_4": "1950",
+        "Difficulty_5": "2650",
+        "Difficulty_6": "3300",
+        "Difficulty_7": "3950",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "34",
+        "Difficulty_0": "0",
+        "Difficulty_1": "270",
+        "Difficulty_2": "670",
+        "Difficulty_3": "1350",
+        "Difficulty_4": "2000",
+        "Difficulty_5": "2700",
+        "Difficulty_6": "3350",
+        "Difficulty_7": "4050",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "35",
+        "Difficulty_0": "0",
+        "Difficulty_1": "275",
+        "Difficulty_2": "690",
+        "Difficulty_3": "1350",
+        "Difficulty_4": "2050",
+        "Difficulty_5": "2750",
+        "Difficulty_6": "3450",
+        "Difficulty_7": "4100",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "36",
+        "Difficulty_0": "0",
+        "Difficulty_1": "280",
+        "Difficulty_2": "700",
+        "Difficulty_3": "1400",
+        "Difficulty_4": "2100",
+        "Difficulty_5": "2800",
+        "Difficulty_6": "3500",
+        "Difficulty_7": "4200",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "37",
+        "Difficulty_0": "0",
+        "Difficulty_1": "285",
+        "Difficulty_2": "710",
+        "Difficulty_3": "1400",
+        "Difficulty_4": "2100",
+        "Difficulty_5": "2850",
+        "Difficulty_6": "3550",
+        "Difficulty_7": "4250",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "38",
+        "Difficulty_0": "0",
+        "Difficulty_1": "285",
+        "Difficulty_2": "710",
+        "Difficulty_3": "1450",
+        "Difficulty_4": "2150",
+        "Difficulty_5": "2850",
+        "Difficulty_6": "3550",
+        "Difficulty_7": "4300",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "39",
+        "Difficulty_0": "0",
+        "Difficulty_1": "300",
+        "Difficulty_2": "750",
+        "Difficulty_3": "1500",
+        "Difficulty_4": "2250",
+        "Difficulty_5": "3000",
+        "Difficulty_6": "3750",
+        "Difficulty_7": "4500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "40",
+        "Difficulty_0": "0",
+        "Difficulty_1": "315",
+        "Difficulty_2": "780",
+        "Difficulty_3": "1550",
+        "Difficulty_4": "2350",
+        "Difficulty_5": "3150",
+        "Difficulty_6": "3900",
+        "Difficulty_7": "4700",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "41",
+        "Difficulty_0": "0",
+        "Difficulty_1": "330",
+        "Difficulty_2": "820",
+        "Difficulty_3": "1650",
+        "Difficulty_4": "2450",
+        "Difficulty_5": "3300",
+        "Difficulty_6": "4100",
+        "Difficulty_7": "4900",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "42",
+        "Difficulty_0": "0",
+        "Difficulty_1": "345",
+        "Difficulty_2": "860",
+        "Difficulty_3": "1700",
+        "Difficulty_4": "2550",
+        "Difficulty_5": "3450",
+        "Difficulty_6": "4300",
+        "Difficulty_7": "5150",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "43",
+        "Difficulty_0": "0",
+        "Difficulty_1": "360",
+        "Difficulty_2": "890",
+        "Difficulty_3": "1800",
+        "Difficulty_4": "2700",
+        "Difficulty_5": "3600",
+        "Difficulty_6": "4450",
+        "Difficulty_7": "5350",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "44",
+        "Difficulty_0": "0",
+        "Difficulty_1": "375",
+        "Difficulty_2": "930",
+        "Difficulty_3": "1850",
+        "Difficulty_4": "2800",
+        "Difficulty_5": "3750",
+        "Difficulty_6": "4650",
+        "Difficulty_7": "5600",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "45",
+        "Difficulty_0": "0",
+        "Difficulty_1": "390",
+        "Difficulty_2": "970",
+        "Difficulty_3": "1950",
+        "Difficulty_4": "2900",
+        "Difficulty_5": "3900",
+        "Difficulty_6": "4850",
+        "Difficulty_7": "5850",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "46",
+        "Difficulty_0": "0",
+        "Difficulty_1": "405",
+        "Difficulty_2": "1000",
+        "Difficulty_3": "2000",
+        "Difficulty_4": "3050",
+        "Difficulty_5": "4050",
+        "Difficulty_6": "5050",
+        "Difficulty_7": "6050",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "47",
+        "Difficulty_0": "0",
+        "Difficulty_1": "420",
+        "Difficulty_2": "1050",
+        "Difficulty_3": "2100",
+        "Difficulty_4": "3150",
+        "Difficulty_5": "4200",
+        "Difficulty_6": "5250",
+        "Difficulty_7": "6300",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "48",
+        "Difficulty_0": "0",
+        "Difficulty_1": "440",
+        "Difficulty_2": "1100",
+        "Difficulty_3": "2200",
+        "Difficulty_4": "3300",
+        "Difficulty_5": "4400",
+        "Difficulty_6": "5450",
+        "Difficulty_7": "6550",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "49",
+        "Difficulty_0": "0",
+        "Difficulty_1": "455",
+        "Difficulty_2": "1150",
+        "Difficulty_3": "2250",
+        "Difficulty_4": "3400",
+        "Difficulty_5": "4550",
+        "Difficulty_6": "5700",
+        "Difficulty_7": "6800",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "50",
+        "Difficulty_0": "0",
+        "Difficulty_1": "470",
+        "Difficulty_2": "1200",
+        "Difficulty_3": "2350",
+        "Difficulty_4": "3550",
+        "Difficulty_5": "4700",
+        "Difficulty_6": "5900",
+        "Difficulty_7": "7100",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "51",
+        "Difficulty_0": "0",
+        "Difficulty_1": "490",
+        "Difficulty_2": "1200",
+        "Difficulty_3": "2450",
+        "Difficulty_4": "3650",
+        "Difficulty_5": "4900",
+        "Difficulty_6": "6100",
+        "Difficulty_7": "7350",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "52",
+        "Difficulty_0": "0",
+        "Difficulty_1": "510",
+        "Difficulty_2": "1250",
+        "Difficulty_3": "2550",
+        "Difficulty_4": "3800",
+        "Difficulty_5": "5100",
+        "Difficulty_6": "6350",
+        "Difficulty_7": "7600",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "53",
+        "Difficulty_0": "0",
+        "Difficulty_1": "530",
+        "Difficulty_2": "1300",
+        "Difficulty_3": "2650",
+        "Difficulty_4": "3950",
+        "Difficulty_5": "5250",
+        "Difficulty_6": "6550",
+        "Difficulty_7": "7900",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "54",
+        "Difficulty_0": "0",
+        "Difficulty_1": "540",
+        "Difficulty_2": "1350",
+        "Difficulty_3": "2700",
+        "Difficulty_4": "4100",
+        "Difficulty_5": "5450",
+        "Difficulty_6": "6800",
+        "Difficulty_7": "8150",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "55",
+        "Difficulty_0": "0",
+        "Difficulty_1": "560",
+        "Difficulty_2": "1400",
+        "Difficulty_3": "2800",
+        "Difficulty_4": "4200",
+        "Difficulty_5": "5650",
+        "Difficulty_6": "7050",
+        "Difficulty_7": "8450",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "56",
+        "Difficulty_0": "0",
+        "Difficulty_1": "580",
+        "Difficulty_2": "1450",
+        "Difficulty_3": "2900",
+        "Difficulty_4": "4350",
+        "Difficulty_5": "5800",
+        "Difficulty_6": "7300",
+        "Difficulty_7": "8750",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "57",
+        "Difficulty_0": "0",
+        "Difficulty_1": "600",
+        "Difficulty_2": "1500",
+        "Difficulty_3": "3000",
+        "Difficulty_4": "4500",
+        "Difficulty_5": "6000",
+        "Difficulty_6": "7550",
+        "Difficulty_7": "9050",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "58",
+        "Difficulty_0": "0",
+        "Difficulty_1": "620",
+        "Difficulty_2": "1550",
+        "Difficulty_3": "3100",
+        "Difficulty_4": "4650",
+        "Difficulty_5": "6200",
+        "Difficulty_6": "7750",
+        "Difficulty_7": "9300",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "59",
+        "Difficulty_0": "0",
+        "Difficulty_1": "640",
+        "Difficulty_2": "1600",
+        "Difficulty_3": "3200",
+        "Difficulty_4": "4800",
+        "Difficulty_5": "6400",
+        "Difficulty_6": "8050",
+        "Difficulty_7": "9650",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "60",
+        "Difficulty_0": "0",
+        "Difficulty_1": "660",
+        "Difficulty_2": "1650",
+        "Difficulty_3": "3300",
+        "Difficulty_4": "4950",
+        "Difficulty_5": "6600",
+        "Difficulty_6": "8300",
+        "Difficulty_7": "9950",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "61",
+        "Difficulty_0": "0",
+        "Difficulty_1": "680",
+        "Difficulty_2": "1700",
+        "Difficulty_3": "3400",
+        "Difficulty_4": "5100",
+        "Difficulty_5": "6850",
+        "Difficulty_6": "8550",
+        "Difficulty_7": "10250",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "62",
+        "Difficulty_0": "0",
+        "Difficulty_1": "700",
+        "Difficulty_2": "1750",
+        "Difficulty_3": "3500",
+        "Difficulty_4": "5300",
+        "Difficulty_5": "7050",
+        "Difficulty_6": "8800",
+        "Difficulty_7": "10550",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "63",
+        "Difficulty_0": "0",
+        "Difficulty_1": "730",
+        "Difficulty_2": "1800",
+        "Difficulty_3": "3650",
+        "Difficulty_4": "5450",
+        "Difficulty_5": "7250",
+        "Difficulty_6": "9050",
+        "Difficulty_7": "10900",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "64",
+        "Difficulty_0": "0",
+        "Difficulty_1": "750",
+        "Difficulty_2": "1850",
+        "Difficulty_3": "3750",
+        "Difficulty_4": "5600",
+        "Difficulty_5": "7500",
+        "Difficulty_6": "9350",
+        "Difficulty_7": "11200",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "65",
+        "Difficulty_0": "0",
+        "Difficulty_1": "770",
+        "Difficulty_2": "1900",
+        "Difficulty_3": "3850",
+        "Difficulty_4": "5750",
+        "Difficulty_5": "7700",
+        "Difficulty_6": "9600",
+        "Difficulty_7": "11550",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "66",
+        "Difficulty_0": "0",
+        "Difficulty_1": "790",
+        "Difficulty_2": "2000",
+        "Difficulty_3": "3950",
+        "Difficulty_4": "5950",
+        "Difficulty_5": "7900",
+        "Difficulty_6": "9900",
+        "Difficulty_7": "11900",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "67",
+        "Difficulty_0": "0",
+        "Difficulty_1": "810",
+        "Difficulty_2": "2050",
+        "Difficulty_3": "4050",
+        "Difficulty_4": "6100",
+        "Difficulty_5": "8150",
+        "Difficulty_6": "10200",
+        "Difficulty_7": "12200",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "68",
+        "Difficulty_0": "0",
+        "Difficulty_1": "840",
+        "Difficulty_2": "2100",
+        "Difficulty_3": "4200",
+        "Difficulty_4": "6300",
+        "Difficulty_5": "8400",
+        "Difficulty_6": "10450",
+        "Difficulty_7": "12550",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "69",
+        "Difficulty_0": "0",
+        "Difficulty_1": "860",
+        "Difficulty_2": "2150",
+        "Difficulty_3": "4300",
+        "Difficulty_4": "6450",
+        "Difficulty_5": "8600",
+        "Difficulty_6": "10750",
+        "Difficulty_7": "12900",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "70",
+        "Difficulty_0": "0",
+        "Difficulty_1": "880",
+        "Difficulty_2": "2200",
+        "Difficulty_3": "4400",
+        "Difficulty_4": "6650",
+        "Difficulty_5": "8850",
+        "Difficulty_6": "11050",
+        "Difficulty_7": "13250",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "71",
+        "Difficulty_0": "0",
+        "Difficulty_1": "910",
+        "Difficulty_2": "2250",
+        "Difficulty_3": "4550",
+        "Difficulty_4": "6800",
+        "Difficulty_5": "9100",
+        "Difficulty_6": "11350",
+        "Difficulty_7": "13650",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "72",
+        "Difficulty_0": "0",
+        "Difficulty_1": "930",
+        "Difficulty_2": "2350",
+        "Difficulty_3": "4650",
+        "Difficulty_4": "7000",
+        "Difficulty_5": "9350",
+        "Difficulty_6": "11650",
+        "Difficulty_7": "14000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "73",
+        "Difficulty_0": "0",
+        "Difficulty_1": "960",
+        "Difficulty_2": "2400",
+        "Difficulty_3": "4800",
+        "Difficulty_4": "7200",
+        "Difficulty_5": "9600",
+        "Difficulty_6": "11950",
+        "Difficulty_7": "14350",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "74",
+        "Difficulty_0": "0",
+        "Difficulty_1": "980",
+        "Difficulty_2": "2450",
+        "Difficulty_3": "4900",
+        "Difficulty_4": "7350",
+        "Difficulty_5": "9850",
+        "Difficulty_6": "12300",
+        "Difficulty_7": "14750",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "75",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1000",
+        "Difficulty_2": "2500",
+        "Difficulty_3": "5050",
+        "Difficulty_4": "7550",
+        "Difficulty_5": "10100",
+        "Difficulty_6": "12600",
+        "Difficulty_7": "15100",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "76",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1050",
+        "Difficulty_2": "2600",
+        "Difficulty_3": "5150",
+        "Difficulty_4": "7750",
+        "Difficulty_5": "10350",
+        "Difficulty_6": "12900",
+        "Difficulty_7": "15500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "77",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1050",
+        "Difficulty_2": "2650",
+        "Difficulty_3": "5300",
+        "Difficulty_4": "7950",
+        "Difficulty_5": "10600",
+        "Difficulty_6": "13250",
+        "Difficulty_7": "15900",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "78",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1100",
+        "Difficulty_2": "2700",
+        "Difficulty_3": "5450",
+        "Difficulty_4": "8150",
+        "Difficulty_5": "10850",
+        "Difficulty_6": "13550",
+        "Difficulty_7": "16300",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "79",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1100",
+        "Difficulty_2": "2800",
+        "Difficulty_3": "5550",
+        "Difficulty_4": "8350",
+        "Difficulty_5": "11100",
+        "Difficulty_6": "13900",
+        "Difficulty_7": "16700",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "80",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1150",
+        "Difficulty_2": "2850",
+        "Difficulty_3": "5700",
+        "Difficulty_4": "8550",
+        "Difficulty_5": "11400",
+        "Difficulty_6": "14250",
+        "Difficulty_7": "17100",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "81",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1150",
+        "Difficulty_2": "2900",
+        "Difficulty_3": "5850",
+        "Difficulty_4": "8750",
+        "Difficulty_5": "11650",
+        "Difficulty_6": "14600",
+        "Difficulty_7": "17500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "82",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1200",
+        "Difficulty_2": "3000",
+        "Difficulty_3": "5950",
+        "Difficulty_4": "8950",
+        "Difficulty_5": "11950",
+        "Difficulty_6": "14950",
+        "Difficulty_7": "17900",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "83",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1200",
+        "Difficulty_2": "3050",
+        "Difficulty_3": "6100",
+        "Difficulty_4": "9150",
+        "Difficulty_5": "12200",
+        "Difficulty_6": "15250",
+        "Difficulty_7": "18300",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "84",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1250",
+        "Difficulty_2": "3150",
+        "Difficulty_3": "6250",
+        "Difficulty_4": "9400",
+        "Difficulty_5": "12500",
+        "Difficulty_6": "15650",
+        "Difficulty_7": "18750",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "85",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1300",
+        "Difficulty_2": "3200",
+        "Difficulty_3": "6400",
+        "Difficulty_4": "9600",
+        "Difficulty_5": "12800",
+        "Difficulty_6": "16000",
+        "Difficulty_7": "19200",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "86",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1300",
+        "Difficulty_2": "3250",
+        "Difficulty_3": "6550",
+        "Difficulty_4": "9800",
+        "Difficulty_5": "13050",
+        "Difficulty_6": "16350",
+        "Difficulty_7": "19600",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "87",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1350",
+        "Difficulty_2": "3350",
+        "Difficulty_3": "6700",
+        "Difficulty_4": "10000",
+        "Difficulty_5": "13350",
+        "Difficulty_6": "16700",
+        "Difficulty_7": "20050",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "88",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1350",
+        "Difficulty_2": "3400",
+        "Difficulty_3": "6850",
+        "Difficulty_4": "10250",
+        "Difficulty_5": "13650",
+        "Difficulty_6": "17050",
+        "Difficulty_7": "20500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "89",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1400",
+        "Difficulty_2": "3500",
+        "Difficulty_3": "7000",
+        "Difficulty_4": "10450",
+        "Difficulty_5": "13950",
+        "Difficulty_6": "17450",
+        "Difficulty_7": "20950",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "90",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1450",
+        "Difficulty_2": "3550",
+        "Difficulty_3": "7150",
+        "Difficulty_4": "10700",
+        "Difficulty_5": "14250",
+        "Difficulty_6": "17800",
+        "Difficulty_7": "21400",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "91",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1450",
+        "Difficulty_2": "3650",
+        "Difficulty_3": "7300",
+        "Difficulty_4": "10900",
+        "Difficulty_5": "14550",
+        "Difficulty_6": "18200",
+        "Difficulty_7": "21850",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "92",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1500",
+        "Difficulty_2": "3700",
+        "Difficulty_3": "7450",
+        "Difficulty_4": "11150",
+        "Difficulty_5": "14850",
+        "Difficulty_6": "18600",
+        "Difficulty_7": "22300",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "93",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1500",
+        "Difficulty_2": "3800",
+        "Difficulty_3": "7600",
+        "Difficulty_4": "11400",
+        "Difficulty_5": "15200",
+        "Difficulty_6": "18950",
+        "Difficulty_7": "22750",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "94",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1550",
+        "Difficulty_2": "3850",
+        "Difficulty_3": "7750",
+        "Difficulty_4": "11600",
+        "Difficulty_5": "15500",
+        "Difficulty_6": "19350",
+        "Difficulty_7": "23250",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "95",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1600",
+        "Difficulty_2": "3950",
+        "Difficulty_3": "7900",
+        "Difficulty_4": "11850",
+        "Difficulty_5": "15800",
+        "Difficulty_6": "19750",
+        "Difficulty_7": "23700",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "96",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1600",
+        "Difficulty_2": "4050",
+        "Difficulty_3": "8050",
+        "Difficulty_4": "12100",
+        "Difficulty_5": "16150",
+        "Difficulty_6": "20150",
+        "Difficulty_7": "24200",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "97",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1650",
+        "Difficulty_2": "4100",
+        "Difficulty_3": "8250",
+        "Difficulty_4": "12350",
+        "Difficulty_5": "16450",
+        "Difficulty_6": "20550",
+        "Difficulty_7": "24700",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "98",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1700",
+        "Difficulty_2": "4200",
+        "Difficulty_3": "8400",
+        "Difficulty_4": "12600",
+        "Difficulty_5": "16800",
+        "Difficulty_6": "20950",
+        "Difficulty_7": "25150",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "99",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1700",
+        "Difficulty_2": "4300",
+        "Difficulty_3": "8550",
+        "Difficulty_4": "12850",
+        "Difficulty_5": "17100",
+        "Difficulty_6": "21400",
+        "Difficulty_7": "25650",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "100",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1750",
+        "Difficulty_2": "4350",
+        "Difficulty_3": "8700",
+        "Difficulty_4": "13100",
+        "Difficulty_5": "17450",
+        "Difficulty_6": "21800",
+        "Difficulty_7": "26150",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      }
+    ],
+    "quest_money_reward_table_db2": [
+      {
+        "ID": "1",
+        "Difficulty_0": "0",
+        "Difficulty_1": "2",
+        "Difficulty_2": "4",
+        "Difficulty_3": "8",
+        "Difficulty_4": "12",
+        "Difficulty_5": "15",
+        "Difficulty_6": "30",
+        "Difficulty_7": "50",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "2",
+        "Difficulty_0": "0",
+        "Difficulty_1": "3",
+        "Difficulty_2": "8",
+        "Difficulty_3": "17",
+        "Difficulty_4": "25",
+        "Difficulty_5": "35",
+        "Difficulty_6": "65",
+        "Difficulty_7": "100",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "3",
+        "Difficulty_0": "0",
+        "Difficulty_1": "5",
+        "Difficulty_2": "13",
+        "Difficulty_3": "25",
+        "Difficulty_4": "40",
+        "Difficulty_5": "50",
+        "Difficulty_6": "100",
+        "Difficulty_7": "150",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "4",
+        "Difficulty_0": "0",
+        "Difficulty_1": "7",
+        "Difficulty_2": "20",
+        "Difficulty_3": "35",
+        "Difficulty_4": "55",
+        "Difficulty_5": "75",
+        "Difficulty_6": "150",
+        "Difficulty_7": "225",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "5",
+        "Difficulty_0": "0",
+        "Difficulty_1": "10",
+        "Difficulty_2": "25",
+        "Difficulty_3": "50",
+        "Difficulty_4": "75",
+        "Difficulty_5": "100",
+        "Difficulty_6": "200",
+        "Difficulty_7": "300",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "6",
+        "Difficulty_0": "0",
+        "Difficulty_1": "13",
+        "Difficulty_2": "35",
+        "Difficulty_3": "65",
+        "Difficulty_4": "100",
+        "Difficulty_5": "125",
+        "Difficulty_6": "250",
+        "Difficulty_7": "400",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "7",
+        "Difficulty_0": "0",
+        "Difficulty_1": "17",
+        "Difficulty_2": "45",
+        "Difficulty_3": "85",
+        "Difficulty_4": "125",
+        "Difficulty_5": "175",
+        "Difficulty_6": "350",
+        "Difficulty_7": "500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "8",
+        "Difficulty_0": "0",
+        "Difficulty_1": "22",
+        "Difficulty_2": "55",
+        "Difficulty_3": "110",
+        "Difficulty_4": "175",
+        "Difficulty_5": "225",
+        "Difficulty_6": "450",
+        "Difficulty_7": "700",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "9",
+        "Difficulty_0": "0",
+        "Difficulty_1": "30",
+        "Difficulty_2": "70",
+        "Difficulty_3": "150",
+        "Difficulty_4": "200",
+        "Difficulty_5": "300",
+        "Difficulty_6": "600",
+        "Difficulty_7": "900",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "10",
+        "Difficulty_0": "0",
+        "Difficulty_1": "35",
+        "Difficulty_2": "85",
+        "Difficulty_3": "175",
+        "Difficulty_4": "250",
+        "Difficulty_5": "350",
+        "Difficulty_6": "700",
+        "Difficulty_7": "1000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "11",
+        "Difficulty_0": "0",
+        "Difficulty_1": "40",
+        "Difficulty_2": "100",
+        "Difficulty_3": "200",
+        "Difficulty_4": "300",
+        "Difficulty_5": "400",
+        "Difficulty_6": "800",
+        "Difficulty_7": "1300",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "12",
+        "Difficulty_0": "0",
+        "Difficulty_1": "50",
+        "Difficulty_2": "125",
+        "Difficulty_3": "250",
+        "Difficulty_4": "350",
+        "Difficulty_5": "500",
+        "Difficulty_6": "1000",
+        "Difficulty_7": "1500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "13",
+        "Difficulty_0": "0",
+        "Difficulty_1": "55",
+        "Difficulty_2": "150",
+        "Difficulty_3": "300",
+        "Difficulty_4": "400",
+        "Difficulty_5": "600",
+        "Difficulty_6": "1100",
+        "Difficulty_7": "1700",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "14",
+        "Difficulty_0": "0",
+        "Difficulty_1": "65",
+        "Difficulty_2": "150",
+        "Difficulty_3": "300",
+        "Difficulty_4": "500",
+        "Difficulty_5": "600",
+        "Difficulty_6": "1300",
+        "Difficulty_7": "2000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "15",
+        "Difficulty_0": "0",
+        "Difficulty_1": "70",
+        "Difficulty_2": "175",
+        "Difficulty_3": "350",
+        "Difficulty_4": "500",
+        "Difficulty_5": "700",
+        "Difficulty_6": "1400",
+        "Difficulty_7": "2000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "16",
+        "Difficulty_0": "0",
+        "Difficulty_1": "80",
+        "Difficulty_2": "200",
+        "Difficulty_3": "400",
+        "Difficulty_4": "600",
+        "Difficulty_5": "800",
+        "Difficulty_6": "1600",
+        "Difficulty_7": "2500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "17",
+        "Difficulty_0": "0",
+        "Difficulty_1": "90",
+        "Difficulty_2": "225",
+        "Difficulty_3": "450",
+        "Difficulty_4": "700",
+        "Difficulty_5": "900",
+        "Difficulty_6": "1800",
+        "Difficulty_7": "2500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "18",
+        "Difficulty_0": "0",
+        "Difficulty_1": "100",
+        "Difficulty_2": "250",
+        "Difficulty_3": "500",
+        "Difficulty_4": "700",
+        "Difficulty_5": "1000",
+        "Difficulty_6": "2000",
+        "Difficulty_7": "3000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "19",
+        "Difficulty_0": "0",
+        "Difficulty_1": "100",
+        "Difficulty_2": "250",
+        "Difficulty_3": "500",
+        "Difficulty_4": "800",
+        "Difficulty_5": "1100",
+        "Difficulty_6": "2000",
+        "Difficulty_7": "3000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "20",
+        "Difficulty_0": "0",
+        "Difficulty_1": "125",
+        "Difficulty_2": "300",
+        "Difficulty_3": "600",
+        "Difficulty_4": "900",
+        "Difficulty_5": "1200",
+        "Difficulty_6": "2500",
+        "Difficulty_7": "3500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "21",
+        "Difficulty_0": "0",
+        "Difficulty_1": "125",
+        "Difficulty_2": "350",
+        "Difficulty_3": "700",
+        "Difficulty_4": "1000",
+        "Difficulty_5": "1300",
+        "Difficulty_6": "2500",
+        "Difficulty_7": "4000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "22",
+        "Difficulty_0": "0",
+        "Difficulty_1": "150",
+        "Difficulty_2": "350",
+        "Difficulty_3": "700",
+        "Difficulty_4": "1100",
+        "Difficulty_5": "1400",
+        "Difficulty_6": "3000",
+        "Difficulty_7": "4500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "23",
+        "Difficulty_0": "0",
+        "Difficulty_1": "150",
+        "Difficulty_2": "400",
+        "Difficulty_3": "800",
+        "Difficulty_4": "1200",
+        "Difficulty_5": "1500",
+        "Difficulty_6": "3000",
+        "Difficulty_7": "4500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "24",
+        "Difficulty_0": "0",
+        "Difficulty_1": "175",
+        "Difficulty_2": "400",
+        "Difficulty_3": "800",
+        "Difficulty_4": "1300",
+        "Difficulty_5": "1700",
+        "Difficulty_6": "3500",
+        "Difficulty_7": "5000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "25",
+        "Difficulty_0": "0",
+        "Difficulty_1": "175",
+        "Difficulty_2": "500",
+        "Difficulty_3": "900",
+        "Difficulty_4": "1400",
+        "Difficulty_5": "1800",
+        "Difficulty_6": "3500",
+        "Difficulty_7": "5500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "26",
+        "Difficulty_0": "0",
+        "Difficulty_1": "200",
+        "Difficulty_2": "500",
+        "Difficulty_3": "1000",
+        "Difficulty_4": "1500",
+        "Difficulty_5": "2000",
+        "Difficulty_6": "4000",
+        "Difficulty_7": "6000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "27",
+        "Difficulty_0": "0",
+        "Difficulty_1": "225",
+        "Difficulty_2": "600",
+        "Difficulty_3": "1100",
+        "Difficulty_4": "1700",
+        "Difficulty_5": "2200",
+        "Difficulty_6": "4500",
+        "Difficulty_7": "6500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "28",
+        "Difficulty_0": "0",
+        "Difficulty_1": "250",
+        "Difficulty_2": "600",
+        "Difficulty_3": "1200",
+        "Difficulty_4": "1800",
+        "Difficulty_5": "2500",
+        "Difficulty_6": "5000",
+        "Difficulty_7": "7000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "29",
+        "Difficulty_0": "0",
+        "Difficulty_1": "250",
+        "Difficulty_2": "600",
+        "Difficulty_3": "1300",
+        "Difficulty_4": "1900",
+        "Difficulty_5": "2500",
+        "Difficulty_6": "5000",
+        "Difficulty_7": "7500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "30",
+        "Difficulty_0": "0",
+        "Difficulty_1": "250",
+        "Difficulty_2": "700",
+        "Difficulty_3": "1400",
+        "Difficulty_4": "2100",
+        "Difficulty_5": "2500",
+        "Difficulty_6": "5500",
+        "Difficulty_7": "8000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "31",
+        "Difficulty_0": "0",
+        "Difficulty_1": "300",
+        "Difficulty_2": "700",
+        "Difficulty_3": "1500",
+        "Difficulty_4": "2200",
+        "Difficulty_5": "3000",
+        "Difficulty_6": "6000",
+        "Difficulty_7": "9000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "32",
+        "Difficulty_0": "0",
+        "Difficulty_1": "300",
+        "Difficulty_2": "800",
+        "Difficulty_3": "1600",
+        "Difficulty_4": "2500",
+        "Difficulty_5": "3000",
+        "Difficulty_6": "6500",
+        "Difficulty_7": "9500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "33",
+        "Difficulty_0": "0",
+        "Difficulty_1": "350",
+        "Difficulty_2": "800",
+        "Difficulty_3": "1700",
+        "Difficulty_4": "2500",
+        "Difficulty_5": "3500",
+        "Difficulty_6": "6500",
+        "Difficulty_7": "10000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "34",
+        "Difficulty_0": "0",
+        "Difficulty_1": "350",
+        "Difficulty_2": "900",
+        "Difficulty_3": "1700",
+        "Difficulty_4": "2500",
+        "Difficulty_5": "3500",
+        "Difficulty_6": "7000",
+        "Difficulty_7": "10500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "35",
+        "Difficulty_0": "0",
+        "Difficulty_1": "350",
+        "Difficulty_2": "900",
+        "Difficulty_3": "1800",
+        "Difficulty_4": "2500",
+        "Difficulty_5": "3500",
+        "Difficulty_6": "7500",
+        "Difficulty_7": "11000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "36",
+        "Difficulty_0": "0",
+        "Difficulty_1": "400",
+        "Difficulty_2": "1000",
+        "Difficulty_3": "2000",
+        "Difficulty_4": "3000",
+        "Difficulty_5": "4000",
+        "Difficulty_6": "7500",
+        "Difficulty_7": "11500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "37",
+        "Difficulty_0": "0",
+        "Difficulty_1": "400",
+        "Difficulty_2": "1000",
+        "Difficulty_3": "2000",
+        "Difficulty_4": "3000",
+        "Difficulty_5": "4000",
+        "Difficulty_6": "8000",
+        "Difficulty_7": "12000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "38",
+        "Difficulty_0": "0",
+        "Difficulty_1": "400",
+        "Difficulty_2": "1100",
+        "Difficulty_3": "2000",
+        "Difficulty_4": "3000",
+        "Difficulty_5": "4500",
+        "Difficulty_6": "8500",
+        "Difficulty_7": "13000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "39",
+        "Difficulty_0": "0",
+        "Difficulty_1": "500",
+        "Difficulty_2": "1100",
+        "Difficulty_3": "2500",
+        "Difficulty_4": "3500",
+        "Difficulty_5": "4500",
+        "Difficulty_6": "9000",
+        "Difficulty_7": "14000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "40",
+        "Difficulty_0": "0",
+        "Difficulty_1": "500",
+        "Difficulty_2": "1200",
+        "Difficulty_3": "2500",
+        "Difficulty_4": "3500",
+        "Difficulty_5": "5000",
+        "Difficulty_6": "10000",
+        "Difficulty_7": "15000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "41",
+        "Difficulty_0": "0",
+        "Difficulty_1": "500",
+        "Difficulty_2": "1300",
+        "Difficulty_3": "2500",
+        "Difficulty_4": "4000",
+        "Difficulty_5": "5500",
+        "Difficulty_6": "11000",
+        "Difficulty_7": "16000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "42",
+        "Difficulty_0": "0",
+        "Difficulty_1": "600",
+        "Difficulty_2": "1400",
+        "Difficulty_3": "3000",
+        "Difficulty_4": "4500",
+        "Difficulty_5": "5500",
+        "Difficulty_6": "11500",
+        "Difficulty_7": "17000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "43",
+        "Difficulty_0": "0",
+        "Difficulty_1": "600",
+        "Difficulty_2": "1500",
+        "Difficulty_3": "3000",
+        "Difficulty_4": "4500",
+        "Difficulty_5": "6000",
+        "Difficulty_6": "12000",
+        "Difficulty_7": "18000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "44",
+        "Difficulty_0": "0",
+        "Difficulty_1": "600",
+        "Difficulty_2": "1600",
+        "Difficulty_3": "3000",
+        "Difficulty_4": "4500",
+        "Difficulty_5": "6500",
+        "Difficulty_6": "12500",
+        "Difficulty_7": "19000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "45",
+        "Difficulty_0": "0",
+        "Difficulty_1": "600",
+        "Difficulty_2": "1600",
+        "Difficulty_3": "3000",
+        "Difficulty_4": "5000",
+        "Difficulty_5": "6500",
+        "Difficulty_6": "13000",
+        "Difficulty_7": "19500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "46",
+        "Difficulty_0": "0",
+        "Difficulty_1": "700",
+        "Difficulty_2": "1700",
+        "Difficulty_3": "3500",
+        "Difficulty_4": "5000",
+        "Difficulty_5": "6500",
+        "Difficulty_6": "13000",
+        "Difficulty_7": "20000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "47",
+        "Difficulty_0": "0",
+        "Difficulty_1": "700",
+        "Difficulty_2": "1700",
+        "Difficulty_3": "3500",
+        "Difficulty_4": "5000",
+        "Difficulty_5": "7000",
+        "Difficulty_6": "13500",
+        "Difficulty_7": "20500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "48",
+        "Difficulty_0": "0",
+        "Difficulty_1": "700",
+        "Difficulty_2": "1700",
+        "Difficulty_3": "3500",
+        "Difficulty_4": "5000",
+        "Difficulty_5": "7000",
+        "Difficulty_6": "14000",
+        "Difficulty_7": "21000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "49",
+        "Difficulty_0": "0",
+        "Difficulty_1": "700",
+        "Difficulty_2": "1800",
+        "Difficulty_3": "3500",
+        "Difficulty_4": "5500",
+        "Difficulty_5": "7000",
+        "Difficulty_6": "14000",
+        "Difficulty_7": "21000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "50",
+        "Difficulty_0": "0",
+        "Difficulty_1": "700",
+        "Difficulty_2": "1800",
+        "Difficulty_3": "3500",
+        "Difficulty_4": "5500",
+        "Difficulty_5": "7500",
+        "Difficulty_6": "14500",
+        "Difficulty_7": "22000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "51",
+        "Difficulty_0": "0",
+        "Difficulty_1": "800",
+        "Difficulty_2": "1900",
+        "Difficulty_3": "4000",
+        "Difficulty_4": "5500",
+        "Difficulty_5": "7500",
+        "Difficulty_6": "15000",
+        "Difficulty_7": "22500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "52",
+        "Difficulty_0": "0",
+        "Difficulty_1": "800",
+        "Difficulty_2": "1900",
+        "Difficulty_3": "4000",
+        "Difficulty_4": "6000",
+        "Difficulty_5": "7500",
+        "Difficulty_6": "15500",
+        "Difficulty_7": "23000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "53",
+        "Difficulty_0": "0",
+        "Difficulty_1": "800",
+        "Difficulty_2": "2000",
+        "Difficulty_3": "4000",
+        "Difficulty_4": "6000",
+        "Difficulty_5": "8000",
+        "Difficulty_6": "16000",
+        "Difficulty_7": "24000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "54",
+        "Difficulty_0": "0",
+        "Difficulty_1": "800",
+        "Difficulty_2": "2000",
+        "Difficulty_3": "4000",
+        "Difficulty_4": "6000",
+        "Difficulty_5": "8000",
+        "Difficulty_6": "16500",
+        "Difficulty_7": "24500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "55",
+        "Difficulty_0": "0",
+        "Difficulty_1": "800",
+        "Difficulty_2": "2100",
+        "Difficulty_3": "4000",
+        "Difficulty_4": "6000",
+        "Difficulty_5": "8500",
+        "Difficulty_6": "16500",
+        "Difficulty_7": "25000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "56",
+        "Difficulty_0": "0",
+        "Difficulty_1": "800",
+        "Difficulty_2": "2100",
+        "Difficulty_3": "4000",
+        "Difficulty_4": "6500",
+        "Difficulty_5": "8500",
+        "Difficulty_6": "17000",
+        "Difficulty_7": "25500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "57",
+        "Difficulty_0": "0",
+        "Difficulty_1": "900",
+        "Difficulty_2": "2200",
+        "Difficulty_3": "4500",
+        "Difficulty_4": "6500",
+        "Difficulty_5": "8500",
+        "Difficulty_6": "17000",
+        "Difficulty_7": "26000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "58",
+        "Difficulty_0": "0",
+        "Difficulty_1": "900",
+        "Difficulty_2": "2200",
+        "Difficulty_3": "4500",
+        "Difficulty_4": "6500",
+        "Difficulty_5": "9000",
+        "Difficulty_6": "17500",
+        "Difficulty_7": "26500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "59",
+        "Difficulty_0": "0",
+        "Difficulty_1": "900",
+        "Difficulty_2": "2200",
+        "Difficulty_3": "4500",
+        "Difficulty_4": "6500",
+        "Difficulty_5": "9000",
+        "Difficulty_6": "18000",
+        "Difficulty_7": "26500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "60",
+        "Difficulty_0": "0",
+        "Difficulty_1": "900",
+        "Difficulty_2": "2300",
+        "Difficulty_3": "4500",
+        "Difficulty_4": "7000",
+        "Difficulty_5": "9000",
+        "Difficulty_6": "18000",
+        "Difficulty_7": "27000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "61",
+        "Difficulty_0": "0",
+        "Difficulty_1": "900",
+        "Difficulty_2": "2300",
+        "Difficulty_3": "4500",
+        "Difficulty_4": "7000",
+        "Difficulty_5": "9000",
+        "Difficulty_6": "18500",
+        "Difficulty_7": "27500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "62",
+        "Difficulty_0": "0",
+        "Difficulty_1": "900",
+        "Difficulty_2": "2300",
+        "Difficulty_3": "4500",
+        "Difficulty_4": "7000",
+        "Difficulty_5": "9500",
+        "Difficulty_6": "18500",
+        "Difficulty_7": "28000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "63",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1000",
+        "Difficulty_2": "2400",
+        "Difficulty_3": "5000",
+        "Difficulty_4": "7000",
+        "Difficulty_5": "9500",
+        "Difficulty_6": "19000",
+        "Difficulty_7": "28500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "64",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1000",
+        "Difficulty_2": "2400",
+        "Difficulty_3": "5000",
+        "Difficulty_4": "7000",
+        "Difficulty_5": "9500",
+        "Difficulty_6": "19500",
+        "Difficulty_7": "29000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "65",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1000",
+        "Difficulty_2": "2500",
+        "Difficulty_3": "5000",
+        "Difficulty_4": "7500",
+        "Difficulty_5": "10000",
+        "Difficulty_6": "19500",
+        "Difficulty_7": "29500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "66",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1000",
+        "Difficulty_2": "2500",
+        "Difficulty_3": "5000",
+        "Difficulty_4": "7500",
+        "Difficulty_5": "10000",
+        "Difficulty_6": "20000",
+        "Difficulty_7": "30000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "67",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1000",
+        "Difficulty_2": "2500",
+        "Difficulty_3": "5000",
+        "Difficulty_4": "7500",
+        "Difficulty_5": "10000",
+        "Difficulty_6": "20000",
+        "Difficulty_7": "30500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "68",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1000",
+        "Difficulty_2": "2600",
+        "Difficulty_3": "5000",
+        "Difficulty_4": "7500",
+        "Difficulty_5": "10500",
+        "Difficulty_6": "20500",
+        "Difficulty_7": "31000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "69",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1000",
+        "Difficulty_2": "2600",
+        "Difficulty_3": "5000",
+        "Difficulty_4": "8000",
+        "Difficulty_5": "10500",
+        "Difficulty_6": "21000",
+        "Difficulty_7": "31000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "70",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1100",
+        "Difficulty_2": "2600",
+        "Difficulty_3": "5500",
+        "Difficulty_4": "8000",
+        "Difficulty_5": "10500",
+        "Difficulty_6": "21000",
+        "Difficulty_7": "31500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "71",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1100",
+        "Difficulty_2": "2700",
+        "Difficulty_3": "5500",
+        "Difficulty_4": "8000",
+        "Difficulty_5": "10500",
+        "Difficulty_6": "21500",
+        "Difficulty_7": "32000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "72",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1100",
+        "Difficulty_2": "2700",
+        "Difficulty_3": "5500",
+        "Difficulty_4": "8000",
+        "Difficulty_5": "11000",
+        "Difficulty_6": "21500",
+        "Difficulty_7": "32500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "73",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1100",
+        "Difficulty_2": "2800",
+        "Difficulty_3": "5500",
+        "Difficulty_4": "8500",
+        "Difficulty_5": "11000",
+        "Difficulty_6": "22000",
+        "Difficulty_7": "33000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "74",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1100",
+        "Difficulty_2": "2800",
+        "Difficulty_3": "5500",
+        "Difficulty_4": "8500",
+        "Difficulty_5": "11000",
+        "Difficulty_6": "22500",
+        "Difficulty_7": "33500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "75",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1100",
+        "Difficulty_2": "2800",
+        "Difficulty_3": "5500",
+        "Difficulty_4": "8500",
+        "Difficulty_5": "11500",
+        "Difficulty_6": "22500",
+        "Difficulty_7": "34000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "76",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1100",
+        "Difficulty_2": "2900",
+        "Difficulty_3": "5500",
+        "Difficulty_4": "8500",
+        "Difficulty_5": "11500",
+        "Difficulty_6": "23000",
+        "Difficulty_7": "34500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "77",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1200",
+        "Difficulty_2": "2900",
+        "Difficulty_3": "6000",
+        "Difficulty_4": "8500",
+        "Difficulty_5": "11500",
+        "Difficulty_6": "23000",
+        "Difficulty_7": "35000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "78",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1200",
+        "Difficulty_2": "2900",
+        "Difficulty_3": "6000",
+        "Difficulty_4": "9000",
+        "Difficulty_5": "12000",
+        "Difficulty_6": "23500",
+        "Difficulty_7": "35500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "79",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1200",
+        "Difficulty_2": "3000",
+        "Difficulty_3": "6000",
+        "Difficulty_4": "9000",
+        "Difficulty_5": "12000",
+        "Difficulty_6": "24000",
+        "Difficulty_7": "35500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "80",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1200",
+        "Difficulty_2": "3000",
+        "Difficulty_3": "6000",
+        "Difficulty_4": "9000",
+        "Difficulty_5": "12000",
+        "Difficulty_6": "24000",
+        "Difficulty_7": "36000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "81",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1200",
+        "Difficulty_2": "3100",
+        "Difficulty_3": "6000",
+        "Difficulty_4": "9000",
+        "Difficulty_5": "12000",
+        "Difficulty_6": "24500",
+        "Difficulty_7": "36500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "82",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1200",
+        "Difficulty_2": "3100",
+        "Difficulty_3": "6000",
+        "Difficulty_4": "9500",
+        "Difficulty_5": "12500",
+        "Difficulty_6": "24500",
+        "Difficulty_7": "37000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "83",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1300",
+        "Difficulty_2": "3100",
+        "Difficulty_3": "6500",
+        "Difficulty_4": "9500",
+        "Difficulty_5": "12500",
+        "Difficulty_6": "25000",
+        "Difficulty_7": "37500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "84",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1300",
+        "Difficulty_2": "3200",
+        "Difficulty_3": "6500",
+        "Difficulty_4": "9500",
+        "Difficulty_5": "12500",
+        "Difficulty_6": "25500",
+        "Difficulty_7": "38000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "85",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1300",
+        "Difficulty_2": "3200",
+        "Difficulty_3": "6500",
+        "Difficulty_4": "9500",
+        "Difficulty_5": "13000",
+        "Difficulty_6": "25500",
+        "Difficulty_7": "38500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "86",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1300",
+        "Difficulty_2": "3200",
+        "Difficulty_3": "6500",
+        "Difficulty_4": "9500",
+        "Difficulty_5": "13000",
+        "Difficulty_6": "26000",
+        "Difficulty_7": "39000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "87",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1300",
+        "Difficulty_2": "3300",
+        "Difficulty_3": "6500",
+        "Difficulty_4": "10000",
+        "Difficulty_5": "13000",
+        "Difficulty_6": "26000",
+        "Difficulty_7": "39500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "88",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1300",
+        "Difficulty_2": "3300",
+        "Difficulty_3": "6500",
+        "Difficulty_4": "10000",
+        "Difficulty_5": "13500",
+        "Difficulty_6": "26500",
+        "Difficulty_7": "40000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "89",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1300",
+        "Difficulty_2": "3400",
+        "Difficulty_3": "6500",
+        "Difficulty_4": "10000",
+        "Difficulty_5": "13500",
+        "Difficulty_6": "27000",
+        "Difficulty_7": "40000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "90",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1400",
+        "Difficulty_2": "3400",
+        "Difficulty_3": "7000",
+        "Difficulty_4": "10000",
+        "Difficulty_5": "13500",
+        "Difficulty_6": "27000",
+        "Difficulty_7": "40500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "91",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1400",
+        "Difficulty_2": "3400",
+        "Difficulty_3": "7000",
+        "Difficulty_4": "10500",
+        "Difficulty_5": "13500",
+        "Difficulty_6": "27500",
+        "Difficulty_7": "41000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "92",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1400",
+        "Difficulty_2": "3500",
+        "Difficulty_3": "7000",
+        "Difficulty_4": "10500",
+        "Difficulty_5": "14000",
+        "Difficulty_6": "27500",
+        "Difficulty_7": "41500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "93",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1400",
+        "Difficulty_2": "3500",
+        "Difficulty_3": "7000",
+        "Difficulty_4": "10500",
+        "Difficulty_5": "14000",
+        "Difficulty_6": "28000",
+        "Difficulty_7": "42000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "94",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1400",
+        "Difficulty_2": "3500",
+        "Difficulty_3": "7000",
+        "Difficulty_4": "10500",
+        "Difficulty_5": "14000",
+        "Difficulty_6": "28500",
+        "Difficulty_7": "42500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "95",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1400",
+        "Difficulty_2": "3600",
+        "Difficulty_3": "7000",
+        "Difficulty_4": "10500",
+        "Difficulty_5": "14500",
+        "Difficulty_6": "28500",
+        "Difficulty_7": "43000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "96",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1400",
+        "Difficulty_2": "3600",
+        "Difficulty_3": "7000",
+        "Difficulty_4": "11000",
+        "Difficulty_5": "14500",
+        "Difficulty_6": "29000",
+        "Difficulty_7": "43500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "97",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1500",
+        "Difficulty_2": "3700",
+        "Difficulty_3": "7500",
+        "Difficulty_4": "11000",
+        "Difficulty_5": "14500",
+        "Difficulty_6": "29000",
+        "Difficulty_7": "44000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "98",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1500",
+        "Difficulty_2": "3700",
+        "Difficulty_3": "7500",
+        "Difficulty_4": "11000",
+        "Difficulty_5": "15000",
+        "Difficulty_6": "29500",
+        "Difficulty_7": "44500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "99",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1500",
+        "Difficulty_2": "3700",
+        "Difficulty_3": "7500",
+        "Difficulty_4": "11000",
+        "Difficulty_5": "15000",
+        "Difficulty_6": "30000",
+        "Difficulty_7": "44500",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      },
+      {
+        "ID": "100",
+        "Difficulty_0": "0",
+        "Difficulty_1": "1500",
+        "Difficulty_2": "3800",
+        "Difficulty_3": "7500",
+        "Difficulty_4": "11500",
+        "Difficulty_5": "15000",
+        "Difficulty_6": "30000",
+        "Difficulty_7": "45000",
+        "Difficulty_8": "0",
+        "Difficulty_9": "0"
+      }
+    ],
+    "forever_leveling_rules_and_milestones": {
+      "dungeon_xp_hotfixes": [
+        {
+          "topic_id": 2406595,
+          "title": "Dungeon Enemy XP Increased - November 8",
+          "url": "https://us.forums.blizzard.com/en/wow/t/2406595",
+          "created_at_utc": "2026-11-08T19:47:33.345Z",
+          "text": ""
+        },
+        {
+          "topic_id": 2416343,
+          "title": "Player-Level Dungeon XP Adjustment - November 14",
+          "url": "https://us.forums.blizzard.com/en/wow/t/2416343",
+          "created_at_utc": "2026-11-15T01:18:23.062Z",
+          "text": ""
+        }
+      ],
+      "combat_and_survivability_hotfixes": [
+        "Dec 1, 2026: Stamina grants 15 HP per point above 20 (was 10); food/bandages/healing potions/drinks +25%; outdoor enemy damage +20%, Level 50+ dungeon enemy damage +10%.",
+        "Dec 11, 2026: Lower-rank Mage Ice Barrier/Mana Shield/Wards, Priest Power Word: Shield (Ranks 1-9), and Warlock Drain Life (Ranks 1-5) buffed for leveling parity.",
+        "Dec 17, 2026: Herbalism node yield +100%; mana potion drops doubled from mobs that drop potions/food."
+      ],
+      "cozy_sleeping_bag": {
+        "available_level": 14,
+        "effect": "Resting inside for 3 minutes grants +3% XP buff (+1%/min) for 2 hours, allows instant logout anywhere as rested, and shares buff with party.",
+        "bonus_rewards": "Old Toolbox (12-slot bag) + ~1-2g across the cross-faction chain (Westfall/Barrens -> Stonetalon -> Loch Modan -> Thoradin's Wall)."
+      },
+      "gold_and_level_40_milestones": {
+        "level_40_mount_and_apprentice_riding": {
+          "cost_gold": 100,
+          "honored_discount_gold": 90,
+          "mechanics": "Apprentice Riding training (100g, or 90g at Honored home-faction rep) includes your first +60% racial mount automatically; extra mount colors cost 20g each. Paladins and Warlocks earn class mounts via quest chains."
+        },
+        "level_40_dual_talent_specialization": {
+          "cost_gold": 50,
+          "unlocked_at_level": 40,
+          "vendor": "Class Trainer"
+        },
+        "combined_level_40_gold_target": "150g total (140g with Honored reputation) if purchasing both Apprentice Riding + Mount and Dual Spec immediately at Level 40."
+      },
+      "pvp_and_contested_zone_warnings": {
+        "faction_balance_lock": "Topic 2408781 (Nov 10): Regional PvP rulesets enforce character creation locks toward a ~50/50 active faction split.",
+        "high_risk_contested_zones": [
+          "Hillsbrad Foothills (20-30) — Tarren Mill / Southshore & Dalaran approaches",
+          "Stranglethorn Vale (30-45) — Nesingwary's, Rebel Camp, Grom'gol, and Vile Reef / The Drowned City swim",
+          "Riverglades (35-45) — Farholde Keep vs Rog'mar border skirmishes & Krol'dok Stronghold",
+          "Shen'dralas (40-45) — No internal flight path; Valley of Bones chokepoint",
+          "Tanaris (40-50) — Gadgetzan & Steamwheedle Port boat docks",
+          "Blackrock Mountain (50-60) — Searing Gorge / Burning Steppes corridor",
+          "Mount Hyjal (54-60) — Summit of Eternity flight point (Dec 14 hotfix added extra neutral guards to curb FP brawling)"
+        ]
+      }
+    },
+    "alliance_leveling_roadmap_1_to_60": {
+      "phase_1_1_to_10_starting_paths": [
+        {
+          "races": [
+            "Human"
+          ],
+          "route": "Northshire Valley (1-5) -> Elwynn Forest / Goldshire / Eastvale Logging Camp (5-10). Pick up Stormwind Harbor / Deeprun Tram FPs.",
+          "target_exit_level": 10
+        },
+        {
+          "races": [
+            "Dwarf",
+            "Gnome"
+          ],
+          "route": "Coldridge Valley (1-5) -> Dun Morogh / Kharanos / Gol'Bolar Quarry (5-10). Grab Ironforge FP and 'Underground Map' (Earthseer Farsen) breadcrumb for Hall of Thanes.",
+          "target_exit_level": 10
+        },
+        {
+          "races": [
+            "Night Elf"
+          ],
+          "route": "Shadowglen (1-5) -> Teldrassil / Dolanaar (5-10) -> Darnassus -> Rut'theran Village boat -> Auberdine, Darkshore.",
+          "target_exit_level": 10
+        },
+        {
+          "races": [
+            "High Order Skyborne"
+          ],
+          "route": "Zephras Isle (1-12): Thendal Grove -> Shen'dar Village -> Gustberry Lowlands -> Valanaar -> Valanaar Skydocks (NE dock ~65.7, 83.2) -> Alliance Skycutter to Dalaran -> Stormwind City portal.",
+          "target_exit_level": "10-12"
+        }
+      ],
+      "converged_brackets": [
+        {
+          "bracket": "10-20",
+          "zones": [
+            "Westfall (10-18) — grab 'Cozy Sleeping Bag' chain at Lv14+ and Deadmines quests",
+            "Loch Modan (10-18) — Thelsamar hub & Sleeping Bag follow-up",
+            "Darkshore (10-19) — fast solo quests around Auberdine (accessible directly via Stormwind Harbor ship)",
+            "Redridge Mountains (15-20) — Lakeshire opener"
+          ],
+          "dungeons_once_with_quests": [
+            {
+              "name": "Hall of Thanes",
+              "level": "13-18",
+              "quest_xp": "13,300 XP (5 quests)",
+              "priority": "High (early gear + 1 full level)"
+            },
+            {
+              "name": "The Deadmines",
+              "level": "17-26",
+              "quest_xp": "19,125+ XP (6+ quests)",
+              "priority": "High"
+            },
+            {
+              "name": "Ruins of Lordaeron",
+              "level": "15-20",
+              "quest_xp": "22,500 XP (4 quests)",
+              "priority": "Optional for Alliance (requires stealth/travel to Tirisfal; great XP & Rotmender's Raiment healer drops)"
+            }
+          ]
+        },
+        {
+          "bracket": "20-30",
+          "zones": [
+            "Redridge Mountains (20-25) — clear Lakeshire elite & Blackrock chains",
+            "Duskwood (20-28) — Darkshire & Raven Hill loops",
+            "Wetlands (22-29) — Menethil Harbor, Whelgar's Excavation; take Southshore ferry loop",
+            "Ashenvale / Hillsbrad Foothills (24-30) — Astranaar / Southshore quests"
+          ],
+          "dungeons_once_with_quests": [
+            {
+              "name": "Shadowfang Keep",
+              "level": "22-30",
+              "priority": "Optional"
+            },
+            {
+              "name": "The Stockade",
+              "level": "24-32",
+              "quest_xp": "24,650+ XP",
+              "priority": "High (inside Stormwind)"
+            },
+            {
+              "name": "Blackfathom Deeps",
+              "level": "24-32",
+              "quest_xp": "22,850+ XP",
+              "priority": "Medium"
+            },
+            {
+              "name": "Excavation Site: Wetlands",
+              "level": "26-31",
+              "quest_xp": "39,300 XP (7 quests)",
+              "priority": "Very High (huge Alliance XP)"
+            },
+            {
+              "name": "City of Dalaran",
+              "level": "28-33",
+              "quest_xp": "37,600 XP (4 quests)",
+              "priority": "Very High (quick Alliance attunement from Emissary Jacques in Southshore)"
+            }
+          ]
+        },
+        {
+          "bracket": "30-40",
+          "zones": [
+            "Hillsbrad Foothills & Alterac Mountains (30-33) — Southshore + Dalaran attunement",
+            "Stranglethorn Vale North / Arathi Highlands / Thousand Needles (30-36) — Beware PvP in STV",
+            "Riverglades (36-40+) — Walk NE from Redridge to Farholde Keep (FP 3276); ~150+ quests across the zone (~270k Alliance XP across 36-44)",
+            "Darkspear Islands BG (30-39 bracket) — Queue from Theramore Expeditionary Force behind Northwatch Hold or Battlemasters"
+          ],
+          "dungeons_once_with_quests": [
+            {
+              "name": "Gnomeregan",
+              "level": "29-38",
+              "priority": "Optional"
+            },
+            {
+              "name": "Scarlet Monastery (GY/Lib/Arm)",
+              "level": "30-44",
+              "priority": "High if grouped"
+            },
+            {
+              "name": "The Drowned City",
+              "level": "35-40",
+              "quest_xp": "48,250 XP (5 quests)",
+              "priority": "Very High (bring water breathing; pick up Archmage Timear & Krazek quests)"
+            }
+          ],
+          "gold_checkpoint_40": "Save 100g (90g Honored) for Apprentice Riding + Mount, plus 50g for Dual Spec."
+        },
+        {
+          "bracket": "40-50",
+          "zones": [
+            "Finish Riverglades (40-44) & Krol'dok Stronghold",
+            "Sail Powderfuse Port -> Steamwheedle Port (Tanaris) OR fly Theramore/Dustwallow",
+            "Shen'dralas (40-45) — Enter via Desolace Valley of Bones; Evenshade's Overlook & Forlorn Gardens",
+            "Tanaris / Feralas / The Hinterlands (42-50)"
+          ],
+          "dungeons_once_with_quests": [
+            {
+              "name": "Krol'dok Stronghold",
+              "level": "40-45",
+              "quest_xp": "57,750 XP (8 quests)",
+              "priority": "Very High (Riverglades)"
+            },
+            {
+              "name": "Uldaman",
+              "level": "41-51",
+              "priority": "Medium"
+            },
+            {
+              "name": "Zul'Farrak",
+              "level": "44-54",
+              "priority": "High"
+            },
+            {
+              "name": "Maraudon",
+              "level": "46-55",
+              "priority": "High (links with Shen'dralas Woodwyrd chain)"
+            },
+            {
+              "name": "Alcaz Prison",
+              "level": "48-53",
+              "quest_xp": "46,900 XP (5 quests)",
+              "priority": "High (Alcaz Island, Dustwallow Marsh)"
+            }
+          ]
+        },
+        {
+          "bracket": "50-60",
+          "zones": [
+            "Un'Goro Crater (48-55) & Felwood (48-55) & Searing Gorge / Burning Steppes (48-58) — Start Onyxia attunement 'Dragonkin Menace' in Burning Steppes (~Lv48+)",
+            "Mount Hyjal (54-60) — Enter via Darkwhisper Gorge south of Winterspring (~400k quest XP); pick up Summit of Eternity & Tainted Foothills FPs",
+            "Western & Eastern Plaguelands / Winterspring / Azshara Ursolan (54-60)"
+          ],
+          "dungeons_once_with_quests": [
+            {
+              "name": "Sunken Temple",
+              "level": "50-60",
+              "priority": "Medium"
+            },
+            {
+              "name": "Blackrock Depths",
+              "level": "52-60",
+              "priority": "High (Onyxia chain & pre-BiS)"
+            },
+            {
+              "name": "Blackmaw Hold",
+              "level": "55-60",
+              "quest_xp": "61,000 XP (5 quests)",
+              "priority": "Very High (Azshara / Ursolan)"
+            },
+            {
+              "name": "The Shaper's Terrace",
+              "level": "58-60",
+              "quest_xp": "35,300 XP (2 quests)",
+              "priority": "Very High (Un'Goro pre-raid + Tarnished Undermine Reals)"
+            },
+            {
+              "name": "Scholomance / Stratholme / Dire Maul / LBRS / UBRS",
+              "level": "55-60",
+              "priority": "High (UBRS required for Drakefire Amulet)"
+            }
+          ]
+        }
+      ]
+    },
+    "horde_leveling_roadmap_1_to_60": {
+      "phase_1_1_to_10_starting_paths": [
+        {
+          "races": [
+            "Orc",
+            "Troll"
+          ],
+          "route": "Valley of Trials (1-5) -> Durotar / Sen'jin Village / Razor Hill (5-10) -> Orgrimmar.",
+          "target_exit_level": 10
+        },
+        {
+          "races": [
+            "Tauren"
+          ],
+          "route": "Red Cloud Mesa / Camp Narache (1-5) -> Mulgore / Bloodhoof Village / Skywatcher Plateau (5-10) -> Thunder Bluff -> Crossroads.",
+          "target_exit_level": 10
+        },
+        {
+          "races": [
+            "Undead"
+          ],
+          "route": "Deathknell (1-5) -> Tirisfal Glades / Brill / Whispering Forest (5-10) -> Undercity (stay for Silverpine 10-16 or Zeppelin to Orgrimmar/Barrens).",
+          "target_exit_level": 10
+        },
+        {
+          "races": [
+            "Windshaper Skyborne"
+          ],
+          "route": "Zephras Isle (1-12): Thendal Grove -> Shen'dar Village -> Gustberry Lowlands -> Valanaar -> Valanaar Skydocks (SW dock ~58.1, 80.3) -> Horde Skycutter to Thunder Bluff pad -> Walk on Air glide to Thunder Bluff -> Fly to Orgrimmar / Crossroads.",
+          "target_exit_level": "10-12"
+        }
+      ],
+      "converged_brackets": [
+        {
+          "bracket": "10-20",
+          "zones": [
+            "The Barrens (10-20) — Crossroads & Camp Taurajo; grab 'Cozy Sleeping Bag' chain at Lv14+ and Wailing Caverns quests",
+            "Silverpine Forest (10-18) — Sepulcher hub (great for Undead or Zeppelin commuters prepping Ruins of Lordaeron & SFK)",
+            "Stonetalon Mountains (15-20) — Sun Rock Retreat opener"
+          ],
+          "dungeons_once_with_quests": [
+            {
+              "name": "Ragefire Chasm",
+              "level": "13-18",
+              "quest_xp": "12,750 XP",
+              "priority": "High (inside Orgrimmar)"
+            },
+            {
+              "name": "Hall of Thanes",
+              "level": "13-18",
+              "quest_xp": "5,250 XP (2 quests)",
+              "priority": "Optional (inside Alliance Ironforge)"
+            },
+            {
+              "name": "Ruins of Lordaeron",
+              "level": "15-20",
+              "quest_xp": "29,800 XP (6 quests)",
+              "priority": "Very High (~2 levels at Lv15 + Rotmender's Raiment drops)"
+            },
+            {
+              "name": "Wailing Caverns",
+              "level": "17-24",
+              "quest_xp": "25,150 XP",
+              "priority": "Very High (Crossroads / Lushwater Oasis)"
+            }
+          ]
+        },
+        {
+          "bracket": "20-30",
+          "zones": [
+            "Southern Barrens (Camp Taurajo) & Stonetalon Mountains (20-26)",
+            "Ashenvale (Splintertree Post / Zoram'gar Outpost, 20-28)",
+            "Hillsbrad Foothills (Tarren Mill, 22-30)",
+            "Thousand Needles (Freewind Post -> Shimmering Flats, 25-30)"
+          ],
+          "dungeons_once_with_quests": [
+            {
+              "name": "Shadowfang Keep",
+              "level": "22-30",
+              "quest_xp": "19,800+ XP",
+              "priority": "High (Silverpine)"
+            },
+            {
+              "name": "Blackfathom Deeps",
+              "level": "24-32",
+              "quest_xp": "23,750+ XP",
+              "priority": "High (Zoram'gar Outpost)"
+            },
+            {
+              "name": "Excavation Site: Wetlands",
+              "level": "26-31",
+              "quest_xp": "22,800 XP (4 quests)",
+              "priority": "Medium-High (starts via Zaruk in Arathi / Borstan in Orgrimmar / Elder Rise TB)"
+            },
+            {
+              "name": "City of Dalaran",
+              "level": "28-33",
+              "quest_xp": "37,600 XP (4 quests)",
+              "priority": "Very High (start Lv30 Horde attunement chain at Magus Wordeen Voidglare in Tarren Mill; note Oct 15 removed Horde Kirin Tor rep)"
+            }
+          ]
+        },
+        {
+          "bracket": "30-40",
+          "zones": [
+            "Shimmering Flats (Thousand Needles, 28-34) & Desolace (Shadowprey Village, 30-36)",
+            "Arathi Highlands (Hammerfall) & Stranglethorn Vale (Grom'gol, 32-38) — Beware STV PvP",
+            "Riverglades (36-40+) — Take Steamwheedle Port (Tanaris) goblin boat -> Powderfuse Port -> Rog'mar (FP 3203); ~247k Horde quest XP across 36-44",
+            "Darkspear Islands BG (30-39 bracket) — Queue from Darkspear Raiders at Merchant Coast north of Ratchet"
+          ],
+          "dungeons_once_with_quests": [
+            {
+              "name": "Razorfen Kraul",
+              "level": "29-38",
+              "quest_xp": "20,750+ XP",
+              "priority": "High"
+            },
+            {
+              "name": "Scarlet Monastery (GY/Lib/Arm/Cath)",
+              "level": "30-46",
+              "priority": "Very High (quick run from Undercity)"
+            },
+            {
+              "name": "The Drowned City",
+              "level": "35-40",
+              "quest_xp": "47,650 XP (5 quests)",
+              "priority": "Very High (bring water breathing; Grom'gol & Booty Bay quests)"
+            },
+            {
+              "name": "Razorfen Downs",
+              "level": "37-46",
+              "priority": "High"
+            }
+          ],
+          "gold_checkpoint_40": "Save 100g (90g Honored) for Apprentice Riding + Mount, plus 50g for Dual Spec."
+        },
+        {
+          "bracket": "40-50",
+          "zones": [
+            "Finish Riverglades (40-44) & Krol'dok Stronghold (Rog'mar)",
+            "Sail Powderfuse Port -> Steamwheedle Port (Tanaris) for Kalimdor sweep",
+            "Shen'dralas (40-45) — Fly Shadowprey Village (Desolace) -> enter Valley of Bones -> Evenshade's Overlook & Forlorn Gardens",
+            "Tanaris / Feralas (Camp Mojache) / Dustwallow Marsh (Brackenwall) / The Hinterlands (Revantusk, 42-50)"
+          ],
+          "dungeons_once_with_quests": [
+            {
+              "name": "Krol'dok Stronghold",
+              "level": "40-45",
+              "quest_xp": "37,350 XP (5 quests)",
+              "priority": "Very High"
+            },
+            {
+              "name": "Uldaman",
+              "level": "41-51",
+              "priority": "Medium (Kargath flight path nearby)"
+            },
+            {
+              "name": "Zul'Farrak",
+              "level": "44-54",
+              "priority": "High"
+            },
+            {
+              "name": "Maraudon",
+              "level": "46-55",
+              "priority": "High (links with Shen'dralas Woodwyrd chain)"
+            },
+            {
+              "name": "Alcaz Prison",
+              "level": "48-53",
+              "quest_xp": "36,200 XP (5 quests)",
+              "priority": "High (Alcaz Island, Dustwallow Marsh)"
+            }
+          ]
+        },
+        {
+          "bracket": "50-60",
+          "zones": [
+            "Un'Goro Crater (48-55) & Felwood (48-55) & Searing Gorge / Burning Steppes (48-58) — Start Onyxia attunement 'Warlord's Command' in Kargath, Badlands",
+            "Mount Hyjal (54-60) — Enter via Darkwhisper Gorge south of Winterspring (~400k quest XP); pick up Summit of Eternity & Tainted Foothills FPs",
+            "Western & Eastern Plaguelands / Winterspring / Azshara Ursolan (54-60)"
+          ],
+          "dungeons_once_with_quests": [
+            {
+              "name": "Sunken Temple",
+              "level": "50-60",
+              "priority": "Medium"
+            },
+            {
+              "name": "Blackrock Depths",
+              "level": "52-60",
+              "priority": "High (Kargath / Flame Crest access)"
+            },
+            {
+              "name": "Blackmaw Hold",
+              "level": "55-60",
+              "quest_xp": "64,300 XP (5 quests)",
+              "priority": "Very High (Azshara / Ursolan)"
+            },
+            {
+              "name": "The Shaper's Terrace",
+              "level": "58-60",
+              "quest_xp": "41,900 XP (3 quests)",
+              "priority": "Very High (Un'Goro pre-raid + Tarnished Undermine Reals)"
+            },
+            {
+              "name": "Scholomance / Stratholme / Dire Maul / LBRS / UBRS",
+              "level": "55-60",
+              "priority": "High (UBRS required for Blood of the Black Dragon Champion)"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "cozy_sleeping_bag_guide": {
+    "source": "wow.gg",
+    "version": "v1",
+    "dataset": "guide",
+    "revision": "6cfe49bf945d307aba88e1940c550556ab72fbbd34f96739cdd95dfc93d04926",
+    "published_at": "2026-11-23T08:22:57.500472+00:00",
+    "canonical_url": "https://wow.gg/guides/cozy-sleeping-bag",
+    "updated_at": "2026-11-06T05:01:24.250Z",
+    "attribution": {
+      "required": true,
+      "source": "wow.gg",
+      "url": "https://wow.gg/guides/cozy-sleeping-bag",
+      "terms_url": "/api/public/v1/terms",
+      "notice": "Show a visible link to wow.gg (<a href=\"https://wow.gg\">Data: wow.gg</a>) on the page you declared (checked daily) and link each record's canonical_url beside reused data; without the link the token stops after 60 days."
+    },
+    "provenance": {
+      "source": "wow.gg published guide",
+      "source_url": "https://wow.gg/guides/cozy-sleeping-bag",
+      "third_party_rights": "Retain all author and upstream credits and links included in the guide."
+    },
+    "data": {
+      "locale": "en",
+      "slug": "guides/cozy-sleeping-bag",
+      "title": "How to Get the Cozy Sleeping Bag in WoW Forever",
+      "category": "Leveling",
+      "canonical_url": "https://wow.gg/guides/cozy-sleeping-bag",
+      "updated_at": "2026-11-06T05:01:24.250Z",
+      "content_markdown": "# How to Get the Cozy Sleeping Bag in WoW Forever\n\n- Canonical: https://wow.gg/guides/cozy-sleeping-bag\n- Markdown: https://wow.gg/guides/cozy-sleeping-bag.md\n- Category: Leveling\n- Updated: 2026-11-06T05:01:24.250Z\n\n> Learn how to get the Cozy Sleeping Bag in WoW Forever: its experience bonus, six-quest chain, Alliance and Horde routes, coordinates, and extra rewards.\n\n### Overview\n\nThe **Cozy Sleeping Bag** is a reusable item that you can lay out almost anywhere to gain a bonus to experience earned. To get it, complete a six-quest chain. A character can start it at **level 14**.\n\n> The Alliance and Horde begin at different locations, but their routes converge afterward.\n\n### How Does the Sleeping Bag Work?\n\nUse the bag and remain lying in it. For every minute spent resting, your character gains **1% increased experience**, up to **3%** after three minutes. The bonus lasts **one hour**, and the item also recharges over **one hour**. While resting in the bag, your character also gains the Rested state as if they were in an inn. The bonus to Rested experience accumulation works while using the bag as well.\n\nThe quest chain rewards include five pieces of [Poultry Feed](https://www.wowhead.com/forever/item=216619/корм-для-учеников) and a **12-slot bag**. In Forever, **Poultry Feed** does not grant rested experience as it did in Season of Discovery. It instantly restores health and some class resource, and briefly increases movement speed.\n\n### Quest Chain\n\n1. [“...And That Note You Found”](https://www.wowhead.com/forever/quest=79008).\n2. [“Stonetalon Steps”](https://www.wowhead.com/forever/quest=79192).\n3. [“On the Alert”](https://www.wowhead.com/forever/quest=79980).\n4. [“Wet Work”](https://www.wowhead.com/forever/quest=79974).\n5. [“Eagle Fist”](https://www.wowhead.com/forever/quest=79975).\n6. [“It Must Be Here”](https://www.wowhead.com/forever/quest=79976).\n\n### Alliance Route\n\n**1. Westfall, Alexston Farmstead**\n\n```\n/way 37, 50\n```\n\n![Westfall: location where the quest chain begins](https://wow.gg/uploads/cozy_sleeping_bag_01_westfall_en_lime_5fc221079f.png)\n\nSearch the **charred remains** among the wagon wreckage and accept [“...And That Note You Found”](https://www.wowhead.com/forever/quest=79008).\n\n**2. The Barrens, south of Camp Taurajo**\n\n```\n/way 46, 74\n```\n\n![The Barrens: location of the charred remains](https://wow.gg/uploads/cozy_sleeping_bag_02_barrens_en_lime_adba42f107.png)\n\nFind the **charred remains** by the burnt tower. Advance the first quest and pick up [“Stonetalon Steps”](https://www.wowhead.com/forever/quest=79192).\n\n**3. Stonetalon Mountains, camp northeast of Sun Rock Retreat**\n\n```\n/way 40.6, 52.4\n```\n\n![Stonetalon Mountains: camp and pocket lint](https://wow.gg/uploads/cozy_sleeping_bag_03_stonetalon_camp_en_lime_b68940a02f.png)\n\nFollow the path up to the abandoned camp. Find the **pocket lint** on a crate to complete [“Stonetalon Steps”](https://www.wowhead.com/forever/quest=79192) and start [“On the Alert”](https://www.wowhead.com/forever/quest=79980).\n\n**4. Stonetalon Mountains, dirt pile on the ledge**\n\n```\n/way 39.6, 49.8\n```\n\n![Stonetalon Mountains: dirt pile on the ledge](https://wow.gg/uploads/cozy_sleeping_bag_04_stonetalon_dirt_en_lime_0ad9886cd2.png)\n\nFrom the camp, head north, climb the slope, and drop down onto the ledge with the **pile of dirt**. Interact with it to complete [“On the Alert”](https://www.wowhead.com/forever/quest=79980) and start [“Wet Work”](https://www.wowhead.com/forever/quest=79974).\n\n**5. Loch Modan, the dam**\n\n```\n/way 49.4, 12.9\n```\n\n![Loch Modan: location of the figurine on the dam](https://wow.gg/uploads/cozy_sleeping_bag_05_loch_modan_en_lime_69e64b4df0.png)\n\nDrop down to the ledge and reach the **carved figurine** on the stone heads facing **Wetlands**. This completes [“Wet Work”](https://www.wowhead.com/forever/quest=79974) and unlocks [“Eagle Fist”](https://www.wowhead.com/forever/quest=79975).\n\n**6. Hillsbrad Foothills, the Hillsbrad side of Thoradin’s Wall**\n\n```\n/way 87.3, 49.6\n```\n\n![Thoradin’s Wall: final location on the Arathi Highlands map](https://wow.gg/uploads/cozy_sleeping_bag_06_thoradin_wall_en_lime_4827b8760a.png)\n\nClimb onto the wall using the fallen wagon. Cross that section of the wall and find the hanging **messenger bag**. Interact with it to complete [“Eagle Fist”](https://www.wowhead.com/forever/quest=79975) and start [“It Must Be Here”](https://www.wowhead.com/forever/quest=79976). Then pick up the **quickly wrapped package** lying beneath it. This completes the chain and rewards the **Cozy Sleeping Bag**.\n\n### Horde Route\n\nThe Horde visits the first two locations in reverse order:\n\n**1. The Barrens, south of Camp Taurajo**\n\n```\n/way 46, 74\n```\n\n![The Barrens: location of the charred remains](https://wow.gg/uploads/cozy_sleeping_bag_02_barrens_en_lime_adba42f107.png)\n\nFind the **charred remains** and accept [“...And That Note You Found”](https://www.wowhead.com/forever/quest=79008).\n\n**2. Westfall, Alexston Farmstead**\n\n```\n/way 37, 50\n```\n\n![Westfall: location where the quest chain begins](https://wow.gg/uploads/cozy_sleeping_bag_01_westfall_en_lime_5fc221079f.png)\n\nSearch the **nail board** by the wagon wreckage to advance the first quest and continue to [“Stonetalon Steps”](https://www.wowhead.com/forever/quest=79192).\n\nAfter that, follow the shared route through **Stonetalon Mountains**, **Loch Modan**, and **Thoradin’s Wall**. Reaching **Loch Modan** as a Horde character can be difficult, so plan a safe route there in advance.\n\n### Additional Rewards\n\nCompleting [“Stonetalon Steps”](https://www.wowhead.com/forever/quest=79192) rewards a **12-slot bag** and items for an optional campfire quest. This quest takes place at the camp in **Stonetalon Mountains** and requires **Simple Wood** and a **Flint and Tinder**. It is **not required to obtain the sleeping bag**.\n\nThe chain awards **five pieces of Poultry Feed** across its stages. The final reward bag is beneath the **messenger bag** by **Thoradin’s Wall**.\n\n### Helpful Tips\n\nThe trickiest parts of the route are the jump to the dirt pile in **Stonetalon Mountains**, the descent to the figurine at the dam, and the climb onto **Thoradin’s Wall**. Move carefully and check your coordinates.\n\n> Quest items are hidden in the environment; you need to find and interact with them yourself.\n"
+    }
+  },
+  "darkmoon_faire_guide": {
+    "source": "wow.gg",
+    "version": "v1",
+    "dataset": "guide",
+    "revision": "6cfe49bf945d307aba88e1940c550556ab72fbbd34f96739cdd95dfc93d04926",
+    "published_at": "2026-11-23T08:22:57.500472+00:00",
+    "canonical_url": "https://wow.gg/guides/wow-forever-darkmoon-faire",
+    "updated_at": "2026-11-11T21:35:10.618Z",
+    "attribution": {
+      "required": true,
+      "source": "wow.gg",
+      "url": "https://wow.gg/guides/wow-forever-darkmoon-faire",
+      "terms_url": "/api/public/v1/terms",
+      "notice": "Show a visible link to wow.gg (<a href=\"https://wow.gg\">Data: wow.gg</a>) on the page you declared (checked daily) and link each record's canonical_url beside reused data; without the link the token stops after 60 days."
+    },
+    "provenance": {
+      "source": "wow.gg published guide",
+      "source_url": "https://wow.gg/guides/wow-forever-darkmoon-faire",
+      "third_party_rights": "Retain all author and upstream credits and links included in the guide."
+    },
+    "data": {
+      "locale": "en",
+      "slug": "guides/wow-forever-darkmoon-faire",
+      "title": "Darkmoon Faire in WoW: Forever",
+      "category": "Events",
+      "canonical_url": "https://wow.gg/guides/wow-forever-darkmoon-faire",
+      "updated_at": "2026-11-11T21:35:10.618Z",
+      "content_markdown": "# Darkmoon Faire in WoW: Forever\n\n- Canonical: https://wow.gg/guides/wow-forever-darkmoon-faire\n- Markdown: https://wow.gg/guides/wow-forever-darkmoon-faire.md\n- Category: Events\n- Updated: 2026-11-11T21:35:10.618Z\n\n> Get a Darkmoon Storage Box for 50 tickets and a 10% damage buff. Earn 52 tickets from level 20, choose Sayge's answers, and compare the faire's rewards.\n\n### About the Event\n\nThe first **Darkmoon Faire** since the launch of **WoW: Forever** runs from **November 9 to 16, 2026**. Pick up a unique **14-slot** bag, choose a **two-hour** buff, and exchange tickets for other rewards. Below, you'll find a way to earn the bag's tickets from **level 20** and the answers for a **10% damage increase**.\n\n### Where to Find the Darkmoon Faire\n\nIn November, the faire is in **Elwynn Forest**, in the clearing south of **Goldshire**. Both **Alliance and Horde** players can visit. Alliance players can easily reach it from **Stormwind** through Goldshire. Horde players will need to cross enemy territory, so plan accordingly on PvP rulesets.\n\n### How to Get the 14-Slot Bag\n\nThe [Darkmoon Storage Box](https://www.wowhead.com/forever/item=19291) costs **50 tickets** from [Gelvas Grimegate](https://www.wowhead.com/forever/npc=14828). You can redeem tickets for it from **level 6**, and the bag is **unique**, so you can only own one at a time.\n\nIn Forever, [Darkmoon Prize Ticket](https://www.wowhead.com/forever/currency=515) is stored in the **Currency** tab.\n\n#### Earn 52 Tickets from Level 20\n\nThis method assumes you start with **zero Darkmoon Faire reputation**. Gather the following items.\n\n| Item | Quantity | Turn In To |\n| --- | ---: | --- |\n| [Torn Bear Pelt](https://www.wowhead.com/forever/item=11407) | 55 | [Yebb Neblegear](https://www.wowhead.com/forever/npc=14829) |\n| [Green Iron Bracers](https://www.wowhead.com/forever/item=3835) | 3 | [Kerri Hicks](https://www.wowhead.com/forever/npc=14832) |\n\n1. **Turn in all the pelts first.** Complete [Torn Bear Pelts](https://www.wowhead.com/forever/quest=7900) **11 times**, handing in **5 pelts** each time. Each turn-in awards **4 tickets** and **100 reputation**, for a total of **44 tickets** and **1100 reputation**.\n2. **Then turn in the bracers.** Complete [Green Iron Bracers](https://www.wowhead.com/forever/quest=7891) once by handing in **3 bracers** to earn another **8 tickets**. The quest is available from **level 20**.\n3. Take your **52 tickets** back to [Gelvas Grimegate](https://www.wowhead.com/forever/npc=14828). You'll have **2 tickets** left after buying the bag.\n\n**Turn-in order matters.** Quests from the different organizers share the same reputation. Raising it through other turn-ins first will make the pelt quest disappear sooner, so the plan for 11 turn-ins will no longer work. If you've visited the faire before, check your current reputation and available quests before buying materials.\n\nYou can buy the items at the Auction House or get them from another player. Blacksmithing and other profession skills are **not required** to turn them in. The total cost depends on the price of **55 pelts and 3 bracers**, so compare it with the price of a ready-made bag at the Auction House.\n\n### How Ticket Turn-In Quests Work\n\nThese quests are repeatable, so you can complete them multiple times during a visit. Each tier has a minimum level and a reputation limit. Once you reach the threshold, its quest disappears from the list.\n\n| Tier | Minimum Character Level | Tickets per Turn-In |\n| --- | ---: | ---: |\n| 1 | 1 | 1 |\n| 2 | 10 | 4 |\n| 3 | 20 | 8 |\n| 4 | 30 | 12 |\n| 5 | 40 | 20 |\n\nTwo tiers matter for the bag method. Pelts are in the **second** tier, available up to **1100/3000** at **Neutral**. Bracers are in the **third** tier, with a threshold of **1700/3000**.\n\nThere are four turn-in organizers at the faire.\n\n| NPC | Accepts |\n| --- | --- |\n| [Yebb Neblegear](https://www.wowhead.com/forever/npc=14829) | Animal trophies |\n| [Kerri Hicks](https://www.wowhead.com/forever/npc=14832) | Blacksmithing goods |\n| [Chronos](https://www.wowhead.com/forever/npc=14833) | Leatherworking goods |\n| [Rinling](https://www.wowhead.com/forever/npc=14841) | Engineering goods |\n\nAt higher levels, compare material prices for other available tiers. They award more tickets per turn-in.\n\n### How to Get Sayge's 10% Damage Buff\n\nSpeak to [Sayge](https://www.wowhead.com/forever/npc=14822) and answer two questions. For [Sayge's Dark Fortune of Damage](https://www.wowhead.com/forever/spell=23768), **choose the first answer both times**.\n\nThe buff increases damage dealt by **10%**, lasts **two hours**, is removed on death, and **does not work in raid instances**. You can get another fortune after **four hours of in-game time**. Time spent offline does not count toward this cooldown.\n\nThe numbers in the table are the answer positions in the first and second dialogues.\n\n| Buff | Bonus | Answers | Alternative |\n| --- | --- | --- | --- |\n| [Sayge's Dark Fortune of Damage](https://www.wowhead.com/forever/spell=23768) | +10% damage | 1 -> 1 | — |\n| [Sayge's Dark Fortune of Agility](https://www.wowhead.com/forever/spell=23736) | +10% Agility | 3 -> 3 | — |\n| [Sayge's Dark Fortune of Intelligence](https://www.wowhead.com/forever/spell=23766) | +10% Intellect | 2 -> 2 | 4 -> 1 |\n| [Sayge's Dark Fortune of Spirit](https://www.wowhead.com/forever/spell=23738) | +10% Spirit | 2 -> 1 | 4 -> 2 |\n| [Sayge's Dark Fortune of Stamina](https://www.wowhead.com/forever/spell=23737) | +10% Stamina | 3 -> 1 | — |\n| [Sayge's Dark Fortune of Strength](https://www.wowhead.com/forever/spell=23735) | +10% Strength | 3 -> 2 | — |\n| [Sayge's Dark Fortune of Armor](https://www.wowhead.com/forever/spell=23767) | +10% armor | 1 -> 3 | 4 -> 3 |\n| [Sayge's Dark Fortune of Resistance](https://www.wowhead.com/forever/spell=23769) | +25 magic resistance | 1 -> 2 | 2 -> 3 |\n\n### Other Ticket Rewards\n\nAll of these rewards are available from [Gelvas Grimegate](https://www.wowhead.com/forever/npc=14828). The last column shows the minimum level required to redeem tickets for each reward.\n\n| Reward | Tickets | Level |\n| --- | ---: | ---: |\n| [Darkmoon Flower](https://www.wowhead.com/forever/item=19295) | 5 | 6 |\n| [Minor Darkmoon Prize](https://www.wowhead.com/forever/item=19298) | 5 | 15 |\n| [Last Month's Mutton](https://www.wowhead.com/forever/item=19292) | 10 | 25 |\n| [Lesser Darkmoon Prize](https://www.wowhead.com/forever/item=19297) | 12 | 30 |\n| [Greater Darkmoon Prize](https://www.wowhead.com/forever/item=19296) | 40 | 45 |\n| [Darkmoon Storage Box](https://www.wowhead.com/forever/item=19291) | 50 | 6 |\n| [Last Year's Mutton](https://www.wowhead.com/forever/item=19293) | 50 | 45 |\n| [Amulet of the Darkmoon](https://www.wowhead.com/forever/item=19491) | 1200 | 55 |\n| [Orb of the Darkmoon](https://www.wowhead.com/forever/item=19426) | 1200 | 55 |\n\n### Who Else to Visit at the Faire\n\n[Flik](https://www.wowhead.com/forever/npc=14860) sells the [Tree Frog Box](https://www.wowhead.com/forever/item=11026) and [Wood Frog Box](https://www.wowhead.com/forever/item=11027). The second pet is available in limited stock, and the vendor moves around the fairegrounds.\n\n[Lhara](https://www.wowhead.com/forever/npc=14846) stocks a limited supply of profession materials. [Professor Thaddeus Paleo](https://www.wowhead.com/forever/npc=14847) sells potions and scrolls and also accepts complete decks of **eight cards** in exchange for **level 60** trinkets.\n"
+    }
+  }
+}

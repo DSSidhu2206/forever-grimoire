@@ -1,0 +1,21 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "version_patches_roadmap.json",
+  "rel_path": "core/version_patches_roadmap.json",
+  "bytes": 50913,
+  "sha256": "1e77e45c34f64b1ad1b3c20e989ae1e6d3d43ae5ac5811b90297d4713f5c1863",
+  "sources": [
+    "stage1_essentials/essentials.json",
+    "stage1_essentials/builds_history.json",
+    "stage1_essentials/official_hotfixes_full.json",
+    "stage1_essentials/roadmap_2026_2027.json"
+  ],
+  "notes": "Core version, build history, latest hotfix, and 2026-2027 roadmap"
+}

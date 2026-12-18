@@ -1,0 +1,399 @@
+{
+  "_meta": {
+    "verified_at": "2026-12-18T15:54:35+05:30",
+    "verified_at_utc": "2026-12-18T10:24:35Z",
+    "collected_at": "2026-12-18T15:54:32+05:30",
+    "collected_at_utc": "2026-12-18T10:24:32Z",
+    "game_version_live": "1.60.1.71542",
+    "game_version_ptr": "1.60.2.71347",
+    "lossless": true,
+    "sources": [
+      "stage2_raw/live_meta_and_systems/classes_and_combos/all_56_race_class_combinations.json"
+    ],
+    "verification_status": "verified"
+  },
+  "combo_id": "horde_tauren_shaman",
+  "char_base_info_id": 26,
+  "faction": "Horde",
+  "race_id": 6,
+  "race_name": "Tauren",
+  "class_id": 7,
+  "class_name": "Shaman",
+  "is_new_in_forever": false,
+  "new_in_forever_category": "classic_combo",
+  "starting_zone": {
+    "starting_subzone": {
+      "AreaID": 220,
+      "name": "Camp Narache (Red Cloud Mesa)"
+    },
+    "starting_zone": {
+      "AreaID": 215,
+      "name": "Mulgore",
+      "level_range": "1-10"
+    },
+    "capital_city": {
+      "AreaID": 1638,
+      "name": "Thunder Bluff"
+    },
+    "transition_to_10_20": "Bloodhoof Village / Skywatcher Plateau -> east across Mulgore gate into The Barrens (Camp Taurajo / Crossroads, 10-25)."
+  },
+  "base_stats": {
+    "race_stat_db2_row": {
+      "ID": "6",
+      "ChrRacesID": "6",
+      "Field_1_60_1_69876_002": "0"
+    },
+    "starting_attributes_exposed_in_client_racestat_db2": false,
+    "note": "Live 1.60.1.71542 RaceStat.csv sets Field_1_60_1_69876_002='0' for all races; per-race base Str/Agi/Sta/Int/Spi are not exposed in client CSVs and are not fabricated.",
+    "player_expected_stat_level_1": {
+      "base_mana": 55,
+      "hp_per_stamina": 15.0,
+      "crit_per_agility": 0.00164999999,
+      "spell_crit_per_intellect": 0.00128600001
+    },
+    "player_expected_stat_level_60": {
+      "base_mana": 1520,
+      "hp_per_stamina": 15.0,
+      "crit_per_agility": 0.00050800003,
+      "spell_crit_per_intellect": 0.00016900001
+    }
+  },
+  "racials": [
+    {
+      "chr_race_racial_ability_id": 682,
+      "order": 0,
+      "ui_name": "Tauren - Active - War Stomp",
+      "ability_name": "War Stomp",
+      "ui_description": "Stuns up to 5 nearby enemies for 2 sec",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:War Stomp:|r Stuns nearby enemies for 2 sec",
+      "icon_file_data_id": 132368,
+      "db2_spells": [
+        {
+          "spell_id": 20549,
+          "name": "War Stomp",
+          "name_subtext": "Racial",
+          "description_lang": "Stuns up to $i enemies within $a1 yds for $d.",
+          "aura_description_lang": "Stunned.",
+          "cooldowns": {
+            "recovery_time_ms": 90000,
+            "category_recovery_time_ms": 0,
+            "start_recovery_time_ms": 0
+          },
+          "duration": {
+            "duration_index": 39,
+            "duration_ms": 2000,
+            "duration_per_level_ms": 0,
+            "max_duration_ms": 2000
+          },
+          "cast_time": {
+            "casting_time_index": 3,
+            "base_ms": 500,
+            "minimum_ms": 500
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 698627,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 12,
+              "base_points_f": 0.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 1.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": {
+                "id": 14,
+                "radius": 8.0,
+                "max": 8.0
+              },
+              "implicit_target_0": 18,
+              "implicit_target_1": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 683,
+      "order": 1,
+      "ui_name": "Tauren - Active - Cultivation",
+      "ability_name": "Cultivation",
+      "ui_description": "Grow bonus herbs that don't require herbalism to gather",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Cultivation:|r Grow bonus herbs that don't require herbalism to gather",
+      "icon_file_data_id": 133938,
+      "db2_spells": [
+        {
+          "spell_id": 20552,
+          "name": "Cultivation",
+          "name_subtext": "Racial",
+          "description_lang": "Cultivate a nearby herb, growing a duplicate you can harvest without requiring Herbalism skill. Each herb may only be cultivated once.",
+          "aura_description_lang": "",
+          "cooldowns": {
+            "recovery_time_ms": 0,
+            "category_recovery_time_ms": 900000,
+            "start_recovery_time_ms": 1500
+          },
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 698585,
+              "effect_index": 0,
+              "effect": 3,
+              "effect_aura": 0,
+              "base_points_f": 15.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": {
+                "id": 8,
+                "radius": 5.0,
+                "max": 5.0
+              },
+              "radius_1": {
+                "id": 8,
+                "radius": 5.0,
+                "max": 5.0
+              },
+              "implicit_target_0": 18,
+              "implicit_target_1": 52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 684,
+      "order": 2,
+      "ui_name": "Tauren - Passive - Plainsrunning",
+      "ability_name": "Plainsrunning",
+      "ui_description": "Stack increased move speed while moving",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Plainsrunning (Passive):|r Gain increased movement speed the longer you stay moving",
+      "icon_file_data_id": 236717,
+      "db2_spells": [
+        {
+          "spell_id": 1259918,
+          "name": "Plainsrunning",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Gain $s1% increased movement speed every $s2 sec spent moving, up to a maximum of $s3% increase. Taking damage or standing still will reduce this effect.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 1269249,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 226,
+              "base_points_f": 2.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 1000,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1322989,
+              "effect_index": 1,
+              "effect": 6,
+              "effect_aura": 4,
+              "base_points_f": 5.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1322990,
+              "effect_index": 2,
+              "effect": 6,
+              "effect_aura": 4,
+              "base_points_f": 60.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 685,
+      "order": 3,
+      "ui_name": "Tauren - Passive - Endurance",
+      "ability_name": "Endurance",
+      "ui_description": "Total Health increased by 5%",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Endurance (Passive):|r Total Health increased by 5%",
+      "icon_file_data_id": 136112,
+      "db2_spells": [
+        {
+          "spell_id": 20550,
+          "name": "Endurance",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Total Health increased by $s1%.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 698628,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 133,
+              "base_points_f": 5.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "priest_racial_spells": [],
+  "weapon_and_armor_proficiencies": {
+    "armor": [
+      "Mail",
+      "Leather",
+      "Cloth",
+      "Shield"
+    ],
+    "weapons": [
+      "Axes",
+      "Daggers",
+      "Defense",
+      "Dual Wield",
+      "Fist Weapons",
+      "Maces",
+      "Staves",
+      "Two-Handed Axes",
+      "Two-Handed Maces",
+      "Unarmed"
+    ]
+  },
+  "class_talent_trees": [
+    {
+      "talent_tab_id": 261,
+      "name": "Elemental",
+      "order_index": 0,
+      "talents_count": 15
+    },
+    {
+      "talent_tab_id": 263,
+      "name": "Enhancement",
+      "order_index": 1,
+      "talents_count": 16
+    },
+    {
+      "talent_tab_id": 262,
+      "name": "Restoration",
+      "order_index": 2,
+      "talents_count": 15
+    }
+  ],
+  "available_specs": [
+    "Elemental",
+    "Enhancement",
+    "Restoration"
+  ],
+  "bis_spec_slugs": [
+    "shaman",
+    "shaman/enhancement",
+    "shaman/restoration"
+  ],
+  "bi_s_spec_slugs": [
+    "shaman",
+    "shaman/enhancement",
+    "shaman/restoration"
+  ],
+  "bis_spec_slugs_level_40": [
+    "shaman",
+    "shaman/enhancement",
+    "shaman/restoration"
+  ],
+  "verified_synergy_notes": "War Stomp (2s AoE stun up to 5 targets), Endurance (+5% total Health), Plainsrunning (stacking move speed while moving), Cultivation (bonus herb gather; Nov 17/19 hotfixed for Mageroyal & Purple Lotus).",
+  "linked_shards": {
+    "class_shard": "stage3_organized/classes/shaman.json",
+    "leveling_shard": "stage3_organized/leveling/horde_1_to_60.json",
+    "racials_core_shard": "stage3_organized/core/factions_races_classes.json"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "alliance_human_rogue.json",
+  "rel_path": "combinations/alliance/alliance_human_rogue.json",
+  "bytes": 10306,
+  "sha256": "f21b1e1c27c5abac8736dd89b5dd7565fa1e21b574b8a0ba6de1e9084182f1bb",
+  "sources": [
+    "stage2_raw/live_meta_and_systems/classes_and_combos/all_56_race_class_combinations.json"
+  ],
+  "notes": "Lossless combination shard for Alliance Human Rogue"
+}

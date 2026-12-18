@@ -1,0 +1,390 @@
+{
+  "_meta": {
+    "verified_at": "2026-12-18T15:54:35+05:30",
+    "verified_at_utc": "2026-12-18T10:24:35Z",
+    "collected_at": "2026-12-18T15:54:32+05:30",
+    "collected_at_utc": "2026-12-18T10:24:32Z",
+    "game_version_live": "1.60.1.71542",
+    "game_version_ptr": "1.60.2.71347",
+    "lossless": true,
+    "sources": [
+      "stage2_raw/live_meta_and_systems/classes_and_combos/all_56_race_class_combinations.json"
+    ],
+    "verification_status": "verified"
+  },
+  "combo_id": "alliance_night_elf_hunter",
+  "char_base_info_id": 19,
+  "faction": "Alliance",
+  "race_id": 4,
+  "race_name": "Night Elf",
+  "class_id": 3,
+  "class_name": "Hunter",
+  "is_new_in_forever": false,
+  "new_in_forever_category": "classic_combo",
+  "starting_zone": {
+    "starting_subzone": {
+      "AreaID": 188,
+      "name": "Shadowglen"
+    },
+    "starting_zone": {
+      "AreaID": 141,
+      "name": "Teldrassil",
+      "level_range": "1-10"
+    },
+    "capital_city": {
+      "AreaID": 1657,
+      "name": "Darnassus"
+    },
+    "transition_to_10_20": "Dolanaar -> Darnassus -> Rut'theran Village boat -> Auberdine, Darkshore (10-20) [boat also connects Auberdine <-> Stormwind Harbor]."
+  },
+  "base_stats": {
+    "race_stat_db2_row": {
+      "ID": "4",
+      "ChrRacesID": "4",
+      "Field_1_60_1_69876_002": "0"
+    },
+    "starting_attributes_exposed_in_client_racestat_db2": false,
+    "note": "Live 1.60.1.71542 RaceStat.csv sets Field_1_60_1_69876_002='0' for all races; per-race base Str/Agi/Sta/Int/Spi are not exposed in client CSVs and are not fabricated.",
+    "player_expected_stat_level_1": {
+      "base_mana": 65,
+      "hp_per_stamina": 15.0,
+      "crit_per_agility": 0.00217400002,
+      "spell_crit_per_intellect": 0.00069999998
+    },
+    "player_expected_stat_level_60": {
+      "base_mana": 1720,
+      "hp_per_stamina": 15.0,
+      "crit_per_agility": 0.000189,
+      "spell_crit_per_intellect": 0.000165
+    }
+  },
+  "racials": [
+    {
+      "chr_race_racial_ability_id": 670,
+      "order": 0,
+      "ui_name": "Night Elf - Active - Elune's Light",
+      "ability_name": "Elune's Light",
+      "ui_description": "Increases critical chance by 10%",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Elune's Light:|r Increases critical chance by 10% for 15 sec",
+      "icon_file_data_id": 136057,
+      "db2_spells": [
+        {
+          "spell_id": 1259799,
+          "name": "Elune's Light",
+          "name_subtext": "Racial",
+          "description_lang": "Increases your critical strike chance with all spells and attacks by $s1% for $d.",
+          "aura_description_lang": "Critical strike chance with all spells and attacks increased by $s1%.",
+          "cooldowns": {
+            "recovery_time_ms": 180000,
+            "category_recovery_time_ms": 0,
+            "start_recovery_time_ms": 0
+          },
+          "duration": {
+            "duration_index": 8,
+            "duration_ms": 15000,
+            "duration_per_level_ms": 0,
+            "max_duration_ms": 15000
+          },
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 1269038,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 290,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 671,
+      "order": 1,
+      "ui_name": "Night Elf - Active - Shadowmeld",
+      "ability_name": "Shadowmeld",
+      "ui_description": "Gain Stealth while immobile",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Shadowmeld:|r Gain Stealth while immobile",
+      "icon_file_data_id": 132089,
+      "db2_spells": [
+        {
+          "spell_id": 20580,
+          "name": "Shadowmeld",
+          "name_subtext": "Racial",
+          "description_lang": "Activate to slip into the shadows, reducing the chance for enemies to detect your presence. Lasts until cancelled or upon moving. Using this ability in combat discourages enemies from attacking you, but increases the cooldown to 2 min.",
+          "aura_description_lang": "Shadowmelded.",
+          "cooldowns": {
+            "recovery_time_ms": 0,
+            "category_recovery_time_ms": 10000,
+            "start_recovery_time_ms": 0
+          },
+          "duration": {
+            "duration_index": 21,
+            "duration_ms": -1,
+            "duration_per_level_ms": 0,
+            "max_duration_ms": -1
+          },
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 697482,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 16,
+              "base_points_f": 0.0,
+              "real_points_per_level": 5.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1269018,
+              "effect_index": 1,
+              "effect": 6,
+              "effect_aura": 103,
+              "base_points_f": -999999.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 672,
+      "order": 2,
+      "ui_name": "Night Elf - Passive - Quickness",
+      "ability_name": "Quickness",
+      "ui_description": "1% increased Dodge chance and 2% increased movement speed",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Quickness (Passive):|r 1% increased Dodge chance and 2% increased run speed",
+      "icon_file_data_id": 132279,
+      "db2_spells": [
+        {
+          "spell_id": 20582,
+          "name": "Quickness",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Dodge chance increased by $s1% and movement speed increased by $s2%. Night Elf Rogues and Druids are harder to detect in Stealth as if they were 1 level higher.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 697428,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 49,
+              "base_points_f": 1.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1269031,
+              "effect_index": 1,
+              "effect": 6,
+              "effect_aura": 129,
+              "base_points_f": 2.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 673,
+      "order": 3,
+      "ui_name": "Night Elf - Passive - Wisp Spirit",
+      "ability_name": "Wisp Spirit",
+      "ui_description": "75% increased movement speed while dead",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Wisp Spirit (Passive):|r 75% increased run speed while dead",
+      "icon_file_data_id": 136116,
+      "db2_spells": [
+        {
+          "spell_id": 20585,
+          "name": "Wisp Spirit",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Transform into a wisp upon death, increasing movement speed by $20584s1%.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 697552,
+              "effect_index": 0,
+              "effect": 3,
+              "effect_aura": 0,
+              "base_points_f": 0.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "priest_racial_spells": [],
+  "weapon_and_armor_proficiencies": {
+    "armor": [
+      "Mail",
+      "Leather",
+      "Cloth"
+    ],
+    "weapons": [
+      "Axes",
+      "Bows",
+      "Crossbows",
+      "Daggers",
+      "Defense",
+      "Dual Wield",
+      "Fist Weapons",
+      "Guns",
+      "Polearms",
+      "Staves",
+      "Swords",
+      "Thrown",
+      "Two-Handed Axes",
+      "Two-Handed Swords",
+      "Unarmed"
+    ]
+  },
+  "class_talent_trees": [
+    {
+      "talent_tab_id": 361,
+      "name": "Beast Mastery",
+      "order_index": 0,
+      "talents_count": 16
+    },
+    {
+      "talent_tab_id": 363,
+      "name": "Marksmanship",
+      "order_index": 1,
+      "talents_count": 14
+    },
+    {
+      "talent_tab_id": 362,
+      "name": "Survival",
+      "order_index": 2,
+      "talents_count": 16
+    }
+  ],
+  "available_specs": [
+    "Beast Mastery",
+    "Marksmanship",
+    "Survival"
+  ],
+  "bis_spec_slugs": [
+    "hunter"
+  ],
+  "bi_s_spec_slugs": [
+    "hunter"
+  ],
+  "bis_spec_slugs_level_40": [
+    "hunter"
+  ],
+  "verified_synergy_notes": "Elune's Light (+10% spell & attack crit 15s), Shadowmeld (stealth while immobile), Quickness (+1% Dodge, +2% run speed), Wisp Spirit (+75% dead move speed).",
+  "linked_shards": {
+    "class_shard": "stage3_organized/classes/hunter.json",
+    "leveling_shard": "stage3_organized/leveling/alliance_1_to_60.json",
+    "racials_core_shard": "stage3_organized/core/factions_races_classes.json"
+  }
+}

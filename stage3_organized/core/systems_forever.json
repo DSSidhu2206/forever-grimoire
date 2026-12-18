@@ -1,0 +1,5848 @@
+{
+  "_meta": {
+    "verified_at": "2026-12-18T15:54:35+05:30",
+    "verified_at_utc": "2026-12-18T10:24:35Z",
+    "collected_at": "2026-12-18T15:54:32+05:30",
+    "collected_at_utc": "2026-12-18T10:24:32Z",
+    "game_version_live": "1.60.1.71542",
+    "game_version_ptr": "1.60.2.71347",
+    "lossless": true,
+    "verification_status": "verified",
+    "verification_method": "Automated schema, row-count, DB2 cross-reference, LF-encoding, and JSON parse integrity verification",
+    "live_build_published_utc": "2026-12-18T00:58:07Z",
+    "ptr_build_published_utc": "2026-12-15T23:41:05Z",
+    "sources": [
+      "db2_live_1.60.1.71542 (TraitTree, TraitNode, TraitDefinition, PlayerExpectedStat, BankBagSlotPrices, StableSlotPrices, CurrencyTypes, GameMode, Cfg_GameRules, PvpSeason, BattlemasterList, PVPDifficulty, Mount, MountCapability, Faction)",
+      "db2_ptr_1.60.2.71347 (LegacyReward.csv, ptr_1602_vs_live_1601_diff.json)",
+      "stage1_essentials/official_hotfixes_full.json (all 28 entries through 2026-12-18T01:04:17Z)",
+      "stage1_essentials/official_blue_posts.json + official Blizzard news articles (2359225/24307383, 2388645/24301516, 2375129/24303316, 2408781, 2450860, 2447585, 2400000/24315821, 2394974/24315280, 2358236/24302071, 2357001/24302070, 2389502, 2452142, 2453136, 2452302)"
+    ]
+  },
+  "global_stat_health_combat_scaling": {
+    "stamina_hp_per_point_above_20": {
+      "value": 15,
+      "previous_value": 10,
+      "effective_date": "2026-12-01",
+      "source_hotfix_post_id": 31138095,
+      "db2_verification": "PlayerExpectedStat.csv (all 1,107 rows across all 9 classes/levels have HPPerStamina=15)"
+    },
+    "consumables_and_recovery_scaling_2026_12_01": {
+      "effective_date": "2026-12-01",
+      "source_hotfix_post_id": 31138095,
+      "bandages_food_healing_rejuv_discolored_potions_pct_increase": 25,
+      "drinks_mana_pct_increase": 25,
+      "expected_player_hp_impact": "~25% while leveling, ~35% at level 60 with dungeon or Honor gear"
+    },
+    "enemy_damage_scaling_2026_12_01": {
+      "effective_date": "2026-12-01",
+      "source_hotfix_post_id": 31138095,
+      "outdoor_world_enemy_damage_pct_increase": 20,
+      "level_50_plus_dungeon_enemy_damage_pct_increase": 10,
+      "lower_level_dungeon_enemy_damage_unchanged": true
+    },
+    "pet_and_absorb_scaling_2026_12_08": {
+      "effective_date": "2026-12-08",
+      "source_hotfix_post_id": 31244767,
+      "hunter_and_warlock_pet_base_health_pct_increase": 25,
+      "hunter_and_warlock_pet_health_scaling_pct_increase": 25,
+      "pet_auto_attack_damage_pct_change": -20,
+      "pet_auto_attack_note": "Bugfix reverting an unintended pet damage increase",
+      "mend_pet_and_health_funnel_healing_pct_increase": 25,
+      "items_and_absorbs_pct_increase": [
+        "All ranks of Healthstone healing +25%",
+        "Whipper Root Tuber, Enriched Manna Biscuit, Alterac Manna Biscuit healing +25%",
+        "Lesser Arcanum of Constitution Health +50% (tooltip updated later)",
+        "Ankh of Life, Major/Minor Recombobulator, Orb of Noh'Orahil/Dar'Orahil healing +25%",
+        "Arena Grand Master, Mark of the Red Flight, Talisman of Arathor / Defiler's Talisman, Gnomish Harm Prevention Belt, Blazing Emblem, Jang'thraze the Protector absorbs +25%",
+        "Tea with Sugar, Crystal Restore, Night Dragon's Breath, Razorlash Root, Restoring Balm, Tessa's Tonic healing +25% (Mana unchanged)"
+      ]
+    },
+    "lower_rank_absorbs_and_drain_life_2026_12_11": {
+      "effective_date": "2026-12-11",
+      "source_hotfix_post_id": 31293259,
+      "note": "Leveling buff; max-level ranks unchanged",
+      "changes": [
+        "Mage Ice Barrier: R1-2 +20%, R3 +10%, R4 unchanged",
+        "Mage Mana Shield: R1-4 +20%, R5 +8%, R6 unchanged",
+        "Mage Fire Ward & Frost Ward: R1-3 +30%, R4 +15%, R5 unchanged",
+        "Priest Power Word: Shield: R1-6 +30%, R7 +20%, R8 +15%, R9 +7%, R10 unchanged",
+        "Warlock Drain Life: R1-4 +20%, R5 +9%, R6 unchanged"
+      ]
+    },
+    "raid_adjustments_dec_10_to_17": {
+      "dec_10_wave_1": {
+        "source_topic": 2446356,
+        "post_id": 31279005,
+        "summary": "Barrow Deeps & Hyjal Summit melee damage -25% and early/mid boss health/ability nerfs"
+      },
+      "dec_14_raid_loot": {
+        "source_topic": 2447823,
+        "post_id": 31331033,
+        "summary": "Modest improvements to usefulness, utility, and later-boss iLvls across Barrow Deeps, Hyjal Summit, and Onyxia's Lair"
+      },
+      "dec_16_wave_2": {
+        "source_topic": 2452302,
+        "post_id": 31361305,
+        "non_encounter_enemies_hp_pct": -15,
+        "non_encounter_enemies_melee_dmg_pct": -10,
+        "summary": "Major encounter HP and damage reductions across Barrow Deeps, Hyjal Summit (excluding optional secret boss Umbrinoth), and Onyxia's Lair (-33% Onyxia HP, -30% Guards/Whelps HP)"
+      },
+      "dec_17_clarifications": {
+        "source_post_id": 31374554,
+        "notes": [
+          "The Wild King intended HP reduction is 40% (Dec 16 note had typo saying 60%).",
+          "Nythus Crushing Brambles damage change reverted.",
+          "Barrow Deeps ghostly Fallen Warden teleports spirit to Mount Hyjal entrance; Conquerer of the Deeps credit fixed."
+        ]
+      }
+    },
+    "dungeon_xp_and_world_buffs": {
+      "dungeon_enemy_xp_plus_50_pct": {
+        "date": "2026-11-08",
+        "source_topic": 2406595
+      },
+      "dungeon_xp_anti_boost_threshold": {
+        "date": "2026-11-14",
+        "source_topic": 2416343,
+        "rule": "Dungeon enemy XP nullified only when a high-level party member is more than 12 levels above the enemy"
+      },
+      "dungeon_reset_cap_per_hour": {
+        "date": "2026-11-20",
+        "source_post_id": 31002979,
+        "max_resets_per_hour": 5,
+        "previous": 10
+      },
+      "world_buffs_all_capitals": {
+        "date": "2026-12-09",
+        "source_post_id": 31256593,
+        "buffs": [
+          "Warchief's Blessing",
+          "Might of Stormwind",
+          "Rallying Cry of the Dragonslayer"
+        ],
+        "active_locations": [
+          "Orgrimmar",
+          "Undercity",
+          "Thunder Bluff",
+          "Stormwind",
+          "Ironforge",
+          "Darnassus"
+        ],
+        "removed_from_low_level_zones": [
+          "Durotar",
+          "The Barrens",
+          "Elwynn Forest",
+          "Westfall",
+          "Redridge Mountains"
+        ],
+        "raid_instance_behavior": "World buffs fall off when entering raid instances (Nov 23 hotfix 31039019)"
+      }
+    }
+  },
+  "dual_specialization_and_riding": {
+    "dual_specialization": {
+      "unlock_level": 40,
+      "one_time_cost_gold": 50,
+      "unlock_location": "Class Trainer",
+      "db2_global_strings": [
+        "LEVEL_UP_DUAL_SPEC_LINK",
+        "TALENT_SPEC_PRIMARY",
+        "TALENT_SPEC_SECONDARY",
+        "SLASH_USE_TALENT_SPEC1 (/usetalents)"
+      ],
+      "currency_tracking_db2": {
+        "id": 3498,
+        "name": "[DNT] Class Talent Reset",
+        "max_qty": 10,
+        "recharges_1_per_week_ms": 604800000
+      },
+      "source": "forsaken_grimoire_ref/wowforeverpvpeu_README.md + DB2 GlobalStrings/CurrencyTypes"
+    },
+    "riding_and_mounts": {
+      "apprentice_riding": {
+        "spell_id": 33388,
+        "skill_required": 75,
+        "unlock_level": 40
+      },
+      "journeyman_riding": {
+        "spell_id": 33391,
+        "skill_required": 150,
+        "unlock_level": 60
+      },
+      "skyborne_galestrider_riding": {
+        "skill_line_id": 3011,
+        "spell_id": 1285853,
+        "honored_discount_note": "Nov 19 hotfix 30992551 fixed Skyborne 10% Honored reputation discount from Genn Fairweather on Zephras Isle"
+      },
+      "paladin_and_warlock_riding_hotfixes": [
+        {
+          "date": "2026-11-25",
+          "post_id": 31066529,
+          "note": "Journeyman Riding granted by Justice and Retribution (Forsaken Paladins), Judgment and Redemption (Dwarf/Human Paladins), Dreadsteed of Xoroth (Warlocks); catch-up gossip on Danitha Morr, Lord Grayson Shadowbreaker, Zevrost, Ursula Deline"
+        },
+        {
+          "date": "2026-12-08",
+          "post_id": 31244767,
+          "note": "Fixed bug where Paladins/Warlocks failed to learn Apprentice Riding with their Lv40 mount; attempting to mount grants Apprentice Riding"
+        }
+      ],
+      "venomhide_ravasaur_hotfix": {
+        "date": "2026-12-17",
+        "post_id": 31374554,
+        "note": "Venomhide Ravasaur no longer requires Raptor Riding (matching Winterspring Frostsaber) and now has a 3-second cast time"
+      },
+      "racial_vendor_mounts_bop": {
+        "date": "2026-11-10",
+        "post_id": 30849309,
+        "note": "All racial vendor mounts are Bind-on-Pickup"
+      },
+      "mount_capabilities_db2": [
+        {
+          "ID": "258",
+          "Flags": "17",
+          "ReqRidingSkill": "150",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "0",
+          "ModSpellAuraID": "86458",
+          "ReqMapID": "531",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "315",
+          "Flags": "17",
+          "ReqRidingSkill": "0",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "0",
+          "ModSpellAuraID": "0",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "537",
+          "Flags": "17",
+          "ReqRidingSkill": "75",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "824",
+          "ModSpellAuraID": "86457",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "538",
+          "Flags": "17",
+          "ReqRidingSkill": "150",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "824",
+          "ModSpellAuraID": "86458",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "539",
+          "Flags": "17",
+          "ReqRidingSkill": "75",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "825",
+          "ModSpellAuraID": "86457",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "540",
+          "Flags": "17",
+          "ReqRidingSkill": "150",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "825",
+          "ModSpellAuraID": "86458",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "541",
+          "Flags": "17",
+          "ReqRidingSkill": "75",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "828",
+          "ModSpellAuraID": "86457",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "542",
+          "Flags": "17",
+          "ReqRidingSkill": "150",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "828",
+          "ModSpellAuraID": "86458",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "543",
+          "Flags": "17",
+          "ReqRidingSkill": "75",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "826",
+          "ModSpellAuraID": "86457",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "544",
+          "Flags": "17",
+          "ReqRidingSkill": "150",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "826",
+          "ModSpellAuraID": "86458",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "545",
+          "Flags": "17",
+          "ReqRidingSkill": "75",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "10861",
+          "ModSpellAuraID": "86457",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "546",
+          "Flags": "17",
+          "ReqRidingSkill": "150",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "10861",
+          "ModSpellAuraID": "86458",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "547",
+          "Flags": "17",
+          "ReqRidingSkill": "75",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "18995",
+          "ModSpellAuraID": "86457",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "548",
+          "Flags": "17",
+          "ReqRidingSkill": "150",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "18995",
+          "ModSpellAuraID": "86458",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "549",
+          "Flags": "17",
+          "ReqRidingSkill": "75",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "10907",
+          "ModSpellAuraID": "86457",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "550",
+          "Flags": "17",
+          "ReqRidingSkill": "150",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "10907",
+          "ModSpellAuraID": "86458",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "551",
+          "Flags": "17",
+          "ReqRidingSkill": "75",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "10906",
+          "ModSpellAuraID": "86457",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "552",
+          "Flags": "17",
+          "ReqRidingSkill": "150",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "10906",
+          "ModSpellAuraID": "86458",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "553",
+          "Flags": "17",
+          "ReqRidingSkill": "75",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "0",
+          "ModSpellAuraID": "86457",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "554",
+          "Flags": "17",
+          "ReqRidingSkill": "150",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "0",
+          "ModSpellAuraID": "86458",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "555",
+          "Flags": "17",
+          "ReqRidingSkill": "0",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "0",
+          "ModSpellAuraID": "86457",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "556",
+          "Flags": "17",
+          "ReqRidingSkill": "0",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "0",
+          "ModSpellAuraID": "86458",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "557",
+          "Flags": "17",
+          "ReqRidingSkill": "150",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "1285849",
+          "ModSpellAuraID": "86458",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "558",
+          "Flags": "17",
+          "ReqRidingSkill": "75",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "1285849",
+          "ModSpellAuraID": "86457",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "563",
+          "Flags": "145",
+          "ReqRidingSkill": "0",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "0",
+          "ModSpellAuraID": "0",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "0",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "1"
+        },
+        {
+          "ID": "570",
+          "Flags": "17",
+          "ReqRidingSkill": "150",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "0",
+          "ModSpellAuraID": "86458",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "163365",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        },
+        {
+          "ID": "571",
+          "Flags": "17",
+          "ReqRidingSkill": "150",
+          "ReqAreaID": "0",
+          "ReqSpellAuraID": "0",
+          "ReqSpellKnownID": "0",
+          "ModSpellAuraID": "86458",
+          "ReqMapID": "-1",
+          "PlayerConditionID": "168116",
+          "FlightCapabilityID": "0",
+          "DriveCapabilityID": "0"
+        }
+      ],
+      "forever_mounts_sample_db2": [
+        {
+          "Name_lang": "Venomhide Ravasaur",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "311",
+          "MountTypeID": "488",
+          "Flags": "4",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "64659",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Golden Sabercat",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "2864",
+          "MountTypeID": "453",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "436329",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Green Skeletal Horse",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "2918",
+          "MountTypeID": "468",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1277329",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Dark Skeletal Horse",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "2919",
+          "MountTypeID": "468",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1277330",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Purple Skeletal Horse",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "2920",
+          "MountTypeID": "468",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1277336",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Summon Warhorse",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "2923",
+          "MountTypeID": "471",
+          "Flags": "4",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1279399",
+          "PlayerConditionID": "151486",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Swift Empyrean Galestrider",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "2952",
+          "MountTypeID": "473",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1286011",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Swift Regal Galestrider",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "2953",
+          "MountTypeID": "473",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1286021",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Swift Stormy Galestrider",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "2954",
+          "MountTypeID": "473",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1286022",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Empyrean Galestrider",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "2955",
+          "MountTypeID": "474",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1286024",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Regal Galestrider",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "2957",
+          "MountTypeID": "474",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1286025",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Stormy Galestrider",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "2958",
+          "MountTypeID": "474",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1286026",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Translocation",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "2971",
+          "MountTypeID": "475",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1290805",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Swift Hyjal Stag",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "2978",
+          "MountTypeID": "476",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1292482",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Striped Dawnsaber",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "2995",
+          "MountTypeID": "457",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1294897",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Ochre Skeletal Warhorse",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "2996",
+          "MountTypeID": "468",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1295387",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Umber Galestrider",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "2997",
+          "MountTypeID": "474",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1295678",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Swift Umber Galestrider",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "2998",
+          "MountTypeID": "473",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1295683",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Summon Forsaken Charger",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3001",
+          "MountTypeID": "472",
+          "Flags": "4",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1296534",
+          "PlayerConditionID": "157535",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "White Kodo",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3037",
+          "MountTypeID": "463",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1298450",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Black Skeletal Horse",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3038",
+          "MountTypeID": "467",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1298496",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Pack Kodo",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3067",
+          "MountTypeID": "454",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1301636",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Spectral Bear",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3085",
+          "MountTypeID": "454",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1302661",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "37708",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Lavender Kodo",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3089",
+          "MountTypeID": "463",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1303075",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Caravan Kodo",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3090",
+          "MountTypeID": "463",
+          "Flags": "0",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1303215",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Cerulean Prideclaw",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3111",
+          "MountTypeID": "454",
+          "Flags": "64",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1309208",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "[PH] Purple Prideclaw",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3112",
+          "MountTypeID": "454",
+          "Flags": "64",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1309246",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "[PH] Brown Prideclaw",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3113",
+          "MountTypeID": "454",
+          "Flags": "64",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1309248",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "[PH] White Blue Prideclaw",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3114",
+          "MountTypeID": "454",
+          "Flags": "64",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1309250",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Black Warden Saber Mount",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3115",
+          "MountTypeID": "454",
+          "Flags": "64",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1309268",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Brown Warden Saber Mount",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3116",
+          "MountTypeID": "454",
+          "Flags": "64",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1309270",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Gray Warden Saber Mount",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3117",
+          "MountTypeID": "454",
+          "Flags": "64",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1309271",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "White Warden Saber Mount",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3118",
+          "MountTypeID": "454",
+          "Flags": "64",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1309272",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Black Devilsaur Mount",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3120",
+          "MountTypeID": "454",
+          "Flags": "64",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1309346",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Blue Devilsaur Mount",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3121",
+          "MountTypeID": "454",
+          "Flags": "64",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1309347",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Green Devilsaur Mount",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3122",
+          "MountTypeID": "454",
+          "Flags": "64",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1309348",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Purple Devilsaur Mount",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3123",
+          "MountTypeID": "454",
+          "Flags": "64",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1309349",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "White Devilsaur Mount",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3124",
+          "MountTypeID": "454",
+          "Flags": "64",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1309350",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Black Druid Moose Mount",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3126",
+          "MountTypeID": "454",
+          "Flags": "64",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1309377",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "White Druid Moose Mount",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3127",
+          "MountTypeID": "454",
+          "Flags": "64",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1309379",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Green Druid Moose Mount",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3128",
+          "MountTypeID": "454",
+          "Flags": "64",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1309380",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Gray Druid Moose Mount",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3129",
+          "MountTypeID": "454",
+          "Flags": "64",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1309381",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Veteran Adventurer's Loyal Companion",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3130",
+          "MountTypeID": "485",
+          "Flags": "64",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1309405",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Spectral Wolf Pack",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3169",
+          "MountTypeID": "454",
+          "Flags": "1088",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1321233",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Verdant Sea Turtle",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3167",
+          "MountTypeID": "454",
+          "Flags": "64",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1321200",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        },
+        {
+          "Name_lang": "Crimson Rooster",
+          "SourceText_lang": "",
+          "Description_lang": "",
+          "ID": "3168",
+          "MountTypeID": "454",
+          "Flags": "64",
+          "SourceTypeEnum": "-1",
+          "SourceSpellID": "1321221",
+          "PlayerConditionID": "0",
+          "MountFlyRideHeight": "0",
+          "UiModelSceneID": "4",
+          "MountSpecialRiderAnimKitID": "0",
+          "MountSpecialSpellVisualKitID": "0"
+        }
+      ]
+    }
+  },
+  "camping_system": {
+    "source_topic_id": 2388645,
+    "source_article_url": "https://worldofwarcraft.blizzard.com/en-us/news/24301516",
+    "mechanics": {
+      "base_requirement": "Cooking skill 1 (Basic Campfire)",
+      "features_supported_per_campfire": {
+        "basic_campfire": 3,
+        "journeyman_campfire": 5,
+        "expert_campfire": 10
+      },
+      "features_per_player_per_camp": 1,
+      "feature_shared_cooldown_minutes": 60,
+      "rest_duration_to_gain_buffs": "1 minute sitting or crafting nearby",
+      "skill_20_features_source": "Starter zone quests or profession trainers",
+      "skill_140_plus_features_source": "Dungeon and raid drops",
+      "pvp_risk": "Open-world campfires on PvP/RP-PvP rulesets are vulnerable to opposing players"
+    },
+    "skill_20_camp_features_table": [
+      {
+        "profession": "Cooking",
+        "item": "Basic Campfire",
+        "skill_level": 1,
+        "effect": "Builds campfire allowing cooking and up to 3 camp features (1 min rest/craft for buffs)"
+      },
+      {
+        "profession": "First Aid",
+        "item": "First Aid Kit",
+        "skill_level": 20,
+        "effect": "3-56 Stamina (level dependent); exclusive with Power Word: Fortitude"
+      },
+      {
+        "profession": "Fishing",
+        "item": "Fishing Bowl",
+        "skill_level": 20,
+        "effect": "+8% all stats; exclusive with Blessing of Kings"
+      },
+      {
+        "profession": "Alchemy",
+        "item": "Mana Well",
+        "skill_level": 20,
+        "effect": "10-29 MP5 (level dependent); exclusive with Blessing of Wisdom"
+      },
+      {
+        "profession": "Blacksmithing",
+        "item": "Sharpening Wheel",
+        "skill_level": 20,
+        "effect": "6-34 Strength (level dependent); exclusive with Strength of Earth Totem"
+      },
+      {
+        "profession": "Enchanting",
+        "item": "Enchanted Lute",
+        "skill_level": 20,
+        "effect": "28-260 Armor, 0-13 All Stats, 0-22 All Resistances (level dependent); exclusive with Mark of the Wild"
+      },
+      {
+        "profession": "Engineering",
+        "item": "Reagent Bot",
+        "skill_level": 20,
+        "effect": "Allows nearby players to purchase reagents"
+      },
+      {
+        "profession": "Herbalism",
+        "item": "Incense Candle",
+        "skill_level": 20,
+        "effect": "2-25 Intellect (level dependent); exclusive with Arcane Intellect"
+      },
+      {
+        "profession": "Leatherworking",
+        "item": "Camp Tent",
+        "skill_level": 20,
+        "effect": "Increases Rested XP by 5% of a level (if below that threshold)"
+      },
+      {
+        "profession": "Skinning",
+        "item": "Camp Chair",
+        "skill_level": 20,
+        "effect": "+2% critical strike chance with spells and attacks; exclusive with Moonkin Aura (and Leader of the Pack per Dec 17 fix)"
+      },
+      {
+        "profession": "Tailoring",
+        "item": "Faction Banner",
+        "skill_level": 20,
+        "effect": "14-32 Spirit (level dependent, same faction); exclusive with Divine Spirit"
+      }
+    ],
+    "camping_spells_db2": [
+      {
+        "spell_id": 818,
+        "name": "Basic Campfire",
+        "description_lang": "Builds a campfire that increases the spirits of those nearby by 4 and allows cooking.",
+        "aura_description_lang": ""
+      },
+      {
+        "spell_id": 7359,
+        "name": "Bright Campfire",
+        "description_lang": "Builds a campfire that increases the spirits of those nearby by 8 and allows cooking.",
+        "aura_description_lang": ""
+      },
+      {
+        "spell_id": 1229737,
+        "name": "Basic Campfire",
+        "description_lang": "Craft a Basic Campfire.",
+        "aura_description_lang": ""
+      },
+      {
+        "spell_id": 1307227,
+        "name": "Basic Campfire",
+        "description_lang": "Builds a basic campfire that allows cooking and the placement of up to $s1 additional camp features. Players sitting or crafting nearby for $1229739d will gain benefits from other camp features.",
+        "aura_description_lang": ""
+      },
+      {
+        "spell_id": 1283400,
+        "name": "Journeyman Campfire",
+        "description_lang": "Craft a Journeyman Campfire.",
+        "aura_description_lang": ""
+      },
+      {
+        "spell_id": 1307252,
+        "name": "Journeyman Campfire",
+        "description_lang": "Builds a journeyman campfire that allows cooking and the placement of up to $s1 additional camp features. Players sitting or crafting nearby for $1229739d will gain benefits from other camp features.",
+        "aura_description_lang": ""
+      },
+      {
+        "spell_id": 1291341,
+        "name": "Expert Campfire",
+        "description_lang": "Craft an Expert Campfire.",
+        "aura_description_lang": ""
+      },
+      {
+        "spell_id": 1307237,
+        "name": "Expert Campfire",
+        "description_lang": "Builds an expert campfire that allows cooking and the placement of up to $s1 additional camp features. Players sitting or crafting nearby for $1229739d will gain benefits from other camp features.",
+        "aura_description_lang": ""
+      },
+      {
+        "spell_id": 1229432,
+        "name": "Camp Tent",
+        "description_lang": "Craft a Camp Tent.",
+        "aura_description_lang": ""
+      },
+      {
+        "spell_id": 1229517,
+        "name": "Camp Chair",
+        "description_lang": "Craft a Camp Chair.",
+        "aura_description_lang": ""
+      },
+      {
+        "spell_id": 1230564,
+        "name": "Mana Well",
+        "description_lang": "Craft a Mana Well.",
+        "aura_description_lang": ""
+      },
+      {
+        "spell_id": 1229736,
+        "name": "Campfire",
+        "description_lang": "",
+        "aura_description_lang": ""
+      },
+      {
+        "spell_id": 1229739,
+        "name": "Welcoming Campfire",
+        "description_lang": "",
+        "aura_description_lang": "Grants various camp benefits after $d spent sitting near the campfire, based on what additional camp objects are placed near the campfire."
+      },
+      {
+        "spell_id": 1229741,
+        "name": "Camp Benefits",
+        "description_lang": "",
+        "aura_description_lang": "Gained the following camp benefits:\r\n\r\n$?a1230587[Mana Well: Restores $1230587w1 Mana every $1230587t seconds.\r\n\r\n][]$?a1230172[Sharpening Wheel: Strength increased by $1230172w1.\r\n\r\n][]$?a1230653[Enchanted Lute: Armor increased by $1230653w1, all attributes increased by $1230653w2, and all resistances increased by $1230653w3.\r\n\r\n][]$?a1230124[First Aid Kit: Stamina increased by $1230124w1.\r\n\r\n][]$?a1230098[Fish Bowl: All stats increased by $1230098w1%.\r\n\r\n][]$?a1229513[Incense Candle: Intellect increased by $1229513w1.\r\n\r\n][]$?a1230164[Lodestone: Melee Attack Power increased by $1230164w1.\r\n\r\n][]$?a1229519[Camp Chair: Critical strike chance with all spells and attacks increased by $1229519w1%.\r\n\r\n][]$?a1229718[Faction Banner: Spirit increased by $1229718w1.][]"
+      },
+      {
+        "spell_id": 1283391,
+        "name": "Campfire Nearby",
+        "description_lang": "",
+        "aura_description_lang": "The pleasant smoke of a campfire drifts in the air from somewhere nearby."
+      },
+      {
+        "spell_id": 1331725,
+        "name": "Camper's Lure",
+        "description_lang": "When applied to your fishing pole, increases Fishing by $ec1 for 5 minutes.",
+        "aura_description_lang": ""
+      }
+    ],
+    "camping_hotfixes": [
+      {
+        "date": "2026-11-10",
+        "post_id": 30849309,
+        "note": "Journeyman Campfire Kit now requires Cooking 90 to place (was 140)"
+      },
+      {
+        "date": "2026-11-16",
+        "post_id": 30941234,
+        "note": "Fishing Rack provides lures for everyone; Bloated Fish drop chance increased"
+      },
+      {
+        "date": "2026-11-17",
+        "post_id": 30961910,
+        "note": "Cozy Sleeping Bag cannot be used while mounted, can be placed in specific spots like hunter traps, provides Resting aura"
+      },
+      {
+        "date": "2026-11-19",
+        "post_id": 30992551,
+        "note": "Seed Hybridizer re-enabled with adjusted values and failure chance; Scarce Herb Seeds excluded"
+      },
+      {
+        "date": "2026-12-17",
+        "post_id": 31374554,
+        "note": "Fixed an issue where Leader of the Pack and Moonkin Aura were stacking with the Camp Chair camping buff"
+      }
+    ]
+  },
+  "legacy_system": {
+    "source_topic_id": 2359225,
+    "source_article_url": "https://worldofwarcraft.blizzard.com/en-us/news/24307383",
+    "overview": {
+      "hotkey": "Y",
+      "unlock_condition": "Earn your first Legacy Point (typically level 25, 150 in a non-gathering primary profession, or exploring the entire world map)",
+      "account_wide_points": true,
+      "per_character_spend_cap_launch": 16,
+      "max_points_single_character": 29,
+      "total_legacy_challenges_launch": 65,
+      "hardcore_specific_challenges_planned": 12,
+      "hardcore_isolation_rule": "Legacy Challenges earned in Hardcore carry over to other rulesets, but non-Hardcore Legacy Points do NOT carry into Hardcore"
+    },
+    "legacy_challenges_breakdown": [
+      {
+        "category": "Classes",
+        "points": 27,
+        "criteria": "Reach level 25, 45, and 60 on each of the 9 classes (9 x 3 = 27)"
+      },
+      {
+        "category": "Tradeskills",
+        "points": 18,
+        "criteria": "Reach 150, 225, and 300 skill in each of the 6 non-gathering primary professions (6 x 3 = 18)"
+      },
+      {
+        "category": "Player vs. Player",
+        "points": 12,
+        "criteria": "Ranks 3, 7, 10, 13, 14 (5 pts) + Exalted with each of 4 BG reputations (4 pts) + Field of Honor PvP Season Journey Weeks 4, 7, 10 (3 pts)"
+      },
+      {
+        "category": "Adventure",
+        "points": 2,
+        "criteria": "Explore entire world map on one character (1 pt) + Complete Lord Valthalak dungeon set questline (1 pt)"
+      },
+      {
+        "category": "Dungeons",
+        "points": 3,
+        "criteria": "Defeat final boss in all Lv15-25 dungeons (1 pt), all Lv26-45 dungeons (1 pt), all Lv46-60 dungeons (1 pt)"
+      },
+      {
+        "category": "Raids",
+        "points": 3,
+        "criteria": "Defeat Onyxia (1 pt), all 13 Hyjal Summit bosses (1 pt), all 8 Barrow Deeps bosses (1 pt)"
+      }
+    ],
+    "trait_system_db2": [
+      {
+        "ID": "45",
+        "Flags": "0",
+        "WidgetSetID": "0",
+        "TraitChangeSpell": "0",
+        "ItemID": "0",
+        "VariationType": "0"
+      }
+    ],
+    "legacy_perk_trees_db2": [
+      {
+        "trait_tree_id": 1118,
+        "branch_name": "Unused / Root Placeholder (TraitSystemID=45, 0 nodes)",
+        "trait_system_id": 45,
+        "node_count": 0,
+        "nodes": []
+      },
+      {
+        "trait_tree_id": 1187,
+        "branch_name": "Professions",
+        "trait_system_id": 45,
+        "node_count": 9,
+        "nodes": [
+          {
+            "trait_node_id": 110290,
+            "pos_x": 2400,
+            "pos_y": 1750,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136841,
+                "max_ranks": 5,
+                "node_entry_type": 1,
+                "trait_definition_id": 141604,
+                "spell_id": 1225451,
+                "name": "Working Overtime",
+                "description_lang": "Increases your chance to gain a skill increase from using any primary, secondary, or class-based tradeskill by $s1%.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 657,
+                    "base_points_f": 10.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110291,
+            "pos_x": 2400,
+            "pos_y": 2650,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136848,
+                "max_ranks": 5,
+                "node_entry_type": 1,
+                "trait_definition_id": 141611,
+                "spell_id": 1225435,
+                "name": "Bountiful Harvest",
+                "description_lang": "You are $s1% more likely to discover Scarce materials from Mining, Herbalism, and Skinning.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 100.0,
+                    "misc_value_0": 0
+                  },
+                  {
+                    "effect_index": 1,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": -10.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110289,
+            "pos_x": 3300,
+            "pos_y": 850,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136850,
+                "max_ranks": 5,
+                "node_entry_type": 1,
+                "trait_definition_id": 141613,
+                "spell_id": 1225457,
+                "name": "Master Chef",
+                "description_lang": "Your cooking recipes have a $s1% chance to create an extra result.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 30.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110286,
+            "pos_x": 3300,
+            "pos_y": 1750,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136843,
+                "max_ranks": 2,
+                "node_entry_type": 1,
+                "trait_definition_id": 141606,
+                "spell_id": 1225459,
+                "name": "Bartering",
+                "description_lang": "Reduces the gold price of items from all vendors by $s1%.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 620,
+                    "base_points_f": -10.0,
+                    "misc_value_0": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110292,
+            "pos_x": 3300,
+            "pos_y": 2650,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136842,
+                "max_ranks": 3,
+                "node_entry_type": 1,
+                "trait_definition_id": 141605,
+                "spell_id": 1225456,
+                "name": "Performance Bonus",
+                "description_lang": "You have a $s1% chance to receive 100% increased Merchant's Favor when you turn in a crate to the Azeroth Commerce Authority or Durotar Supply and Logistics.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 15.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110293,
+            "pos_x": 3300,
+            "pos_y": 3550,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136849,
+                "max_ranks": 2,
+                "node_entry_type": 1,
+                "trait_definition_id": 141612,
+                "spell_id": 1225455,
+                "name": "Luremaster",
+                "description_lang": "While fishing with a Lure active, you have a $s1% chance to catch an extra fish.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 50.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110284,
+            "pos_x": 4200,
+            "pos_y": 1750,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136844,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 141607,
+                "spell_id": 1225469,
+                "name": "Dedicated Study",
+                "description_lang": "Increases your skill by 1 in your lowest tradeskill among your Primary and Secondary tradeskills. If you have already reached 300 skill in your two current Primary Tradeskills and all three Secondary Tradeskills, you will gain $s1 of a random Elemental Essence.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 3,
+                    "effect_aura": 0,
+                    "base_points_f": 3.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 113508,
+            "pos_x": 4200,
+            "pos_y": 2650,
+            "type": 0,
+            "flags": 10,
+            "entries": [
+              {
+                "trait_node_entry_id": 140814,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 145487,
+                "spell_id": 1317256,
+                "name": "Unknown",
+                "description_lang": "To be added in a future update.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 3,
+                    "effect_aura": 0,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 113506,
+            "pos_x": 5100,
+            "pos_y": 2650,
+            "type": 0,
+            "flags": 10,
+            "entries": [
+              {
+                "trait_node_entry_id": 140812,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 145485,
+                "spell_id": 1317256,
+                "name": "Unknown",
+                "description_lang": "To be added in a future update.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 3,
+                    "effect_aura": 0,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "trait_tree_id": 1188,
+        "branch_name": "Adventure",
+        "trait_system_id": 45,
+        "node_count": 9,
+        "nodes": [
+          {
+            "trait_node_id": 110301,
+            "pos_x": 2400,
+            "pos_y": 1750,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136855,
+                "max_ranks": 5,
+                "node_entry_type": 1,
+                "trait_definition_id": 141618,
+                "spell_id": 1225478,
+                "name": "Well Rested",
+                "description_lang": "Your rested experience accumulates $s1% faster and your rested experience cap is increased by $s2%.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 386,
+                    "base_points_f": 20.0,
+                    "misc_value_0": 0
+                  },
+                  {
+                    "effect_index": 1,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 20.0,
+                    "misc_value_0": 0
+                  },
+                  {
+                    "effect_index": 2,
+                    "effect": 6,
+                    "effect_aura": 656,
+                    "base_points_f": 20.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110296,
+            "pos_x": 2400,
+            "pos_y": 2650,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136864,
+                "max_ranks": 5,
+                "node_entry_type": 1,
+                "trait_definition_id": 141627,
+                "spell_id": 1225472,
+                "name": "Thrill of Adventure",
+                "description_lang": "You gain $s1% of your maximum Health and Mana over $1261483d each time you deliver the killing blow to a non-trivial enemy. Ineffective in dungeons, raids, and battlegrounds.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 5.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110305,
+            "pos_x": 3300,
+            "pos_y": 850,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136861,
+                "max_ranks": 2,
+                "node_entry_type": 1,
+                "trait_definition_id": 141624,
+                "spell_id": 1225477,
+                "name": "High Alert",
+                "description_lang": "Increases your ability to detect nearby targets with Stealth as if your level were increased by ${$m1/5}. Ineffective in Battlegrounds.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 17,
+                    "base_points_f": 10.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110298,
+            "pos_x": 3300,
+            "pos_y": 1750,
+            "type": 1,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136852,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 141615,
+                "spell_id": 1225474,
+                "name": "Talented",
+                "description_lang": "You gain talent points every level starting at level $s1 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 5.0,
+                    "misc_value_0": 0
+                  },
+                  {
+                    "effect_index": 1,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              },
+              {
+                "trait_node_entry_id": 137374,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 142134,
+                "spell_id": 1225474,
+                "name": "Talented",
+                "description_lang": "You gain talent points every level starting at level $s1 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 5.0,
+                    "misc_value_0": 0
+                  },
+                  {
+                    "effect_index": 1,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              },
+              {
+                "trait_node_entry_id": 137373,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 142133,
+                "spell_id": 1225474,
+                "name": "Talented",
+                "description_lang": "You gain talent points every level starting at level $s1 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 5.0,
+                    "misc_value_0": 0
+                  },
+                  {
+                    "effect_index": 1,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              },
+              {
+                "trait_node_entry_id": 137372,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 142132,
+                "spell_id": 1225474,
+                "name": "Talented",
+                "description_lang": "You gain talent points every level starting at level $s1 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 5.0,
+                    "misc_value_0": 0
+                  },
+                  {
+                    "effect_index": 1,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              },
+              {
+                "trait_node_entry_id": 137371,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 142131,
+                "spell_id": 1225474,
+                "name": "Talented",
+                "description_lang": "You gain talent points every level starting at level $s1 instead of starting at level 10, but you still may not have more than 51 total talent points.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 5.0,
+                    "misc_value_0": 0
+                  },
+                  {
+                    "effect_index": 1,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110304,
+            "pos_x": 3300,
+            "pos_y": 2650,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136856,
+                "max_ranks": 3,
+                "node_entry_type": 1,
+                "trait_definition_id": 141619,
+                "spell_id": 1225479,
+                "name": "Field Guide",
+                "description_lang": "Reduces your cooldown on adding Camp features by ${$m1/-36000}%",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 341,
+                    "base_points_f": -900000.0,
+                    "misc_value_0": 97
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110303,
+            "pos_x": 3300,
+            "pos_y": 3550,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136858,
+                "max_ranks": 2,
+                "node_entry_type": 1,
+                "trait_definition_id": 141621,
+                "spell_id": 1225475,
+                "name": "Field Medicine",
+                "description_lang": "Reduces the duration of the Recently Bandaged effect by ${$m1/-1000} sec when you use a bandage. Ineffective in dungeons, raids, and battlegrounds.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": -10000.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 113511,
+            "pos_x": 4200,
+            "pos_y": 1750,
+            "type": 0,
+            "flags": 10,
+            "entries": [
+              {
+                "trait_node_entry_id": 140817,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 145490,
+                "spell_id": 1317256,
+                "name": "Unknown",
+                "description_lang": "To be added in a future update.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 3,
+                    "effect_aura": 0,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110300,
+            "pos_x": 4200,
+            "pos_y": 2650,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136853,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 141616,
+                "spell_id": 1225490,
+                "name": "Frequent Flier",
+                "description_lang": "You receive a $s1% discount on all flight paths, and your flight path mount flies $s2% faster.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 620,
+                    "base_points_f": -50.0,
+                    "misc_value_0": 4
+                  },
+                  {
+                    "effect_index": 1,
+                    "effect": 6,
+                    "effect_aura": 388,
+                    "base_points_f": 20.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 113510,
+            "pos_x": 5100,
+            "pos_y": 1750,
+            "type": 0,
+            "flags": 10,
+            "entries": [
+              {
+                "trait_node_entry_id": 140816,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 145489,
+                "spell_id": 1317256,
+                "name": "Unknown",
+                "description_lang": "To be added in a future update.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 3,
+                    "effect_aura": 0,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "trait_tree_id": 1189,
+        "branch_name": "Resourcefulness",
+        "trait_system_id": 45,
+        "node_count": 9,
+        "nodes": [
+          {
+            "trait_node_id": 110313,
+            "pos_x": 2400,
+            "pos_y": 1750,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136867,
+                "max_ranks": 3,
+                "node_entry_type": 1,
+                "trait_definition_id": 141630,
+                "spell_id": 1225499,
+                "name": "Gourmand",
+                "description_lang": "Increases the duration of beneficial effects from eating food by $s1%.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 100.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110315,
+            "pos_x": 2400,
+            "pos_y": 2650,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136866,
+                "max_ranks": 2,
+                "node_entry_type": 1,
+                "trait_definition_id": 141629,
+                "spell_id": 1225500,
+                "name": "The Quick and the Dead",
+                "description_lang": "Increases movement speed while dead by $s1% and your helpful spells and abilities cost no resources for ${$m2/60000} min after being resurrected or until you enter combat.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 10.0,
+                    "misc_value_0": 0
+                  },
+                  {
+                    "effect_index": 1,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 120000.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110318,
+            "pos_x": 2400,
+            "pos_y": 3550,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136865,
+                "max_ranks": 5,
+                "node_entry_type": 1,
+                "trait_definition_id": 141628,
+                "spell_id": 1225497,
+                "name": "Reinforce",
+                "description_lang": "You take $s1% less durability loss when you die.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 338,
+                    "base_points_f": 20.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110319,
+            "pos_x": 3300,
+            "pos_y": 850,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136869,
+                "max_ranks": 5,
+                "node_entry_type": 1,
+                "trait_definition_id": 141632,
+                "spell_id": 1225501,
+                "name": "For Great Honor",
+                "description_lang": "Increases Honor Points gained by $s1%.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 349,
+                    "base_points_f": 10.0,
+                    "misc_value_0": 1792
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110316,
+            "pos_x": 3300,
+            "pos_y": 1750,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136870,
+                "max_ranks": 2,
+                "node_entry_type": 1,
+                "trait_definition_id": 141633,
+                "spell_id": 1225502,
+                "name": "Permanence",
+                "description_lang": "Your class abilities which grant long-duration stat or attribute benefits to all party or raid members last $s1% longer, and the benefits you gain from resting at a camp last $s2% longer.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 100.0,
+                    "misc_value_0": 0
+                  },
+                  {
+                    "effect_index": 1,
+                    "effect": 6,
+                    "effect_aura": 4,
+                    "base_points_f": 50.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110314,
+            "pos_x": 3300,
+            "pos_y": 3550,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136868,
+                "max_ranks": 5,
+                "node_entry_type": 1,
+                "trait_definition_id": 141631,
+                "spell_id": 1225485,
+                "name": "Diplomat",
+                "description_lang": "Increases your reputation gains by $s1%.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 156,
+                    "base_points_f": 10.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 113513,
+            "pos_x": 4200,
+            "pos_y": 1750,
+            "type": 0,
+            "flags": 10,
+            "entries": [
+              {
+                "trait_node_entry_id": 140819,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 145492,
+                "spell_id": 1317256,
+                "name": "Unknown",
+                "description_lang": "To be added in a future update.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 3,
+                    "effect_aura": 0,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 110309,
+            "pos_x": 4200,
+            "pos_y": 2650,
+            "type": 0,
+            "flags": 8,
+            "entries": [
+              {
+                "trait_node_entry_id": 136871,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 141634,
+                "spell_id": 1225503,
+                "name": "Reagent Economy",
+                "description_lang": "Your class abilities no longer require reagents purchaseable from vendors.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 6,
+                    "effect_aura": 215,
+                    "base_points_f": 50.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "trait_node_id": 113512,
+            "pos_x": 5100,
+            "pos_y": 1750,
+            "type": 0,
+            "flags": 10,
+            "entries": [
+              {
+                "trait_node_entry_id": 140818,
+                "max_ranks": 1,
+                "node_entry_type": 1,
+                "trait_definition_id": 145491,
+                "spell_id": 1317256,
+                "name": "Unknown",
+                "description_lang": "To be added in a future update.",
+                "subtext_lang": null,
+                "spell_effects": [
+                  {
+                    "effect_index": 0,
+                    "effect": 3,
+                    "effect_aura": 0,
+                    "base_points_f": 0.0,
+                    "misc_value_0": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "legacy_trait_edges_db2": [
+      {
+        "ID": "131716",
+        "VisualStyle": "1",
+        "LeftTraitNodeID": "110291",
+        "RightTraitNodeID": "110292",
+        "Type": "2"
+      },
+      {
+        "ID": "131717",
+        "VisualStyle": "1",
+        "LeftTraitNodeID": "110286",
+        "RightTraitNodeID": "110284",
+        "Type": "2"
+      },
+      {
+        "ID": "131718",
+        "VisualStyle": "1",
+        "LeftTraitNodeID": "110304",
+        "RightTraitNodeID": "110300",
+        "Type": "2"
+      },
+      {
+        "ID": "131719",
+        "VisualStyle": "1",
+        "LeftTraitNodeID": "110301",
+        "RightTraitNodeID": "110298",
+        "Type": "2"
+      },
+      {
+        "ID": "131721",
+        "VisualStyle": "1",
+        "LeftTraitNodeID": "110313",
+        "RightTraitNodeID": "110316",
+        "Type": "2"
+      },
+      {
+        "ID": "131722",
+        "VisualStyle": "1",
+        "LeftTraitNodeID": "110315",
+        "RightTraitNodeID": "110309",
+        "Type": "2"
+      },
+      {
+        "ID": "136550",
+        "VisualStyle": "1",
+        "LeftTraitNodeID": "113508",
+        "RightTraitNodeID": "113506",
+        "Type": "2"
+      },
+      {
+        "ID": "136551",
+        "VisualStyle": "1",
+        "LeftTraitNodeID": "113511",
+        "RightTraitNodeID": "113510",
+        "Type": "2"
+      },
+      {
+        "ID": "136552",
+        "VisualStyle": "1",
+        "LeftTraitNodeID": "113513",
+        "RightTraitNodeID": "113512",
+        "Type": "2"
+      }
+    ],
+    "legacy_trait_conds_db2": [
+      {
+        "ID": "49251",
+        "CondType": "0",
+        "TraitTreeID": "1187",
+        "GrantedRanks": "0",
+        "QuestID": "0",
+        "AchievementID": "0",
+        "SpecSetID": "0",
+        "TraitNodeGroupID": "12440",
+        "TraitNodeID": "0",
+        "TraitNodeEntryID": "0",
+        "TraitCurrencyID": "4225",
+        "SpentAmountRequired": "10",
+        "Flags": "0",
+        "RequiredLevel": "0",
+        "FreeSharedStringID": "0",
+        "SpendMoreSharedStringID": "1318",
+        "TraitCondAccountElementID": "0"
+      },
+      {
+        "ID": "49252",
+        "CondType": "0",
+        "TraitTreeID": "1187",
+        "GrantedRanks": "0",
+        "QuestID": "0",
+        "AchievementID": "0",
+        "SpecSetID": "0",
+        "TraitNodeGroupID": "12440",
+        "TraitNodeID": "0",
+        "TraitNodeEntryID": "0",
+        "TraitCurrencyID": "4225",
+        "SpentAmountRequired": "5",
+        "Flags": "0",
+        "RequiredLevel": "0",
+        "FreeSharedStringID": "0",
+        "SpendMoreSharedStringID": "1318",
+        "TraitCondAccountElementID": "0"
+      },
+      {
+        "ID": "49259",
+        "CondType": "0",
+        "TraitTreeID": "1188",
+        "GrantedRanks": "0",
+        "QuestID": "0",
+        "AchievementID": "0",
+        "SpecSetID": "0",
+        "TraitNodeGroupID": "12449",
+        "TraitNodeID": "0",
+        "TraitNodeEntryID": "0",
+        "TraitCurrencyID": "4225",
+        "SpentAmountRequired": "10",
+        "Flags": "0",
+        "RequiredLevel": "0",
+        "FreeSharedStringID": "0",
+        "SpendMoreSharedStringID": "911",
+        "TraitCondAccountElementID": "0"
+      },
+      {
+        "ID": "49260",
+        "CondType": "0",
+        "TraitTreeID": "1188",
+        "GrantedRanks": "0",
+        "QuestID": "0",
+        "AchievementID": "0",
+        "SpecSetID": "0",
+        "TraitNodeGroupID": "12449",
+        "TraitNodeID": "0",
+        "TraitNodeEntryID": "0",
+        "TraitCurrencyID": "4225",
+        "SpentAmountRequired": "5",
+        "Flags": "0",
+        "RequiredLevel": "0",
+        "FreeSharedStringID": "0",
+        "SpendMoreSharedStringID": "911",
+        "TraitCondAccountElementID": "0"
+      },
+      {
+        "ID": "49263",
+        "CondType": "0",
+        "TraitTreeID": "1189",
+        "GrantedRanks": "0",
+        "QuestID": "0",
+        "AchievementID": "0",
+        "SpecSetID": "0",
+        "TraitNodeGroupID": "12450",
+        "TraitNodeID": "0",
+        "TraitNodeEntryID": "0",
+        "TraitCurrencyID": "4225",
+        "SpentAmountRequired": "10",
+        "Flags": "0",
+        "RequiredLevel": "0",
+        "FreeSharedStringID": "0",
+        "SpendMoreSharedStringID": "1318",
+        "TraitCondAccountElementID": "0"
+      },
+      {
+        "ID": "49264",
+        "CondType": "0",
+        "TraitTreeID": "1189",
+        "GrantedRanks": "0",
+        "QuestID": "0",
+        "AchievementID": "0",
+        "SpecSetID": "0",
+        "TraitNodeGroupID": "12450",
+        "TraitNodeID": "0",
+        "TraitNodeEntryID": "0",
+        "TraitCurrencyID": "4225",
+        "SpentAmountRequired": "5",
+        "Flags": "0",
+        "RequiredLevel": "0",
+        "FreeSharedStringID": "0",
+        "SpendMoreSharedStringID": "1318",
+        "TraitCondAccountElementID": "0"
+      }
+    ],
+    "legacy_trait_currency_db2": [
+      {
+        "ID": "3820",
+        "Type": "2",
+        "CurrencyTypesID": "0",
+        "Flags": "4",
+        "Icon": "0",
+        "PlayerDataElementAccountID": "0",
+        "PlayerDataElementCharacterID": "0",
+        "SourcedMax": "51"
+      },
+      {
+        "ID": "4225",
+        "Type": "2",
+        "CurrencyTypesID": "0",
+        "Flags": "0",
+        "Icon": "135884",
+        "PlayerDataElementAccountID": "0",
+        "PlayerDataElementCharacterID": "0",
+        "SourcedMax": "16"
+      }
+    ],
+    "legacy_trait_costs_db2": [
+      {
+        "InternalName": "",
+        "ID": "4038",
+        "Amount": "1",
+        "TraitCurrencyID": "3820",
+        "CurveID": "0"
+      },
+      {
+        "InternalName": "Tree cost",
+        "ID": "4039",
+        "Amount": "1",
+        "TraitCurrencyID": "3820",
+        "CurveID": "0"
+      },
+      {
+        "InternalName": "Tree cost",
+        "ID": "4040",
+        "Amount": "1",
+        "TraitCurrencyID": "3820",
+        "CurveID": "0"
+      },
+      {
+        "InternalName": "Tree cost",
+        "ID": "4041",
+        "Amount": "1",
+        "TraitCurrencyID": "3820",
+        "CurveID": "0"
+      },
+      {
+        "InternalName": "Tree cost",
+        "ID": "4044",
+        "Amount": "1",
+        "TraitCurrencyID": "3820",
+        "CurveID": "0"
+      },
+      {
+        "InternalName": "Tree cost",
+        "ID": "4114",
+        "Amount": "1",
+        "TraitCurrencyID": "3820",
+        "CurveID": "0"
+      },
+      {
+        "InternalName": "Tree cost",
+        "ID": "4843",
+        "Amount": "1",
+        "TraitCurrencyID": "4225",
+        "CurveID": "0"
+      },
+      {
+        "InternalName": "Tree cost",
+        "ID": "4844",
+        "Amount": "1",
+        "TraitCurrencyID": "4225",
+        "CurveID": "0"
+      },
+      {
+        "InternalName": "1 Legacy Point",
+        "ID": "4845",
+        "Amount": "1",
+        "TraitCurrencyID": "4225",
+        "CurveID": "0"
+      },
+      {
+        "InternalName": "Tree cost",
+        "ID": "4846",
+        "Amount": "1",
+        "TraitCurrencyID": "4225",
+        "CurveID": "0"
+      },
+      {
+        "InternalName": "Node cost",
+        "ID": "4955",
+        "Amount": "1",
+        "TraitCurrencyID": "3820",
+        "CurveID": "0"
+      }
+    ],
+    "legacy_trait_tree_x_currency_db2": [
+      {
+        "ID": "5100",
+        "_Index": "0",
+        "TraitTreeID": "1187",
+        "TraitCurrencyID": "4225"
+      },
+      {
+        "ID": "5101",
+        "_Index": "0",
+        "TraitTreeID": "1188",
+        "TraitCurrencyID": "4225"
+      },
+      {
+        "ID": "5102",
+        "_Index": "0",
+        "TraitTreeID": "1189",
+        "TraitCurrencyID": "4225"
+      }
+    ],
+    "legacy_trait_tree_x_cost_db2": [
+      {
+        "ID": "46",
+        "TraitTreeID": "1187",
+        "TraitCostID": "4843"
+      },
+      {
+        "ID": "47",
+        "TraitTreeID": "1188",
+        "TraitCostID": "4844"
+      },
+      {
+        "ID": "48",
+        "TraitTreeID": "1189",
+        "TraitCostID": "4846"
+      }
+    ],
+    "legacy_rewards_ptr_1602_db2": [
+      {
+        "ID": "1",
+        "Field_12_1_7_70986_000_lang": "",
+        "Field_12_1_7_70986_001_lang": "Join a shootout with your air rifle. You and other players with this rifle can Stun each other. Even keeps score!|n|n|cFFFFFFFFVisit Innkeeper Wiley in Ratchet to claim your reward.|R",
+        "Field_12_1_7_70986_002_lang": "Replica Ironforge Air Rifle",
+        "Field_12_1_7_70986_003": "15",
+        "Field_12_1_7_70986_004": "0",
+        "Field_12_1_7_70986_005": "276236",
+        "Field_12_1_7_70986_006": "96339",
+        "Field_12_1_7_70986_007": "99996",
+        "Field_12_1_7_70986_008": "0",
+        "Field_12_1_7_70986_009": "135614"
+      },
+      {
+        "ID": "2",
+        "Field_12_1_7_70986_000_lang": "Spectral Bear Cub",
+        "Field_12_1_7_70986_001_lang": "Summons a tiny spectral bear cub as your companion.|n|n|cFFFFFFFFVisit Innkeeper Wiley in Ratchet to claim your reward.|R",
+        "Field_12_1_7_70986_002_lang": "Spectral Bear Cub",
+        "Field_12_1_7_70986_003": "25",
+        "Field_12_1_7_70986_004": "0",
+        "Field_12_1_7_70986_005": "277714",
+        "Field_12_1_7_70986_006": "96383",
+        "Field_12_1_7_70986_007": "99997",
+        "Field_12_1_7_70986_008": "0",
+        "Field_12_1_7_70986_009": "294471"
+      },
+      {
+        "ID": "3",
+        "Field_12_1_7_70986_000_lang": "Spectral Bear Tabard",
+        "Field_12_1_7_70986_001_lang": "Show your dedication with this spectral bear-themed tabard.|n|n|cFFFFFFFFVisit Innkeeper Wiley in Ratchet to claim your reward.|R",
+        "Field_12_1_7_70986_002_lang": "Spectral Bear Tabard",
+        "Field_12_1_7_70986_003": "40",
+        "Field_12_1_7_70986_004": "0",
+        "Field_12_1_7_70986_005": "277717",
+        "Field_12_1_7_70986_006": "96384",
+        "Field_12_1_7_70986_007": "99998",
+        "Field_12_1_7_70986_008": "0",
+        "Field_12_1_7_70986_009": "7941423"
+      },
+      {
+        "ID": "4",
+        "Field_12_1_7_70986_000_lang": "Reins of the Spectral Bear",
+        "Field_12_1_7_70986_001_lang": "Summons and dismisses an Epic rideable spectral bear mount that moves at 100% increased speed.|n|n|cFFFFFFFFVisit Innkeeper Wiley in Ratchet to claim your reward.|R",
+        "Field_12_1_7_70986_002_lang": "Reins of the Spectral Bear",
+        "Field_12_1_7_70986_003": "55",
+        "Field_12_1_7_70986_004": "0",
+        "Field_12_1_7_70986_005": "277718",
+        "Field_12_1_7_70986_006": "96385",
+        "Field_12_1_7_70986_007": "99999",
+        "Field_12_1_7_70986_008": "0",
+        "Field_12_1_7_70986_009": "3753812"
+      }
+    ],
+    "legacy_hotfixes": [
+      {
+        "date": "2026-11-13",
+        "post_id": 30899768,
+        "note": "Quick and the Dead reduces Divine Spirit mana cost; Balnazzar counts toward Master Spelunker"
+      },
+      {
+        "date": "2026-11-17",
+        "post_id": 30961910,
+        "note": "Reagent Economy should no longer randomly stop working"
+      },
+      {
+        "date": "2026-11-25",
+        "post_id": 31066529,
+        "note": "Fixed PvP Legacy achievements when already Exalted; Lord Valthalak Laid to Rest grants Legacy credit; Reinforce reduces durability loss by 8/16/24/32/40%; Quick and the Dead makes Shadowform, Moonkin Form, Travel Form, Trueshot Aura free"
+      },
+      {
+        "date": "2026-12-17",
+        "post_id": 31374554,
+        "note": "Fixed Conquerer of the Deeps credit for Del'lynar Songwood and Sonya Darkhallow"
+      }
+    ]
+  },
+  "realmless_architecture_and_rulesets": {
+    "sources": [
+      "Topic 2357001",
+      "Topic 2389502",
+      "Topic 2408781",
+      "Topic 2400000",
+      "Topic 2394974",
+      "Topic 2452142",
+      "Topic 2453136"
+    ],
+    "architecture_summary": "Realmless regional ecosystems organized by Ruleset rather than traditional server lists. Grouping, guilds, dungeons, and raids are scoped to same Ruleset + same Faction; Battlegrounds match cross-ruleset except Hardcore.",
+    "rulesets": [
+      {
+        "name": "Normal",
+        "status": "Live (Launch Nov 4, 2026)",
+        "pvp_flag": "Opt-in",
+        "both_factions_allowed": true
+      },
+      {
+        "name": "PvP",
+        "status": "Live (Launch Nov 4, 2026)",
+        "pvp_flag": "Open-world PvP enabled",
+        "both_factions_allowed": false,
+        "faction_lock_and_balance": "Single-faction lock per ruleset; Nov 10 update (Topic 2408781) tightened regional creation restrictions toward ~50/50 faction balance (previously ~55/45)"
+      },
+      {
+        "name": "Roleplay",
+        "status": "Live (Launch Nov 4, 2026)",
+        "pvp_flag": "Opt-in",
+        "rp_naming_and_behavior_rules": true,
+        "both_factions_allowed": true
+      },
+      {
+        "name": "Roleplay-PvP",
+        "status": "Live (Added Oct 22 Topic 2389502)",
+        "pvp_flag": "Open-world PvP enabled",
+        "rp_naming_and_behavior_rules": true,
+        "both_factions_allowed": false
+      },
+      {
+        "name": "Hardcore",
+        "status": "PTR 1.60.2 testing (Dec 16 Topic 2453136); Launching 2027-02-04 15:00 PST",
+        "pvp_flag": "Opt-in (/pvp) only; BGs disabled",
+        "both_factions_allowed": true,
+        "special_rules": [
+          "Permadeath (Spirit Healers cannot resurrect; free ghost transfer to non-Hardcore)",
+          "Self-Found mode option",
+          "24-hour dungeon lockouts below Lv60",
+          "Separate Legacy slate"
+        ]
+      }
+    ],
+    "experience_presets_and_visuals": {
+      "presets": [
+        "Classic (SD models, quest POI off, one-bag off, transmog off, camera turn binds, Classic UI)",
+        "Enhanced (HD models, quest POI on, one-bag on, transmog on, strafe binds, centralized UI)"
+      ],
+      "character_naming": "Two-name system (main name + secondary name); secondary name can be hidden on nameplates",
+      "preferred_online_language": "Options > Languages and Social (account-wide, 24-hour cooldown)",
+      "skyborne_sd_models": "Added on PTR 1.60.2 via CreatureDisplayInfoAltVariant DB2 (17 rows)",
+      "gamepad_support": "Available in beta state"
+    },
+    "game_mode_db2": [
+      {
+        "ID": "4",
+        "Tag": "wfhc",
+        "Field_1_15_7_59856_001": "",
+        "Field_1_15_7_59856_002": "",
+        "SeasonID": "140",
+        "LogoFileDataID": "6366096",
+        "Field_12_0_0_63724_005": "136",
+        "Field_12_0_0_63724_006": "-4",
+        "Field_12_0_0_63724_007": "0",
+        "Flags": "0",
+        "Field_12_0_0_63724_009": "0",
+        "Field_12_0_0_63724_010": "6647048",
+        "Field_12_0_0_63534_012": "1503"
+      },
+      {
+        "ID": "8",
+        "Tag": "standard",
+        "Field_1_15_7_59856_001": "",
+        "Field_1_15_7_59856_002": "",
+        "SeasonID": "0",
+        "LogoFileDataID": "0",
+        "Field_12_0_0_63724_005": "0",
+        "Field_12_0_0_63724_006": "0",
+        "Field_12_0_0_63724_007": "0",
+        "Flags": "1",
+        "Field_12_0_0_63724_009": "0",
+        "Field_12_0_0_63724_010": "0",
+        "Field_12_0_0_63534_012": "8191"
+      },
+      {
+        "ID": "14",
+        "Tag": "wf",
+        "Field_1_15_7_59856_001": "",
+        "Field_1_15_7_59856_002": "",
+        "SeasonID": "136",
+        "LogoFileDataID": "0",
+        "Field_12_0_0_63724_005": "136",
+        "Field_12_0_0_63724_006": "-4",
+        "Field_12_0_0_63724_007": "0",
+        "Flags": "0",
+        "Field_12_0_0_63724_009": "0",
+        "Field_12_0_0_63724_010": "0",
+        "Field_12_0_0_63534_012": "1503"
+      },
+      {
+        "ID": "15",
+        "Tag": "wf",
+        "Field_1_15_7_59856_001": "",
+        "Field_1_15_7_59856_002": "",
+        "SeasonID": "137",
+        "LogoFileDataID": "0",
+        "Field_12_0_0_63724_005": "136",
+        "Field_12_0_0_63724_006": "-4",
+        "Field_12_0_0_63724_007": "0",
+        "Flags": "0",
+        "Field_12_0_0_63724_009": "0",
+        "Field_12_0_0_63724_010": "0",
+        "Field_12_0_0_63534_012": "1503"
+      },
+      {
+        "ID": "16",
+        "Tag": "wf",
+        "Field_1_15_7_59856_001": "",
+        "Field_1_15_7_59856_002": "",
+        "SeasonID": "138",
+        "LogoFileDataID": "0",
+        "Field_12_0_0_63724_005": "136",
+        "Field_12_0_0_63724_006": "-4",
+        "Field_12_0_0_63724_007": "0",
+        "Flags": "0",
+        "Field_12_0_0_63724_009": "0",
+        "Field_12_0_0_63724_010": "0",
+        "Field_12_0_0_63534_012": "1503"
+      },
+      {
+        "ID": "18",
+        "Tag": "wf",
+        "Field_1_15_7_59856_001": "",
+        "Field_1_15_7_59856_002": "",
+        "SeasonID": "139",
+        "LogoFileDataID": "0",
+        "Field_12_0_0_63724_005": "136",
+        "Field_12_0_0_63724_006": "-4",
+        "Field_12_0_0_63724_007": "0",
+        "Flags": "0",
+        "Field_12_0_0_63724_009": "0",
+        "Field_12_0_0_63724_010": "0",
+        "Field_12_0_0_63534_012": "1503"
+      }
+    ],
+    "cfg_game_rules_row_count": 233,
+    "cfg_game_rules_db2": [
+      {
+        "ID": "1",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "2",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "88",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "89",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "93",
+        "RuleValue": "3",
+        "RuleType": "0"
+      },
+      {
+        "ID": "98",
+        "RuleValue": "2",
+        "RuleType": "0"
+      },
+      {
+        "ID": "109",
+        "RuleValue": "3",
+        "RuleType": "2"
+      },
+      {
+        "ID": "154",
+        "RuleValue": "2",
+        "RuleType": "2"
+      },
+      {
+        "ID": "200",
+        "RuleValue": "3",
+        "RuleType": "1"
+      },
+      {
+        "ID": "207",
+        "RuleValue": "1",
+        "RuleType": "1"
+      },
+      {
+        "ID": "6",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "9",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "10",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "11",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "12",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "13",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "14",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "17",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "22",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "27",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "28",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "29",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "30",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "31",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "32",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "33",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "34",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "35",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "36",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "37",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "38",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "39",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "40",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "41",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "42",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "43",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "44",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "45",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "46",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "47",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "48",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "49",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "50",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "51",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "52",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "53",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "54",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "55",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "56",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "57",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "58",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "59",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "60",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "61",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "62",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "63",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "64",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "65",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "66",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "67",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "68",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "69",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "70",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "71",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "72",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "73",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "74",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "75",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "76",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "77",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "78",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "79",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "80",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "81",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "82",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "83",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "84",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "85",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "86",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "87",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "94",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "102",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "108",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "113",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "114",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "115",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "116",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "119",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "129",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "130",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "131",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "132",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "133",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "135",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "137",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "145",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "146",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "147",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "148",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "149",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "150",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "151",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "155",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "156",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "157",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "159",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "160",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "161",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "162",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "163",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "164",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "165",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "174",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "212",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "217",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "219",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "220",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "231",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "235",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "249",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "251",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "264",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "266",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "268",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "279",
+        "RuleValue": "1",
+        "RuleType": "0"
+      },
+      {
+        "ID": "3",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "4",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "5",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "7",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "8",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "15",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "16",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "18",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "19",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "20",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "21",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "23",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "24",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "25",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "26",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "91",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "92",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "95",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "96",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "97",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "99",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "100",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "101",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "103",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "104",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "105",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "106",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "107",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "139",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "140",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "172",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "213",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "214",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "216",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "221",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "222",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "223",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "224",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "225",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "234",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "240",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "262",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "267",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "276",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "277",
+        "RuleValue": "0",
+        "RuleType": "0"
+      },
+      {
+        "ID": "112",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "142",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "143",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "153",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "169",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "180",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "181",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "182",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "195",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "197",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "206",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "209",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "227",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "229",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "232",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "233",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "237",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "241",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "243",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "244",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "245",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "252",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "253",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "257",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "259",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "263",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "265",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "271",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "275",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "280",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "281",
+        "RuleValue": "0",
+        "RuleType": "2"
+      },
+      {
+        "ID": "90",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "173",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "177",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "198",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "204",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "210",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "211",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "215",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "218",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "226",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "228",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "230",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "236",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "238",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "239",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "242",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "246",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "247",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "248",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "254",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "255",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "256",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "260",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "269",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "270",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "272",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "273",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "274",
+        "RuleValue": "1",
+        "RuleType": "2"
+      },
+      {
+        "ID": "199",
+        "RuleValue": "3",
+        "RuleType": "0"
+      },
+      {
+        "ID": "190",
+        "RuleValue": "2",
+        "RuleType": "0"
+      },
+      {
+        "ID": "208",
+        "RuleValue": "1",
+        "RuleType": "1"
+      },
+      {
+        "ID": "261",
+        "RuleValue": "1",
+        "RuleType": "1"
+      }
+    ]
+  },
+  "pvp_progression_and_battlegrounds": {
+    "sources": [
+      "Topic 2375129",
+      "Topic 2375228",
+      "Topic 2429074",
+      "Topic 2450860"
+    ],
+    "currencies_db2": [
+      {
+        "ID": "1792",
+        "Name_lang": "Honor Points",
+        "Description_lang": "Honor is gained by killing members of the opposite faction in PvP combat. You can use honor points to purchase special items.",
+        "CategoryID": "2",
+        "InventoryIconFileID": "0",
+        "SpellWeight": "0",
+        "SpellCategory": "0",
+        "MaxQty": "25000",
+        "MaxEarnablePerWeek": "0",
+        "Quality": "1",
+        "FactionID": "0",
+        "ItemGroupSoundsID": "0",
+        "XpQuestDifficulty": "0",
+        "AwardConditionID": "0",
+        "MaxQtyWorldStateID": "0",
+        "RechargingAmountPerCycle": "0",
+        "RechargingCycleDurationMS": "0",
+        "WarbondTransferPercentage": "0",
+        "MaxQtyCurveID": "0",
+        "OrderIndex": "0",
+        "RecraftReagentCountPercentage": "0",
+        "OrderSource": "0",
+        "MCRCurrencyID": "0",
+        "Flags_0": "2097152",
+        "Flags_1": "0"
+      },
+      {
+        "ID": "3468",
+        "Name_lang": "Rank Points",
+        "Description_lang": "Rank points are gained by completing tasks given in Gadgetzan or participating in battlegrounds. Rank points increase your PvP Rank which grants you access to purchase special items.",
+        "CategoryID": "2",
+        "InventoryIconFileID": "2022762",
+        "SpellWeight": "0",
+        "SpellCategory": "0",
+        "MaxQty": "0",
+        "MaxEarnablePerWeek": "0",
+        "Quality": "1",
+        "FactionID": "2800",
+        "ItemGroupSoundsID": "0",
+        "XpQuestDifficulty": "0",
+        "AwardConditionID": "0",
+        "MaxQtyWorldStateID": "0",
+        "RechargingAmountPerCycle": "0",
+        "RechargingCycleDurationMS": "0",
+        "WarbondTransferPercentage": "0",
+        "MaxQtyCurveID": "0",
+        "OrderIndex": "0",
+        "RecraftReagentCountPercentage": "0",
+        "OrderSource": "0",
+        "MCRCurrencyID": "0",
+        "Flags_0": "33562632",
+        "Flags_1": "4"
+      },
+      {
+        "ID": "3473",
+        "Name_lang": "Renown - PvP Rank",
+        "Description_lang": "[DNT]",
+        "CategoryID": "142",
+        "InventoryIconFileID": "0",
+        "SpellWeight": "0",
+        "SpellCategory": "0",
+        "MaxQty": "14",
+        "MaxEarnablePerWeek": "0",
+        "Quality": "0",
+        "FactionID": "0",
+        "ItemGroupSoundsID": "0",
+        "XpQuestDifficulty": "0",
+        "AwardConditionID": "0",
+        "MaxQtyWorldStateID": "0",
+        "RechargingAmountPerCycle": "0",
+        "RechargingCycleDurationMS": "0",
+        "WarbondTransferPercentage": "0",
+        "MaxQtyCurveID": "102601",
+        "OrderIndex": "0",
+        "RecraftReagentCountPercentage": "0",
+        "OrderSource": "0",
+        "MCRCurrencyID": "0",
+        "Flags_0": "68943872",
+        "Flags_1": "64"
+      }
+    ],
+    "pvp_season_db2": [
+      {
+        "ID": "36",
+        "MilestoneSeason": "1",
+        "AllianceAchievementID": "0",
+        "HordeAchievementID": "0"
+      }
+    ],
+    "battlemaster_list_db2": [
+      {
+        "ID": "1",
+        "Name_lang": "Alterac Valley",
+        "GameType_lang": "",
+        "ShortDescription_lang": "Hidden within the Alterac Mountains, Alterac Valley is the home of Thrall's own clan of orcs, the Frostwolves. The Stormpike dwarves have established a foothold in the valley and seek to plumb its depths for riches, and links to their ancestral past. The territorial Frostwolves, unwilling to suffer the dwarven incursion, have rallied an army... an army eager for righteous slaughter.",
+        "LongDescription_lang": "Hidden within the Alterac Mountains, Alterac Valley is the home of Thrall's own clan of orcs, the Frostwolves. The Stormpike dwarves have established a foothold in the valley and seek to plumb its depths for riches, and links to their ancestral past. The territorial Frostwolves, unwilling to suffer the dwarven incursion, have rallied an army... an army eager for righteous slaughter.",
+        "InstanceType": "3",
+        "PvpType": "0",
+        "MinLevel": "51",
+        "MaxLevel": "60",
+        "RatedPlayers": "0",
+        "MinPlayers": "10",
+        "MaxPlayers": "40",
+        "GroupsAllowed": "1",
+        "MaxGroupSize": "5",
+        "HolidayWorldState": "1941",
+        "Flags": "16",
+        "IconFileDataID": "136324",
+        "Required_Player_Condition_ID": "68236"
+      },
+      {
+        "ID": "2",
+        "Name_lang": "Warsong Gulch",
+        "GameType_lang": "",
+        "ShortDescription_lang": "A valley bordering Ashenvale Forest and the Barrens, Warsong Gulch hosts a constant battle between the Horde and the Alliance. Orcs use their Warsong Mill to cut lumber reaped from Ashenvale, provoking the night elves of Silverwing Hold. Eager to aid their allies, members of every race in Azeroth rush to the Gulch to lend sword, or spell, to the conflict.",
+        "LongDescription_lang": "A valley bordering Ashenvale Forest and the Barrens, Warsong Gulch hosts a constant battle between the Horde and the Alliance. Orcs use their Warsong Mill to cut lumber reaped from Ashenvale, provoking the night elves of Silverwing Hold. Eager to aid their allies, members of every race in Azeroth rush to the Gulch to lend sword, or spell, to the conflict.",
+        "InstanceType": "3",
+        "PvpType": "0",
+        "MinLevel": "10",
+        "MaxLevel": "60",
+        "RatedPlayers": "0",
+        "MinPlayers": "1",
+        "MaxPlayers": "10",
+        "GroupsAllowed": "1",
+        "MaxGroupSize": "10",
+        "HolidayWorldState": "1942",
+        "Flags": "24",
+        "IconFileDataID": "0",
+        "Required_Player_Condition_ID": "69758"
+      },
+      {
+        "ID": "3",
+        "Name_lang": "Arathi Basin",
+        "GameType_lang": "",
+        "ShortDescription_lang": "The Arathi Basin is one of the main staging points of war between the Humans and the Forsaken in Azeroth. The League of Arathor seek to reclaim lost lands for their benefactors in Stormwind, while the Defilers – elite troopers under the watchful eye of Varimathras – seek to sever the vital connection between the Humans and their Dwarven allies to the south.",
+        "LongDescription_lang": "The Arathi Basin is one of the main staging points of war between the Humans and the Forsaken in Azeroth. The League of Arathor seek to reclaim lost lands for their benefactors in Stormwind, while the Defilers – elite troopers under the watchful eye of Varimathras – seek to sever the vital connection between the Humans and their Dwarven allies to the south.",
+        "InstanceType": "3",
+        "PvpType": "0",
+        "MinLevel": "20",
+        "MaxLevel": "60",
+        "RatedPlayers": "0",
+        "MinPlayers": "1",
+        "MaxPlayers": "15",
+        "GroupsAllowed": "1",
+        "MaxGroupSize": "15",
+        "HolidayWorldState": "1943",
+        "Flags": "24",
+        "IconFileDataID": "0",
+        "Required_Player_Condition_ID": "68238"
+      },
+      {
+        "ID": "32",
+        "Name_lang": "Random Battleground",
+        "GameType_lang": "",
+        "ShortDescription_lang": "",
+        "LongDescription_lang": "",
+        "InstanceType": "3",
+        "PvpType": "0",
+        "MinLevel": "10",
+        "MaxLevel": "60",
+        "RatedPlayers": "0",
+        "MinPlayers": "5",
+        "MaxPlayers": "10",
+        "GroupsAllowed": "1",
+        "MaxGroupSize": "5",
+        "HolidayWorldState": "0",
+        "Flags": "0",
+        "IconFileDataID": "525915",
+        "Required_Player_Condition_ID": "0"
+      },
+      {
+        "ID": "901",
+        "Name_lang": "Random Epic Battleground",
+        "GameType_lang": "",
+        "ShortDescription_lang": "",
+        "LongDescription_lang": "",
+        "InstanceType": "3",
+        "PvpType": "0",
+        "MinLevel": "10",
+        "MaxLevel": "60",
+        "RatedPlayers": "0",
+        "MinPlayers": "5",
+        "MaxPlayers": "10",
+        "GroupsAllowed": "1",
+        "MaxGroupSize": "5",
+        "HolidayWorldState": "0",
+        "Flags": "0",
+        "IconFileDataID": "525915",
+        "Required_Player_Condition_ID": "0"
+      },
+      {
+        "ID": "1122",
+        "Name_lang": "Battle for Blackrock",
+        "GameType_lang": "",
+        "ShortDescription_lang": "[PH] Blackrock PvP - Short Description",
+        "LongDescription_lang": "[PH] Blackrock PvP - Long Description",
+        "InstanceType": "3",
+        "PvpType": "0",
+        "MinLevel": "50",
+        "MaxLevel": "60",
+        "RatedPlayers": "0",
+        "MinPlayers": "8",
+        "MaxPlayers": "15",
+        "GroupsAllowed": "1",
+        "MaxGroupSize": "15",
+        "HolidayWorldState": "0",
+        "Flags": "0",
+        "IconFileDataID": "0",
+        "Required_Player_Condition_ID": "123876"
+      },
+      {
+        "ID": "1157",
+        "Name_lang": "Darkspear Islands",
+        "GameType_lang": "",
+        "ShortDescription_lang": "",
+        "LongDescription_lang": "Off the coast of Kalimdor are the storm-torn islands of the Darkspear tribe. These islands are coveted by the trolls for their spiritual significance - but the encroaching Alliance seek to gain a foothold off the coast of Durotar.",
+        "InstanceType": "3",
+        "PvpType": "0",
+        "MinLevel": "30",
+        "MaxLevel": "60",
+        "RatedPlayers": "0",
+        "MinPlayers": "8",
+        "MaxPlayers": "15",
+        "GroupsAllowed": "1",
+        "MaxGroupSize": "15",
+        "HolidayWorldState": "29784",
+        "Flags": "24",
+        "IconFileDataID": "462827",
+        "Required_Player_Condition_ID": "158128"
+      },
+      {
+        "ID": "1159",
+        "Name_lang": "Battle for Gilneas",
+        "GameType_lang": "",
+        "ShortDescription_lang": "",
+        "LongDescription_lang": "",
+        "InstanceType": "3",
+        "PvpType": "0",
+        "MinLevel": "0",
+        "MaxLevel": "0",
+        "RatedPlayers": "10",
+        "MinPlayers": "8",
+        "MaxPlayers": "10",
+        "GroupsAllowed": "1",
+        "MaxGroupSize": "5",
+        "HolidayWorldState": "0",
+        "Flags": "0",
+        "IconFileDataID": "0",
+        "Required_Player_Condition_ID": "0"
+      },
+      {
+        "ID": "1169",
+        "Name_lang": "Mak'gora Arena",
+        "GameType_lang": "",
+        "ShortDescription_lang": "",
+        "LongDescription_lang": "",
+        "InstanceType": "4",
+        "PvpType": "1",
+        "MinLevel": "1",
+        "MaxLevel": "60",
+        "RatedPlayers": "5",
+        "MinPlayers": "0",
+        "MaxPlayers": "5",
+        "GroupsAllowed": "1",
+        "MaxGroupSize": "5",
+        "HolidayWorldState": "0",
+        "Flags": "8",
+        "IconFileDataID": "0",
+        "Required_Player_Condition_ID": "0"
+      }
+    ],
+    "pvp_difficulty_db2": [
+      {
+        "ID": "1354",
+        "RangeIndex": "0",
+        "MinLevel": "51",
+        "MaxLevel": "60",
+        "MapID": "30"
+      },
+      {
+        "ID": "1355",
+        "RangeIndex": "0",
+        "MinLevel": "10",
+        "MaxLevel": "19",
+        "MapID": "489"
+      },
+      {
+        "ID": "1356",
+        "RangeIndex": "1",
+        "MinLevel": "20",
+        "MaxLevel": "29",
+        "MapID": "489"
+      },
+      {
+        "ID": "1357",
+        "RangeIndex": "2",
+        "MinLevel": "30",
+        "MaxLevel": "39",
+        "MapID": "489"
+      },
+      {
+        "ID": "1358",
+        "RangeIndex": "3",
+        "MinLevel": "40",
+        "MaxLevel": "49",
+        "MapID": "489"
+      },
+      {
+        "ID": "1359",
+        "RangeIndex": "4",
+        "MinLevel": "50",
+        "MaxLevel": "59",
+        "MapID": "489"
+      },
+      {
+        "ID": "1360",
+        "RangeIndex": "5",
+        "MinLevel": "60",
+        "MaxLevel": "60",
+        "MapID": "489"
+      },
+      {
+        "ID": "1361",
+        "RangeIndex": "0",
+        "MinLevel": "20",
+        "MaxLevel": "29",
+        "MapID": "529"
+      },
+      {
+        "ID": "1362",
+        "RangeIndex": "1",
+        "MinLevel": "30",
+        "MaxLevel": "39",
+        "MapID": "529"
+      },
+      {
+        "ID": "1363",
+        "RangeIndex": "2",
+        "MinLevel": "40",
+        "MaxLevel": "49",
+        "MapID": "529"
+      },
+      {
+        "ID": "1364",
+        "RangeIndex": "3",
+        "MinLevel": "50",
+        "MaxLevel": "59",
+        "MapID": "529"
+      },
+      {
+        "ID": "1365",
+        "RangeIndex": "4",
+        "MinLevel": "60",
+        "MaxLevel": "60",
+        "MapID": "529"
+      },
+      {
+        "ID": "1716",
+        "RangeIndex": "1",
+        "MinLevel": "60",
+        "MaxLevel": "60",
+        "MapID": "2777"
+      },
+      {
+        "ID": "1717",
+        "RangeIndex": "0",
+        "MinLevel": "50",
+        "MaxLevel": "59",
+        "MapID": "2777"
+      },
+      {
+        "ID": "1823",
+        "RangeIndex": "0",
+        "MinLevel": "30",
+        "MaxLevel": "39",
+        "MapID": "2997"
+      },
+      {
+        "ID": "1824",
+        "RangeIndex": "2",
+        "MinLevel": "50",
+        "MaxLevel": "59",
+        "MapID": "2997"
+      },
+      {
+        "ID": "1825",
+        "RangeIndex": "3",
+        "MinLevel": "60",
+        "MaxLevel": "60",
+        "MapID": "2997"
+      },
+      {
+        "ID": "1826",
+        "RangeIndex": "0",
+        "MinLevel": "10",
+        "MaxLevel": "19",
+        "MapID": "3005"
+      },
+      {
+        "ID": "1827",
+        "RangeIndex": "1",
+        "MinLevel": "20",
+        "MaxLevel": "29",
+        "MapID": "3005"
+      },
+      {
+        "ID": "1828",
+        "RangeIndex": "2",
+        "MinLevel": "30",
+        "MaxLevel": "39",
+        "MapID": "3005"
+      },
+      {
+        "ID": "1829",
+        "RangeIndex": "3",
+        "MinLevel": "40",
+        "MaxLevel": "49",
+        "MapID": "3005"
+      },
+      {
+        "ID": "1830",
+        "RangeIndex": "4",
+        "MinLevel": "50",
+        "MaxLevel": "59",
+        "MapID": "3005"
+      },
+      {
+        "ID": "1831",
+        "RangeIndex": "5",
+        "MinLevel": "60",
+        "MaxLevel": "60",
+        "MapID": "3005"
+      },
+      {
+        "ID": "1879",
+        "RangeIndex": "1",
+        "MinLevel": "40",
+        "MaxLevel": "49",
+        "MapID": "2997"
+      }
+    ],
+    "rank_unlock_table": [
+      {
+        "rank": 1,
+        "unlock": "Tabard"
+      },
+      {
+        "rank": 2,
+        "unlock": "PvP Trinket"
+      },
+      {
+        "rank": 3,
+        "unlock": "Cloaks"
+      },
+      {
+        "rank": 4,
+        "unlock": "Necklace"
+      },
+      {
+        "rank": 5,
+        "unlock": "Combat Potions"
+      },
+      {
+        "rank": 6,
+        "unlock": "Tabard"
+      },
+      {
+        "rank": 7,
+        "unlock": "Battle Standard"
+      },
+      {
+        "rank": 8,
+        "unlock": "Epic Bracers / Epic Belt Upgrade Token (Emboldened Seal)"
+      },
+      {
+        "rank": 9,
+        "unlock": "Epic Boots Upgrade Token"
+      },
+      {
+        "rank": 10,
+        "unlock": "Epic Gloves Upgrade Token"
+      },
+      {
+        "rank": 11,
+        "unlock": "Mounts"
+      },
+      {
+        "rank": 12,
+        "unlock": "Epic Legs / Epic Shoulders Upgrade Token"
+      },
+      {
+        "rank": 13,
+        "unlock": "Epic Chest / Epic Helm Upgrade Token"
+      },
+      {
+        "rank": 14,
+        "unlock": "Epic Weapons (High Warlord / Grand Marshal)"
+      }
+    ],
+    "darkspear_islands_bg": {
+      "format": "15v15",
+      "factions": [
+        "Darkspear Raiders (2798)",
+        "Theramore Expeditionary Force (2799)"
+      ],
+      "mechanics": "Control points + AB-style flag captures"
+    },
+    "post_launch_pvp_updates": [
+      {
+        "date": "2026-11-25",
+        "source": "Topic 2429074",
+        "note": "Alterac Valley objectives/NPC/Lieutenant rep & honor increased, General rush rep/honor reduced, long-match bonus shortened to 20 min (was 60), Generals/Marshals gain 4-stack buff removed per objective captured"
+      },
+      {
+        "date": "2026-12-10",
+        "source": "Hotfix 31279005",
+        "note": "Warsong Gulch flag capture Honor increased to 180 (was 80)"
+      },
+      {
+        "date": "2026-12-15 / 2026-12-16",
+        "source": "Topic 2450860 (Kaivax post 31332354)",
+        "note": "PvP Gear Update: Epic PvP armor adjusted to iLvl 68; Epic PvP chests and legs adjusted to iLvl 70; Rank 14 (High Warlord / Grand Marshal) weapons adjusted to iLvl 68 with stats redistributed toward Stamina."
+      }
+    ]
+  },
+  "economy_banking_stables_and_professions_overhauls": {
+    "bank_bag_slot_prices_db2": [
+      {
+        "slot_number": 1,
+        "cost_copper": 1000,
+        "cost_formatted": "0g 10s 0c"
+      },
+      {
+        "slot_number": 2,
+        "cost_copper": 10000,
+        "cost_formatted": "1g 0s 0c"
+      },
+      {
+        "slot_number": 3,
+        "cost_copper": 100000,
+        "cost_formatted": "10g 0s 0c"
+      },
+      {
+        "slot_number": 4,
+        "cost_copper": 250000,
+        "cost_formatted": "25g 0s 0c"
+      },
+      {
+        "slot_number": 5,
+        "cost_copper": 500000,
+        "cost_formatted": "50g 0s 0c"
+      },
+      {
+        "slot_number": 6,
+        "cost_copper": 1000000,
+        "cost_formatted": "100g 0s 0c"
+      },
+      {
+        "slot_number": 7,
+        "cost_copper": 2000000,
+        "cost_formatted": "200g 0s 0c"
+      },
+      {
+        "slot_number": 8,
+        "cost_copper": 4000000,
+        "cost_formatted": "400g 0s 0c"
+      },
+      {
+        "slot_number": 9,
+        "cost_copper": 999999999,
+        "cost_formatted": "99999g 99s 99c"
+      },
+      {
+        "slot_number": 10,
+        "cost_copper": 999999999,
+        "cost_formatted": "99999g 99s 99c"
+      },
+      {
+        "slot_number": 11,
+        "cost_copper": 999999999,
+        "cost_formatted": "99999g 99s 99c"
+      },
+      {
+        "slot_number": 12,
+        "cost_copper": 999999999,
+        "cost_formatted": "99999g 99s 99c"
+      }
+    ],
+    "stable_slot_prices_db2": [
+      {
+        "slot_number": 1,
+        "cost_copper": 500,
+        "cost_formatted": "0g 5s 0c"
+      },
+      {
+        "slot_number": 2,
+        "cost_copper": 50000,
+        "cost_formatted": "5g 0s 0c"
+      }
+    ],
+    "all_currency_types_db2": [
+      {
+        "ID": "515",
+        "Name_lang": "Darkmoon Prize Ticket",
+        "Description_lang": "Awarded for winning games or doing favors at the Darkmoon Faire.",
+        "CategoryID": "1",
+        "InventoryIconFileID": "134481",
+        "SpellWeight": "0",
+        "SpellCategory": "0",
+        "MaxQty": "0",
+        "MaxEarnablePerWeek": "0",
+        "Quality": "1",
+        "FactionID": "0",
+        "ItemGroupSoundsID": "0",
+        "XpQuestDifficulty": "0",
+        "AwardConditionID": "0",
+        "MaxQtyWorldStateID": "0",
+        "RechargingAmountPerCycle": "0",
+        "RechargingCycleDurationMS": "0",
+        "WarbondTransferPercentage": "0",
+        "MaxQtyCurveID": "0",
+        "OrderIndex": "0",
+        "RecraftReagentCountPercentage": "0",
+        "OrderSource": "0",
+        "MCRCurrencyID": "0",
+        "Flags_0": "2",
+        "Flags_1": "0"
+      },
+      {
+        "ID": "1792",
+        "Name_lang": "Honor Points",
+        "Description_lang": "Honor is gained by killing members of the opposite faction in PvP combat. You can use honor points to purchase special items.",
+        "CategoryID": "2",
+        "InventoryIconFileID": "0",
+        "SpellWeight": "0",
+        "SpellCategory": "0",
+        "MaxQty": "25000",
+        "MaxEarnablePerWeek": "0",
+        "Quality": "1",
+        "FactionID": "0",
+        "ItemGroupSoundsID": "0",
+        "XpQuestDifficulty": "0",
+        "AwardConditionID": "0",
+        "MaxQtyWorldStateID": "0",
+        "RechargingAmountPerCycle": "0",
+        "RechargingCycleDurationMS": "0",
+        "WarbondTransferPercentage": "0",
+        "MaxQtyCurveID": "0",
+        "OrderIndex": "0",
+        "RecraftReagentCountPercentage": "0",
+        "OrderSource": "0",
+        "MCRCurrencyID": "0",
+        "Flags_0": "2097152",
+        "Flags_1": "0"
+      },
+      {
+        "ID": "3402",
+        "Name_lang": "Merchant's Favor",
+        "Description_lang": "Worth a considerable amount of gold and thus used as an interim currency among high-traffic merchant organizations. Members of the Durotar Supply and Logistics or Azeroth Commerce Authority would be willing to trade for this.",
+        "CategoryID": "273",
+        "InventoryIconFileID": "135725",
+        "SpellWeight": "0",
+        "SpellCategory": "0",
+        "MaxQty": "0",
+        "MaxEarnablePerWeek": "0",
+        "Quality": "2",
+        "FactionID": "0",
+        "ItemGroupSoundsID": "24",
+        "XpQuestDifficulty": "0",
+        "AwardConditionID": "148677",
+        "MaxQtyWorldStateID": "0",
+        "RechargingAmountPerCycle": "0",
+        "RechargingCycleDurationMS": "0",
+        "WarbondTransferPercentage": "0",
+        "MaxQtyCurveID": "0",
+        "OrderIndex": "0",
+        "RecraftReagentCountPercentage": "0",
+        "OrderSource": "0",
+        "MCRCurrencyID": "0",
+        "Flags_0": "33562624",
+        "Flags_1": "4"
+      },
+      {
+        "ID": "3468",
+        "Name_lang": "Rank Points",
+        "Description_lang": "Rank points are gained by completing tasks given in Gadgetzan or participating in battlegrounds. Rank points increase your PvP Rank which grants you access to purchase special items.",
+        "CategoryID": "2",
+        "InventoryIconFileID": "2022762",
+        "SpellWeight": "0",
+        "SpellCategory": "0",
+        "MaxQty": "0",
+        "MaxEarnablePerWeek": "0",
+        "Quality": "1",
+        "FactionID": "2800",
+        "ItemGroupSoundsID": "0",
+        "XpQuestDifficulty": "0",
+        "AwardConditionID": "0",
+        "MaxQtyWorldStateID": "0",
+        "RechargingAmountPerCycle": "0",
+        "RechargingCycleDurationMS": "0",
+        "WarbondTransferPercentage": "0",
+        "MaxQtyCurveID": "0",
+        "OrderIndex": "0",
+        "RecraftReagentCountPercentage": "0",
+        "OrderSource": "0",
+        "MCRCurrencyID": "0",
+        "Flags_0": "33562632",
+        "Flags_1": "4"
+      },
+      {
+        "ID": "3469",
+        "Name_lang": "Tarnished Undermine Real",
+        "Description_lang": "This currency is slowly being phased out of circulation, but it still enjoys a very favorable exchange rate at goblin towns throughout the Eastern Kingdoms and Kalimdor.",
+        "CategoryID": "22",
+        "InventoryIconFileID": "133799",
+        "SpellWeight": "0",
+        "SpellCategory": "0",
+        "MaxQty": "165",
+        "MaxEarnablePerWeek": "0",
+        "Quality": "2",
+        "FactionID": "0",
+        "ItemGroupSoundsID": "24",
+        "XpQuestDifficulty": "0",
+        "AwardConditionID": "0",
+        "MaxQtyWorldStateID": "0",
+        "RechargingAmountPerCycle": "0",
+        "RechargingCycleDurationMS": "0",
+        "WarbondTransferPercentage": "0",
+        "MaxQtyCurveID": "0",
+        "OrderIndex": "0",
+        "RecraftReagentCountPercentage": "0",
+        "OrderSource": "0",
+        "MCRCurrencyID": "0",
+        "Flags_0": "33562624",
+        "Flags_1": "4"
+      },
+      {
+        "ID": "3473",
+        "Name_lang": "Renown - PvP Rank",
+        "Description_lang": "[DNT]",
+        "CategoryID": "142",
+        "InventoryIconFileID": "0",
+        "SpellWeight": "0",
+        "SpellCategory": "0",
+        "MaxQty": "14",
+        "MaxEarnablePerWeek": "0",
+        "Quality": "0",
+        "FactionID": "0",
+        "ItemGroupSoundsID": "0",
+        "XpQuestDifficulty": "0",
+        "AwardConditionID": "0",
+        "MaxQtyWorldStateID": "0",
+        "RechargingAmountPerCycle": "0",
+        "RechargingCycleDurationMS": "0",
+        "WarbondTransferPercentage": "0",
+        "MaxQtyCurveID": "102601",
+        "OrderIndex": "0",
+        "RecraftReagentCountPercentage": "0",
+        "OrderSource": "0",
+        "MCRCurrencyID": "0",
+        "Flags_0": "68943872",
+        "Flags_1": "64"
+      },
+      {
+        "ID": "3485",
+        "Name_lang": "Renown - Legacy Rank",
+        "Description_lang": "",
+        "CategoryID": "142",
+        "InventoryIconFileID": "0",
+        "SpellWeight": "0",
+        "SpellCategory": "0",
+        "MaxQty": "90",
+        "MaxEarnablePerWeek": "0",
+        "Quality": "0",
+        "FactionID": "0",
+        "ItemGroupSoundsID": "0",
+        "XpQuestDifficulty": "0",
+        "AwardConditionID": "0",
+        "MaxQtyWorldStateID": "0",
+        "RechargingAmountPerCycle": "0",
+        "RechargingCycleDurationMS": "0",
+        "WarbondTransferPercentage": "0",
+        "MaxQtyCurveID": "0",
+        "OrderIndex": "0",
+        "RecraftReagentCountPercentage": "0",
+        "OrderSource": "0",
+        "MCRCurrencyID": "0",
+        "Flags_0": "85721088",
+        "Flags_1": "0"
+      },
+      {
+        "ID": "3498",
+        "Name_lang": "[DNT] Class Talent Reset",
+        "Description_lang": "[DNT] Tracks recent talent resets.",
+        "CategoryID": "142",
+        "InventoryIconFileID": "0",
+        "SpellWeight": "0",
+        "SpellCategory": "0",
+        "MaxQty": "10",
+        "MaxEarnablePerWeek": "0",
+        "Quality": "1",
+        "FactionID": "0",
+        "ItemGroupSoundsID": "0",
+        "XpQuestDifficulty": "0",
+        "AwardConditionID": "0",
+        "MaxQtyWorldStateID": "0",
+        "RechargingAmountPerCycle": "1",
+        "RechargingCycleDurationMS": "604800000",
+        "WarbondTransferPercentage": "0",
+        "MaxQtyCurveID": "0",
+        "OrderIndex": "0",
+        "RecraftReagentCountPercentage": "0",
+        "OrderSource": "0",
+        "MCRCurrencyID": "0",
+        "Flags_0": "68681728",
+        "Flags_1": "4"
+      },
+      {
+        "ID": "3499",
+        "Name_lang": "[DNT] Legacy Talent Reset",
+        "Description_lang": "[DNT] Tracks recent legacy resets.",
+        "CategoryID": "142",
+        "InventoryIconFileID": "0",
+        "SpellWeight": "0",
+        "SpellCategory": "0",
+        "MaxQty": "10",
+        "MaxEarnablePerWeek": "0",
+        "Quality": "1",
+        "FactionID": "0",
+        "ItemGroupSoundsID": "0",
+        "XpQuestDifficulty": "0",
+        "AwardConditionID": "0",
+        "MaxQtyWorldStateID": "0",
+        "RechargingAmountPerCycle": "1",
+        "RechargingCycleDurationMS": "604800000",
+        "WarbondTransferPercentage": "0",
+        "MaxQtyCurveID": "0",
+        "OrderIndex": "0",
+        "RecraftReagentCountPercentage": "0",
+        "OrderSource": "0",
+        "MCRCurrencyID": "0",
+        "Flags_0": "68681728",
+        "Flags_1": "4"
+      }
+    ],
+    "all_currency_categories_db2": [
+      {
+        "ID": "1",
+        "Name_lang": "Miscellaneous",
+        "Flags": "16",
+        "ExpansionID": "0",
+        "ParentCategoryID": "0"
+      },
+      {
+        "ID": "2",
+        "Name_lang": "Player vs. Player",
+        "Flags": "0",
+        "ExpansionID": "0",
+        "ParentCategoryID": "0"
+      },
+      {
+        "ID": "3",
+        "Name_lang": "Unused",
+        "Flags": "19",
+        "ExpansionID": "0",
+        "ParentCategoryID": "0"
+      },
+      {
+        "ID": "22",
+        "Name_lang": "Dungeon and Raid",
+        "Flags": "0",
+        "ExpansionID": "0",
+        "ParentCategoryID": "0"
+      },
+      {
+        "ID": "142",
+        "Name_lang": "Hidden",
+        "Flags": "4",
+        "ExpansionID": "0",
+        "ParentCategoryID": "0"
+      },
+      {
+        "ID": "273",
+        "Name_lang": "Professions & Tradeskills",
+        "Flags": "0",
+        "ExpansionID": "0",
+        "ParentCategoryID": "0"
+      }
+    ],
+    "key_forever_factions_db2": [
+      {
+        "id": 2586,
+        "name": "Azeroth Commerce Authority",
+        "description": "Originally commissioned to facilitate trade across the Eastern Kingdoms, the ACA now maintains supply routes to Alliance forces worldwide."
+      },
+      {
+        "id": 2587,
+        "name": "Durotar Supply and Logistics",
+        "description": "The Horde's robust supply network fuels its rapid expansion across Kalimdor and beyond."
+      },
+      {
+        "id": 2778,
+        "name": "Windshapers",
+        "description": "The Windshapers are shamanistic spiritual leaders of the Skyborne people on Zephras Isle. They honor the elements and seek to gain a better understanding of the nature of the elemental plane to protect the shen'dorei way of life within Skywall."
+      },
+      {
+        "id": 2779,
+        "name": "High Order",
+        "description": "The High Order are the Skyborne descendants of the Highborne magisters of Eldre'Thalas. Having spent the past 10,000 years in the realm of Skywall, members of the High Order seek to reclaim the ancient arcane knowledge of their forebears."
+      },
+      {
+        "id": 2794,
+        "name": "PLAYER, Windshaper Skyborne",
+        "description": ""
+      },
+      {
+        "id": 2795,
+        "name": "PLAYER, High Order Skyborne",
+        "description": ""
+      },
+      {
+        "id": 2798,
+        "name": "Darkspear Raiders",
+        "description": "Loyal to the troll nation, the Darkspear Raiders battle the Theramore Expeditionary Force for control of their ancestral Darkspear Islands."
+      },
+      {
+        "id": 2799,
+        "name": "Theramore Expeditionary Force",
+        "description": "Loyal partisans for their city, the Theramore Expeditionary Force battles the Darkspear Raiders for control of the so-called Darkspear Islands."
+      },
+      {
+        "id": 2800,
+        "name": "PvP Rank Points",
+        "description": ""
+      },
+      {
+        "id": 2802,
+        "name": "Legacy Track",
+        "description": ""
+      },
+      {
+        "id": 509,
+        "name": "The League of Arathor",
+        "description": "The League of Arathor seeks to reclaim lost land of Arathi Basin for their benefactors in Stormwind."
+      },
+      {
+        "id": 510,
+        "name": "The Defilers",
+        "description": "The Defilers seek to claim Arathi Basin's valuable resources for the Horde."
+      },
+      {
+        "id": 729,
+        "name": "Frostwolf Clan",
+        "description": "The Frostwolf Clan seeks to drive out the dwarves of the Stormpike Expedition from Alterac Valley."
+      },
+      {
+        "id": 730,
+        "name": "Stormpike Guard",
+        "description": "The Stormpike Dwarves have set up residence in Alterac Valley, where they're locked in battle with the Frostwolf Orcs."
+      },
+      {
+        "id": 889,
+        "name": "Warsong Outriders",
+        "description": "Fierce orcs of the Warsong Clan, locked in battle against the Silverwing Sentinels in Warsong Gulch."
+      },
+      {
+        "id": 890,
+        "name": "Silverwing Sentinels",
+        "description": "Staunch defenders of Ashenvale, locked in battle against the Warsong Outriders in Warsong Gulch."
+      }
+    ],
+    "waylaid_crates_and_craftsmans_writs_dec8": {
+      "effective_date": "2026-12-08",
+      "source_hotfix_post_id": 31244767,
+      "factions": [
+        "Azeroth Commerce Authority (2586)",
+        "Durotar Supply and Logistics (2587)"
+      ],
+      "currency": "Merchant's Favor (CurrencyTypes ID 3402)",
+      "changes": [
+        "Craftsman's Writs converted from daily to one-time completion quests",
+        "Journeyman writs: 175 rep (was 75) + up to 1g (was 50s)",
+        "Expert writs (req Lv 20): 225 rep (was 125) + up to 2g 50s (was 1g)",
+        "Artisan writs (req Lv 35): 300 rep (was 200) + up to 6g (was 2g)",
+        "New quest 'You're Hired!' (after 'Shipping Label', Dokimi / Marcy Baker): turn in 3 stocked Waylaid Crates -> 3,000 rep, 25 Merchant's Favor, Sealed Journeyman Writ",
+        "New quest 'Special Deliveries' (after 'You're Hired!'): fulfill 3 Craftsman's Writs -> 4,000 rep, 30 Merchant's Favor, choice of Sealed Journeyman/Expert/Artisan Writ",
+        "Fixed stocking Wool/Silk/Mageweave/Runecloth and Golden Power Cores granting lower-tier crate"
+      ]
+    },
+    "level_48_plus_quest_gold": {
+      "effective_date": "2026-11-10",
+      "source_hotfix_post_id": 30849309,
+      "note": "Most quests level 48+ reward additional gold; WoW Forever does NOT use the TBC pre-patch Lv60 XP-to-gold conversion."
+    },
+    "alchemy_and_supply_crate_overhaul_dec11": {
+      "effective_date": "2026-12-11",
+      "source_topic_id": 2447585,
+      "source_hotfix_post_id": 31293259,
+      "duration_changes": [
+        "All 30-minute stat-increase Elixirs increased to 1 hour",
+        "Winterfall Firewater & Distilled Firewater increased to 30 minutes (was 20 minutes)"
+      ],
+      "damaged_undermine_supply_crate_changes": [
+        "Significantly increased yields weighted toward raiding herbs",
+        "Substantially increased rare bonus material chance",
+        "Added Dark Rune and Death Lotus; removed Raw Winter Squid, Stonescale Eel, Devilsaur Leather, Huge Emerald"
+      ],
+      "reagent_reductions_verified_in_db2_spell_reagents": [
+        "Flask of the Titans: 20 Gromsblood (was 30), 6 Stonescale Oil (was 10)",
+        "Flask of Distilled Wisdom: 20 Dreamfoil (was 30), 6 Icecap (was 10)",
+        "Flask of Supreme Power: 20 Dreamfoil (was 30), 6 Mountain Silversage (was 10)",
+        "Flask of Chromatic Resistance: 20 Icecap (was 30), 6 Mountain Silversage (was 10)",
+        "Greater Mageblood Elixir: 2 Blindweed (was 3), 1 Arthas' Tears (was 2)",
+        "Elixir of the Phalanx: 2 Sungrass (was 4)",
+        "Elixir of Ferocity: 2 Gromsblood (was 3)",
+        "Elixir of Cunning: 1 Gromsblood (was 2)",
+        "Elixir of the Grizzly: 2 Gromsblood (was 3)",
+        "Elixir of the Whale: 2 Dreamfoil (was 3)",
+        "Elixir of Sages: 3 Dreamfoil (was 4), Crystal Vial (was Imbued Vial)",
+        "Elixir of the Owl: 3 Dreamfoil (was 4), Crystal Vial (was Imbued Vial)",
+        "Elixir of Shadow Power: 2 Ghost Mushroom (was 3)",
+        "Greater Arcane Elixir: 2 Dreamfoil (was 3)",
+        "Elixir of Nature Power: 3 Golden Sansam (was 4), 1 Sungrass (was 2)",
+        "Elixir of Wicked Regeneration: 1 Dreamfoil (was 2)",
+        "Elixir of Greater Spirit: 2 Arthas' Tears (was 3)",
+        "Greater Cleric's Elixir: 2 Arthas' Tears (was 3)",
+        "Elixir of Greater Fortitude: 3 Sungrass (was 4)",
+        "Distilled Firewater: 1 Gromsblood (was 2)",
+        "Major Mana Potion: 2 Dreamfoil (was 3), 1 Icecap (was 2)",
+        "Superior Mana Potion: 1 Sungrass (was 2), 1 Blindweed (was 2)",
+        "Mighty Rage Potion: 2 Gromsblood (was 3)",
+        "Major Mender's Potion: 2 Dreamfoil (was 3), Crystal Vial (was Imbued Vial)",
+        "Major Frenzy Potion: 2 Plaguebloom (was 3), Crystal Vial (was Imbued Vial)",
+        "Major Spellblasting Potion: Crystal Vial (was Imbued Vial)"
+      ]
+    },
+    "herbalism_drops_cooking_enchanting_dec17": {
+      "effective_date": "2026-12-17 (posted 2026-12-18T01:04:17Z)",
+      "source_hotfix_post_id": 31374554,
+      "herbalism": [
+        "Average herbs harvested per node increased by +100% (excluding scarce or zone/quest-specific resources)",
+        "High-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, Marefoil) have a 1-3% chance to yield 1 bonus Black Lotus"
+      ],
+      "mob_drops": "All enemies dropping food, mana potions, and healing potions now drop mana potions twice as often (2x) and food somewhat less often",
+      "cooking_bop_removed_and_5s_sell": [
+        "Soaring Pamplona",
+        "Bat Hachee",
+        "Savory Turtle Stew",
+        "Flank au Poivre",
+        "Bear Bruscitti",
+        "Swiftstrike Steak",
+        "Prehistoric Pulled Raptor",
+        "Clam Linguine"
+      ],
+      "enchanting": "Formula: Enchant Bracer - Agility is no longer Bind-on-Pickup",
+      "tailoring": "Pattern: Pants of Conviction now requires 'Friendly Advice' quest instead of Gloves Specialization"
+    }
+  },
+  "ptr_1602_vs_live_1601_diff_summary": {
+    "_meta": {
+      "verified_at": "2026-12-18T15:31:34+05:30",
+      "verified_at_utc": "2026-12-18T10:01:34Z",
+      "collected_at": "2026-12-18T15:31:29+05:30",
+      "collected_at_utc": "2026-12-18T10:01:29Z",
+      "live_build": "1.60.1.71542",
+      "ptr_build": "1.60.2.71347",
+      "compared_table_count": 13
+    },
+    "verified_at": "2026-12-18T15:31:34+05:30",
+    "verified_at_utc": "2026-12-18T10:01:34Z",
+    "collected_at": "2026-12-18T15:31:29+05:30",
+    "collected_at_utc": "2026-12-18T10:01:29Z",
+    "diffs": [
+      {
+        "table": "LegacyReward",
+        "live_source": "transient_live_fetch",
+        "live_http_status": 400,
+        "live_error": "HTTP 400: Bad Request",
+        "live_row_count": 0,
+        "ptr_row_count": 4,
+        "row_delta": 4,
+        "ptr_columns": [
+          "ID",
+          "Field_12_1_7_70986_000_lang",
+          "Field_12_1_7_70986_001_lang",
+          "Field_12_1_7_70986_002_lang",
+          "Field_12_1_7_70986_003",
+          "Field_12_1_7_70986_004",
+          "Field_12_1_7_70986_005",
+          "Field_12_1_7_70986_006",
+          "Field_12_1_7_70986_007",
+          "Field_12_1_7_70986_008",
+          "Field_12_1_7_70986_009"
+        ],
+        "live_columns": [],
+        "schema_changed": true,
+        "added_count": 4,
+        "removed_count": 0,
+        "modified_count": 0,
+        "note": "Table absent on Live build 1.60.1.71542; all PTR rows are new/PTR-only.",
+        "ptr_records_sample_or_all": [
+          {
+            "ID": "1",
+            "Field_12_1_7_70986_000_lang": "",
+            "Field_12_1_7_70986_001_lang": "Join a shootout with your air rifle. You and other players with this rifle can Stun each other. Even keeps score!|n|n|cFFFFFFFFVisit Innkeeper Wiley in Ratchet to claim your reward.|R",
+            "Field_12_1_7_70986_002_lang": "Replica Ironforge Air Rifle",
+            "Field_12_1_7_70986_003": "15",
+            "Field_12_1_7_70986_004": "0",
+            "Field_12_1_7_70986_005": "276236",
+            "Field_12_1_7_70986_006": "96339",
+            "Field_12_1_7_70986_007": "99996",
+            "Field_12_1_7_70986_008": "0",
+            "Field_12_1_7_70986_009": "135614"
+          },
+          {
+            "ID": "2",
+            "Field_12_1_7_70986_000_lang": "Spectral Bear Cub",
+            "Field_12_1_7_70986_001_lang": "Summons a tiny spectral bear cub as your companion.|n|n|cFFFFFFFFVisit Innkeeper Wiley in Ratchet to claim your reward.|R",
+            "Field_12_1_7_70986_002_lang": "Spectral Bear Cub",
+            "Field_12_1_7_70986_003": "25",
+            "Field_12_1_7_70986_004": "0",
+            "Field_12_1_7_70986_005": "277714",
+            "Field_12_1_7_70986_006": "96383",
+            "Field_12_1_7_70986_007": "99997",
+            "Field_12_1_7_70986_008": "0",
+            "Field_12_1_7_70986_009": "294471"
+          },
+          {
+            "ID": "3",
+            "Field_12_1_7_70986_000_lang": "Spectral Bear Tabard",
+            "Field_12_1_7_70986_001_lang": "Show your dedication with this spectral bear-themed tabard.|n|n|cFFFFFFFFVisit Innkeeper Wiley in Ratchet to claim your reward.|R",
+            "Field_12_1_7_70986_002_lang": "Spectral Bear Tabard",
+            "Field_12_1_7_70986_003": "40",
+            "Field_12_1_7_70986_004": "0",
+            "Field_12_1_7_70986_005": "277717",
+            "Field_12_1_7_70986_006": "96384",
+            "Field_12_1_7_70986_007": "99998",
+            "Field_12_1_7_70986_008": "0",
+            "Field_12_1_7_70986_009": "7941423"
+          },
+          {
+            "ID": "4",
+            "Field_12_1_7_70986_000_lang": "Reins of the Spectral Bear",
+            "Field_12_1_7_70986_001_lang": "Summons and dismisses an Epic rideable spectral bear mount that moves at 100% increased speed.|n|n|cFFFFFFFFVisit Innkeeper Wiley in Ratchet to claim your reward.|R",
+            "Field_12_1_7_70986_002_lang": "Reins of the Spectral Bear",
+            "Field_12_1_7_70986_003": "55",
+            "Field_12_1_7_70986_004": "0",
+            "Field_12_1_7_70986_005": "277718",
+            "Field_12_1_7_70986_006": "96385",
+            "Field_12_1_7_70986_007": "99999",
+            "Field_12_1_7_70986_008": "0",
+            "Field_12_1_7_70986_009": "3753812"
+          }
+        ]
+      },
+      {
+        "table": "CreatureDisplayInfoAltVariant",
+        "live_source": "transient_live_fetch",
+        "live_http_status": 400,
+        "live_error": "HTTP 400: Bad Request",
+        "live_row_count": 0,
+        "ptr_row_count": 17,
+        "row_delta": 17,
+        "ptr_columns": [
+          "Field_12_1_7_71087_000",
+          "Field_12_1_7_71087_001",
+          "Field_12_1_7_71087_002"
+        ],
+        "live_columns": [],
+        "schema_changed": true,
+        "added_count": 17,
+        "removed_count": 0,
+        "modified_count": 0,
+        "note": "Table absent on Live build 1.60.1.71542; all PTR rows are new/PTR-only.",
+        "ptr_records_sample_or_all": [
+          {
+            "Field_12_1_7_71087_000": "1",
+            "Field_12_1_7_71087_001": "150002",
+            "Field_12_1_7_71087_002": "145729"
+          },
+          {
+            "Field_12_1_7_71087_000": "2",
+            "Field_12_1_7_71087_001": "150007",
+            "Field_12_1_7_71087_002": "145730"
+          },
+          {
+            "Field_12_1_7_71087_000": "3",
+            "Field_12_1_7_71087_001": "150008",
+            "Field_12_1_7_71087_002": "145732"
+          },
+          {
+            "Field_12_1_7_71087_000": "4",
+            "Field_12_1_7_71087_001": "150010",
+            "Field_12_1_7_71087_002": "145731"
+          },
+          {
+            "Field_12_1_7_71087_000": "5",
+            "Field_12_1_7_71087_001": "150051",
+            "Field_12_1_7_71087_002": "144331"
+          },
+          {
+            "Field_12_1_7_71087_000": "6",
+            "Field_12_1_7_71087_001": "150052",
+            "Field_12_1_7_71087_002": "145280"
+          },
+          {
+            "Field_12_1_7_71087_000": "7",
+            "Field_12_1_7_71087_001": "150053",
+            "Field_12_1_7_71087_002": "145281"
+          },
+          {
+            "Field_12_1_7_71087_000": "8",
+            "Field_12_1_7_71087_001": "150054",
+            "Field_12_1_7_71087_002": "145282"
+          },
+          {
+            "Field_12_1_7_71087_000": "9",
+            "Field_12_1_7_71087_001": "150059",
+            "Field_12_1_7_71087_002": "144330"
+          },
+          {
+            "Field_12_1_7_71087_000": "10",
+            "Field_12_1_7_71087_001": "150060",
+            "Field_12_1_7_71087_002": "144908"
+          },
+          {
+            "Field_12_1_7_71087_000": "11",
+            "Field_12_1_7_71087_001": "150061",
+            "Field_12_1_7_71087_002": "145276"
+          },
+          {
+            "Field_12_1_7_71087_000": "12",
+            "Field_12_1_7_71087_001": "150062",
+            "Field_12_1_7_71087_002": "145279"
+          },
+          {
+            "Field_12_1_7_71087_000": "13",
+            "Field_12_1_7_71087_001": "150063",
+            "Field_12_1_7_71087_002": "144900"
+          },
+          {
+            "Field_12_1_7_71087_000": "14",
+            "Field_12_1_7_71087_001": "150064",
+            "Field_12_1_7_71087_002": "145284"
+          },
+          {
+            "Field_12_1_7_71087_000": "15",
+            "Field_12_1_7_71087_001": "150065",
+            "Field_12_1_7_71087_002": "145285"
+          },
+          {
+            "Field_12_1_7_71087_000": "16",
+            "Field_12_1_7_71087_001": "150066",
+            "Field_12_1_7_71087_002": "145286"
+          },
+          {
+            "Field_12_1_7_71087_000": "17",
+            "Field_12_1_7_71087_001": "150067",
+            "Field_12_1_7_71087_002": "145287"
+          }
+        ]
+      },
+      {
+        "table": "ChrRaces",
+        "live_source": "local_live_csv",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 58,
+        "ptr_row_count": 58,
+        "row_delta": 0,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "modified_count": 2,
+        "added_records": [],
+        "added_records_truncated": false,
+        "removed_records": [],
+        "removed_records_truncated": false,
+        "modified_records": [
+          {
+            "ID": "95",
+            "changed_fields": {
+              "Flags": {
+                "live": "14704772",
+                "ptr": "14704644"
+              }
+            },
+            "ptr_record": {
+              "ID": "95",
+              "ClientPrefix": "Sb",
+              "ClientFileString": "Skyborne",
+              "Name_lang": "High Order Skyborne",
+              "Name_female_lang": "",
+              "Name_lowercase_lang": "skyborne",
+              "Name_female_lowercase_lang": "",
+              "Lore_name_lang": "Shen'dorei",
+              "Lore_name_female_lang": "",
+              "Lore_name_lower_lang": "shen'dorei",
+              "Lore_name_lower_female_lang": "",
+              "LoreDescription_lang": "The High Order is made up of the descendants of the ancient Highborne scholars of Eldre'Thalas. When the wind spirits disappeared from Zephras Isle, the High Order realized that the Skyborne's utter dependence upon their elemental patrons had left them dangerously vulnerable. A new generation of High Order has now been called upon to return to Azeroth to reclaim the arcane knowledge that they have lost, and use that power to ensure that the shen'dorei have the self-reliance to survive on their own.",
+              "Short_name_lang": "Elf",
+              "Short_name_female_lang": "",
+              "Short_name_lower_lang": "elf",
+              "Short_name_lower_female_lang": "",
+              "Flags": "14704644",
+              "FactionID": "3629",
+              "CinematicSequenceID": "0",
+              "ResSicknessSpellID": "15007",
+              "SplashSoundID": "1096",
+              "CreateScreenFileDataID": "8035354",
+              "SelectScreenFileDataID": "8035354",
+              "LowResScreenFileDataID": "8035354",
+              "AlteredFormStartVisualKitID_0": "0",
+              "AlteredFormStartVisualKitID_1": "0",
+              "AlteredFormStartVisualKitID_2": "0",
+              "AlteredFormFinishVisualKitID_0": "0",
+              "AlteredFormFinishVisualKitID_1": "0",
+              "AlteredFormFinishVisualKitID_2": "0",
+              "HeritageArmorAchievementID": "0",
+              "StartingLevel": "1",
+              "UiDisplayOrder": "0",
+              "PlayableRaceBit": "32",
+              "TransmogrifyDisabledSlotMask": "0",
+              "AlteredFormCustomizeOffsetFallback_0": "0",
+              "AlteredFormCustomizeOffsetFallback_1": "0",
+              "AlteredFormCustomizeOffsetFallback_2": "0",
+              "AlteredFormCustomizeRotationFallback": "0",
+              "Field_9_1_0_38312_030_0": "0",
+              "Field_9_1_0_38312_030_1": "0",
+              "Field_9_1_0_38312_030_2": "0",
+              "Field_9_1_0_38312_031_0": "0",
+              "Field_9_1_0_38312_031_1": "0",
+              "Field_9_1_0_38312_031_2": "0",
+              "BaseLanguage": "7",
+              "CreatureType": "7",
+              "Alliance": "0",
+              "Race_related": "96",
+              "UnalteredVisualRaceID": "0",
+              "DefaultClassID": "8",
+              "NeutralRaceID": "0",
+              "MaleModelFallbackRaceID": "10",
+              "MaleModelFallbackSex": "0",
+              "FemaleModelFallbackRaceID": "10",
+              "FemaleModelFallbackSex": "1",
+              "MaleTextureFallbackRaceID": "10",
+              "MaleTextureFallbackSex": "0",
+              "FemaleTextureFallbackRaceID": "10",
+              "FemaleTextureFallbackSex": "1",
+              "HelmetAnimScalingRaceID": "10",
+              "UnalteredVisualCustomizationRaceID": "0"
+            }
+          },
+          {
+            "ID": "96",
+            "changed_fields": {
+              "Flags": {
+                "live": "6291588",
+                "ptr": "6291460"
+              }
+            },
+            "ptr_record": {
+              "ID": "96",
+              "ClientPrefix": "Sb",
+              "ClientFileString": "Skyborne",
+              "Name_lang": "Windshaper Skyborne",
+              "Name_female_lang": "",
+              "Name_lowercase_lang": "skyborne",
+              "Name_female_lowercase_lang": "",
+              "Lore_name_lang": "Shen'dorei",
+              "Lore_name_female_lang": "",
+              "Lore_name_lower_lang": "shen'dorei",
+              "Lore_name_lower_female_lang": "",
+              "LoreDescription_lang": "The Windshapers are the descendants of the first shen'dorei high elves to receive the wind spirits' gift of elemental skysight. A new generation of Windshapers is called to Azeroth from their home within Skywall to solve the mystery of what became of their missing elemental mentors, and will stop at nothing to see the wind spirits restored and their way of life preserved.",
+              "Short_name_lang": "Elf",
+              "Short_name_female_lang": "",
+              "Short_name_lower_lang": "elf",
+              "Short_name_lower_female_lang": "",
+              "Flags": "6291460",
+              "FactionID": "3628",
+              "CinematicSequenceID": "0",
+              "ResSicknessSpellID": "15007",
+              "SplashSoundID": "1096",
+              "CreateScreenFileDataID": "8035354",
+              "SelectScreenFileDataID": "8035354",
+              "LowResScreenFileDataID": "8035354",
+              "AlteredFormStartVisualKitID_0": "0",
+              "AlteredFormStartVisualKitID_1": "0",
+              "AlteredFormStartVisualKitID_2": "0",
+              "AlteredFormFinishVisualKitID_0": "0",
+              "AlteredFormFinishVisualKitID_1": "0",
+              "AlteredFormFinishVisualKitID_2": "0",
+              "HeritageArmorAchievementID": "0",
+              "StartingLevel": "1",
+              "UiDisplayOrder": "0",
+              "PlayableRaceBit": "33",
+              "TransmogrifyDisabledSlotMask": "0",
+              "AlteredFormCustomizeOffsetFallback_0": "0",
+              "AlteredFormCustomizeOffsetFallback_1": "0",
+              "AlteredFormCustomizeOffsetFallback_2": "0",
+              "AlteredFormCustomizeRotationFallback": "0",
+              "Field_9_1_0_38312_030_0": "0",
+              "Field_9_1_0_38312_030_1": "0",
+              "Field_9_1_0_38312_030_2": "0",
+              "Field_9_1_0_38312_031_0": "0",
+              "Field_9_1_0_38312_031_1": "0",
+              "Field_9_1_0_38312_031_2": "0",
+              "BaseLanguage": "1",
+              "CreatureType": "7",
+              "Alliance": "1",
+              "Race_related": "95",
+              "UnalteredVisualRaceID": "0",
+              "DefaultClassID": "7",
+              "NeutralRaceID": "0",
+              "MaleModelFallbackRaceID": "10",
+              "MaleModelFallbackSex": "0",
+              "FemaleModelFallbackRaceID": "10",
+              "FemaleModelFallbackSex": "1",
+              "MaleTextureFallbackRaceID": "10",
+              "MaleTextureFallbackSex": "0",
+              "FemaleTextureFallbackRaceID": "10",
+              "FemaleTextureFallbackSex": "1",
+              "HelmetAnimScalingRaceID": "10",
+              "UnalteredVisualCustomizationRaceID": "0"
+            }
+          }
+        ],
+        "modified_records_truncated": false
+      },
+      {
+        "table": "ChrClasses",
+        "live_source": "local_live_csv",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 9,
+        "ptr_row_count": 9,
+        "row_delta": 0,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "modified_count": 0,
+        "added_records": [],
+        "added_records_truncated": false,
+        "removed_records": [],
+        "removed_records_truncated": false,
+        "modified_records": [],
+        "modified_records_truncated": false
+      },
+      {
+        "table": "CharBaseInfo",
+        "live_source": "local_live_csv",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 56,
+        "ptr_row_count": 56,
+        "row_delta": 0,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "modified_count": 0,
+        "added_records": [],
+        "added_records_truncated": false,
+        "removed_records": [],
+        "removed_records_truncated": false,
+        "modified_records": [],
+        "modified_records_truncated": false
+      },
+      {
+        "table": "ChrRaceRacialAbility",
+        "live_source": "local_live_csv",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 40,
+        "ptr_row_count": 40,
+        "row_delta": 0,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "modified_count": 0,
+        "added_records": [],
+        "added_records_truncated": false,
+        "removed_records": [],
+        "removed_records_truncated": false,
+        "modified_records": [],
+        "modified_records_truncated": false
+      },
+      {
+        "table": "Talent",
+        "live_source": "local_live_csv",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 432,
+        "ptr_row_count": 432,
+        "row_delta": 0,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "modified_count": 0,
+        "added_records": [],
+        "added_records_truncated": false,
+        "removed_records": [],
+        "removed_records_truncated": false,
+        "modified_records": [],
+        "modified_records_truncated": false
+      },
+      {
+        "table": "TalentTab",
+        "live_source": "local_live_csv",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 27,
+        "ptr_row_count": 27,
+        "row_delta": 0,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "modified_count": 0,
+        "added_records": [],
+        "added_records_truncated": false,
+        "removed_records": [],
+        "removed_records_truncated": false,
+        "modified_records": [],
+        "modified_records_truncated": false
+      },
+      {
+        "table": "SkillLine",
+        "live_source": "local_live_csv",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 154,
+        "ptr_row_count": 155,
+        "row_delta": 1,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 1,
+        "removed_count": 0,
+        "modified_count": 0,
+        "added_records": [
+          {
+            "DisplayName_lang": "Freelance Crafting",
+            "AlternateVerb_lang": "",
+            "Description_lang": "",
+            "HordeDisplayName_lang": "",
+            "NeutralDisplayName": "",
+            "ID": "3032",
+            "CategoryID": "11",
+            "SpellIconFileID": "618980",
+            "CanLink": "0",
+            "ParentSkillLineID": "0",
+            "ParentTierIndex": "0",
+            "Flags": "0",
+            "SpellBookSpellID": "0",
+            "ExpansionNameSharedStringID": "0",
+            "HordeExpansionNameSharedStringID": "0"
+          }
+        ],
+        "added_records_truncated": false,
+        "removed_records": [],
+        "removed_records_truncated": false,
+        "modified_records": [],
+        "modified_records_truncated": false
+      },
+      {
+        "table": "GameMode",
+        "live_source": "transient_live_fetch",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 6,
+        "ptr_row_count": 6,
+        "row_delta": 0,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "modified_count": 0,
+        "added_records": [],
+        "added_records_truncated": false,
+        "removed_records": [],
+        "removed_records_truncated": false,
+        "modified_records": [],
+        "modified_records_truncated": false
+      },
+      {
+        "table": "Cfg_GameRules",
+        "live_source": "transient_live_fetch",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 233,
+        "ptr_row_count": 232,
+        "row_delta": -1,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 0,
+        "removed_count": 1,
+        "modified_count": 0,
+        "added_records": [],
+        "added_records_truncated": false,
+        "removed_records": [
+          {
+            "ID": "281",
+            "RuleValue": "0",
+            "RuleType": "2"
+          }
+        ],
+        "removed_records_truncated": false,
+        "modified_records": [],
+        "modified_records_truncated": false
+      },
+      {
+        "table": "TraitTree",
+        "live_source": "local_live_csv",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 17,
+        "ptr_row_count": 17,
+        "row_delta": 0,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "modified_count": 0,
+        "added_records": [],
+        "added_records_truncated": false,
+        "removed_records": [],
+        "removed_records_truncated": false,
+        "modified_records": [],
+        "modified_records_truncated": false
+      },
+      {
+        "table": "TraitDefinition",
+        "live_source": "local_live_csv",
+        "live_http_status": 200,
+        "key_mode": "ID",
+        "live_row_count": 665,
+        "ptr_row_count": 665,
+        "row_delta": 0,
+        "schema_changed": false,
+        "columns_added_in_ptr": [],
+        "columns_removed_in_ptr": [],
+        "added_count": 0,
+        "removed_count": 0,
+        "modified_count": 0,
+        "added_records": [],
+        "added_records_truncated": false,
+        "removed_records": [],
+        "removed_records_truncated": false,
+        "modified_records": [],
+        "modified_records_truncated": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,934 @@
+{
+  "_meta": {
+    "verified_at": "2026-12-18T15:54:35+05:30",
+    "verified_at_utc": "2026-12-18T10:24:35Z",
+    "collected_at": "2026-12-18T15:54:32+05:30",
+    "collected_at_utc": "2026-12-18T10:24:32Z",
+    "game_version_live": "1.60.1.71542",
+    "game_version_ptr": "1.60.2.71347",
+    "lossless": true,
+    "sources": [
+      "stage2_raw/live_meta_and_systems/classes_and_combos/all_56_race_class_combinations.json"
+    ],
+    "verification_status": "verified"
+  },
+  "combo_id": "alliance_gnome_warrior",
+  "char_base_info_id": 48,
+  "faction": "Alliance",
+  "race_id": 7,
+  "race_name": "Gnome",
+  "class_id": 1,
+  "class_name": "Warrior",
+  "is_new_in_forever": false,
+  "new_in_forever_category": "classic_combo",
+  "starting_zone": {
+    "starting_subzone": {
+      "AreaID": 132,
+      "name": "Coldridge Valley"
+    },
+    "starting_zone": {
+      "AreaID": 1,
+      "name": "Dun Morogh",
+      "level_range": "1-10"
+    },
+    "capital_city": {
+      "AreaID": 1537,
+      "name": "Ironforge"
+    },
+    "transition_to_10_20": "Kharanos -> Loch Modan (10-20), or Deeprun Tram to Stormwind -> Westfall (10-20)."
+  },
+  "base_stats": {
+    "race_stat_db2_row": {
+      "ID": "7",
+      "ChrRacesID": "7",
+      "Field_1_60_1_69876_002": "0"
+    },
+    "starting_attributes_exposed_in_client_racestat_db2": false,
+    "note": "Live 1.60.1.71542 RaceStat.csv sets Field_1_60_1_69876_002='0' for all races; per-race base Str/Agi/Sta/Int/Spi are not exposed in client CSVs and are not fabricated.",
+    "player_expected_stat_level_1": {
+      "base_mana": 0,
+      "hp_per_stamina": 15.0,
+      "crit_per_agility": 0.00249999994,
+      "spell_crit_per_intellect": 0.0
+    },
+    "player_expected_stat_level_60": {
+      "base_mana": 0,
+      "hp_per_stamina": 15.0,
+      "crit_per_agility": 0.00050000002,
+      "spell_crit_per_intellect": 0.0
+    }
+  },
+  "racials": [
+    {
+      "chr_race_racial_ability_id": 674,
+      "order": 0,
+      "ui_name": "Gnome - Active - Escape Artist",
+      "ability_name": "Escape Artist",
+      "ui_description": "Immune to movement-impairing effects for 3 seconds",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Escape Artist:|r Brief Immunity to Roots and Snares",
+      "icon_file_data_id": 132309,
+      "db2_spells": [
+        {
+          "spell_id": 20589,
+          "name": "Escape Artist",
+          "name_subtext": "Racial",
+          "description_lang": "Instantly escape the effects of any movement impairing effect and gain immunity to those effects for $d.",
+          "aura_description_lang": "Immune to movement impairing effects.",
+          "cooldowns": {
+            "recovery_time_ms": 120000,
+            "category_recovery_time_ms": 0,
+            "start_recovery_time_ms": 1500
+          },
+          "duration": {
+            "duration_index": 27,
+            "duration_ms": 3000,
+            "duration_per_level_ms": 0,
+            "max_duration_ms": 3000
+          },
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 696484,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 77,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 7,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 696485,
+              "effect_index": 1,
+              "effect": 6,
+              "effect_aura": 77,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 11,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 675,
+      "order": 1,
+      "ui_name": "Gnome - Active - Eureka!",
+      "ability_name": "Eureka!",
+      "ui_description": "Reduced cost and 10% increased damage or healing for 8 sec",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Eureka!:|r Reduced cost and 10% increased damage or healing on spells and abilities for 8 sec.",
+      "icon_file_data_id": 4226119,
+      "db2_spells": [
+        {
+          "spell_id": 1259812,
+          "name": "Eureka!",
+          "name_subtext": "Racial",
+          "description_lang": "Your non-periodic damaging abilities have their Energy cost reduced by $s1% and deal $s2% more damage for $d.",
+          "aura_description_lang": "Non-periodic damaging abilities cost $s1% less Energy and deal $s2% more damage.",
+          "cooldowns": {
+            "recovery_time_ms": 120000,
+            "category_recovery_time_ms": 0,
+            "start_recovery_time_ms": 0
+          },
+          "duration": {
+            "duration_index": 31,
+            "duration_ms": 8000,
+            "duration_per_level_ms": 0,
+            "max_duration_ms": 8000
+          },
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 1269066,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 108,
+              "base_points_f": -10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 14,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1269067,
+              "effect_index": 1,
+              "effect": 6,
+              "effect_aura": 108,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1269071,
+              "effect_index": 2,
+              "effect": 6,
+              "effect_aura": 4,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1345814,
+              "effect_index": 3,
+              "effect": 6,
+              "effect_aura": 4,
+              "base_points_f": 1.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        },
+        {
+          "spell_id": 1259821,
+          "name": "Eureka!",
+          "name_subtext": "Racial",
+          "description_lang": "Your non-periodic damaging abilities have their Mana cost reduced by $s1% and deal $s2% more damage for $d.",
+          "aura_description_lang": "Non-periodic damaging abilities cost $s1% less Mana and deal $s2% more damage.",
+          "cooldowns": {
+            "recovery_time_ms": 120000,
+            "category_recovery_time_ms": 0,
+            "start_recovery_time_ms": 0
+          },
+          "duration": {
+            "duration_index": 31,
+            "duration_ms": 8000,
+            "duration_per_level_ms": 0,
+            "max_duration_ms": 8000
+          },
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 1269085,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 108,
+              "base_points_f": -10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 14,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1269086,
+              "effect_index": 1,
+              "effect": 6,
+              "effect_aura": 108,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1269087,
+              "effect_index": 2,
+              "effect": 6,
+              "effect_aura": 108,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 22,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1345815,
+              "effect_index": 3,
+              "effect": 6,
+              "effect_aura": 4,
+              "base_points_f": 1.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        },
+        {
+          "spell_id": 1259823,
+          "name": "Eureka!",
+          "name_subtext": "Racial",
+          "description_lang": "Your non-periodic damaging or healing abilities have their Mana cost reduced by $s1% and deal $s2% more damage or healing for $d.",
+          "aura_description_lang": "Non-periodic damaging or healing abilities cost $w1% less Mana and deal $w2% more damage or healing.",
+          "cooldowns": {
+            "recovery_time_ms": 120000,
+            "category_recovery_time_ms": 0,
+            "start_recovery_time_ms": 0
+          },
+          "duration": {
+            "duration_index": 31,
+            "duration_ms": 8000,
+            "duration_per_level_ms": 0,
+            "max_duration_ms": 8000
+          },
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 1269092,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 108,
+              "base_points_f": -10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 14,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1269093,
+              "effect_index": 1,
+              "effect": 6,
+              "effect_aura": 108,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1269094,
+              "effect_index": 2,
+              "effect": 6,
+              "effect_aura": 108,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 22,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1345816,
+              "effect_index": 3,
+              "effect": 6,
+              "effect_aura": 4,
+              "base_points_f": 1.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        },
+        {
+          "spell_id": 1259817,
+          "name": "Eureka!",
+          "name_subtext": "Racial",
+          "description_lang": "Your damaging abilities have their Mana cost reduced by $s1% and deal $s2% more damage for $d.",
+          "aura_description_lang": "Damaging abilities cost $w1% less Mana and deal $w2% more damage.",
+          "cooldowns": {
+            "recovery_time_ms": 120000,
+            "category_recovery_time_ms": 0,
+            "start_recovery_time_ms": 0
+          },
+          "duration": {
+            "duration_index": 31,
+            "duration_ms": 8000,
+            "duration_per_level_ms": 0,
+            "max_duration_ms": 8000
+          },
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 1269077,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 108,
+              "base_points_f": -10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 14,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1269078,
+              "effect_index": 1,
+              "effect": 6,
+              "effect_aura": 108,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1269079,
+              "effect_index": 2,
+              "effect": 6,
+              "effect_aura": 108,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 22,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1345812,
+              "effect_index": 3,
+              "effect": 6,
+              "effect_aura": 4,
+              "base_points_f": 1.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        },
+        {
+          "spell_id": 1259813,
+          "name": "Eureka!",
+          "name_subtext": "Racial",
+          "description_lang": "Your non-periodic damaging abilities have their Rage cost reduced by $s1% and deal $s2% more damage for $d.",
+          "aura_description_lang": "Non-periodic damaging abilities cost $s1% less Rage and deal $s2% more damage.",
+          "cooldowns": {
+            "recovery_time_ms": 120000,
+            "category_recovery_time_ms": 0,
+            "start_recovery_time_ms": 0
+          },
+          "duration": {
+            "duration_index": 31,
+            "duration_ms": 8000,
+            "duration_per_level_ms": 0,
+            "max_duration_ms": 8000
+          },
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 1269068,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 108,
+              "base_points_f": -10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 14,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1269069,
+              "effect_index": 1,
+              "effect": 6,
+              "effect_aura": 108,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1269070,
+              "effect_index": 2,
+              "effect": 6,
+              "effect_aura": 4,
+              "base_points_f": 10.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            },
+            {
+              "id": 1345813,
+              "effect_index": 3,
+              "effect": 6,
+              "effect_aura": 4,
+              "base_points_f": 1.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 676,
+      "order": 2,
+      "ui_name": "Gnome - Passive - Expansive Mind",
+      "ability_name": "Expansive Mind",
+      "ui_description": "Maximum Mana, Rage, or Energy increased by 5%",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Expansive Mind (Passive):|r Maximum Mana, Rage, or Energy increased by 5%",
+      "icon_file_data_id": 132864,
+      "db2_spells": [
+        {
+          "spell_id": 20591,
+          "name": "Expansive Mind",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Maximum Mana increased by $s1%.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 697608,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 178,
+              "base_points_f": 5.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        },
+        {
+          "spell_id": 1259803,
+          "name": "Expansive Mind",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Maximum Energy increased by $s1%.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 1269044,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 178,
+              "base_points_f": 5.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 3,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        },
+        {
+          "spell_id": 1259802,
+          "name": "Expansive Mind",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Maximum Rage increased by $s1%.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 1269043,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 178,
+              "base_points_f": 5.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 1,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chr_race_racial_ability_id": 677,
+      "order": 3,
+      "ui_name": "Gnome - Passive - Engineering Specialization",
+      "ability_name": "Engineering Specialization",
+      "ui_description": "20% reduced chance for engineering devices to fail or backfire",
+      "ui_description_short": "|cnWHITE_FONT_COLOR:Engineering Specialization (Passive):|r More reliable engineering devices",
+      "icon_file_data_id": 134063,
+      "db2_spells": [
+        {
+          "spell_id": 20593,
+          "name": "Engineering Specialization",
+          "name_subtext": "Racial Passive",
+          "description_lang": "Your gnomish ingenuity reduces the rate of engineering devices failing or backfiring when you use them by $s1%.",
+          "aura_description_lang": "",
+          "cooldowns": null,
+          "duration": null,
+          "cast_time": {
+            "casting_time_index": 1,
+            "base_ms": 0,
+            "minimum_ms": 0
+          },
+          "range": {
+            "range_index": 1,
+            "name": "Self Only",
+            "short_name": "Self",
+            "range_min_0": 0.0,
+            "range_max_0": 0.0
+          },
+          "effects": [
+            {
+              "id": 696218,
+              "effect_index": 0,
+              "effect": 6,
+              "effect_aura": 4,
+              "base_points_f": 20.0,
+              "real_points_per_level": 0.0,
+              "aura_period_ms": 0,
+              "amplitude": 0.0,
+              "trigger_spell_id": 0,
+              "trigger_spell_name": null,
+              "misc_value_0": 0,
+              "misc_value_1": 0,
+              "radius_0": null,
+              "radius_1": null,
+              "implicit_target_0": 1,
+              "implicit_target_1": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "priest_racial_spells": [],
+  "weapon_and_armor_proficiencies": {
+    "armor": [
+      "Plate Mail",
+      "Mail",
+      "Leather",
+      "Cloth",
+      "Shield"
+    ],
+    "weapons": [
+      "Axes",
+      "Bows",
+      "Crossbows",
+      "Daggers",
+      "Defense",
+      "Dual Wield",
+      "Fist Weapons",
+      "Guns",
+      "Maces",
+      "Polearms",
+      "Staves",
+      "Swords",
+      "Thrown",
+      "Two-Handed Axes",
+      "Two-Handed Maces",
+      "Two-Handed Swords",
+      "Unarmed"
+    ]
+  },
+  "class_talent_trees": [
+    {
+      "talent_tab_id": 161,
+      "name": "Arms",
+      "order_index": 0,
+      "talents_count": 18
+    },
+    {
+      "talent_tab_id": 164,
+      "name": "Fury",
+      "order_index": 1,
+      "talents_count": 17
+    },
+    {
+      "talent_tab_id": 163,
+      "name": "Protection",
+      "order_index": 2,
+      "talents_count": 17
+    }
+  ],
+  "available_specs": [
+    "Arms",
+    "Fury",
+    "Protection"
+  ],
+  "bis_spec_slugs": [
+    "warrior",
+    "warrior/fury",
+    "warrior/tank"
+  ],
+  "bi_s_spec_slugs": [
+    "warrior",
+    "warrior/fury",
+    "warrior/tank"
+  ],
+  "bis_spec_slugs_level_40": [
+    "warrior",
+    "warrior/fury",
+    "warrior/tank"
+  ],
+  "verified_synergy_notes": "Eureka! (reduced resource cost & +10% non-periodic damage/healing 8s; Dec 17 hotfix fixed Mage Arcane Wrath interaction), Expansive Mind (+5% max Mana/Rage/Energy), Escape Artist (3s root/snare immunity), Engineering Specialization.",
+  "linked_shards": {
+    "class_shard": "stage3_organized/classes/warrior.json",
+    "leveling_shard": "stage3_organized/leveling/alliance_1_to_60.json",
+    "racials_core_shard": "stage3_organized/core/factions_races_classes.json"
+  }
+}

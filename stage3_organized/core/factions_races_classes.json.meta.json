@@ -1,0 +1,19 @@
+{
+  "verified_at": "2026-12-18T15:54:35+05:30",
+  "verified_at_utc": "2026-12-18T10:24:35Z",
+  "collected_at": "2026-12-18T15:54:32+05:30",
+  "collected_at_utc": "2026-12-18T10:24:32Z",
+  "verification_status": "verified",
+  "verification_method": "Stage 3 lossless round-trip parity audit + binary disk SHA-256 verification",
+  "game_version_live": "1.60.1.71542",
+  "game_version_ptr": "1.60.2.71347",
+  "file": "factions_races_classes.json",
+  "rel_path": "core/factions_races_classes.json",
+  "bytes": 674077,
+  "sha256": "15a5263e119d6ab9f05bd568e2d7061db8723614de455e72b3def675b113c8d0",
+  "sources": [
+    "stage2_raw/live_meta_and_systems/forever_systems/racials_and_base_stats_verified.json",
+    "stage2_raw/live_meta_and_systems/classes_and_combos/all_56_race_class_combinations.json"
+  ],
+  "notes": "All 10 races (5 Alliance + 5 Horde), live 1.60.1.71542 DB2 racials & stats, 9 classes, 56 combo summary"
+}
