@@ -7,12 +7,14 @@ mod ui;
 use db::GrimoireDb;
 use std::path::PathBuf;
 use std::time::Instant;
+use ui::MainTab;
 
 fn print_help() {
     println!(
         "The Forever Grimoire — Native Rust WoW: Forever Guide (Build 1.60.1.71542)\n\n\
          USAGE:\n\
            forever-grimoire                     Launch native desktop GUI\n\
+           forever-grimoire --tab <tab>         Open GUI on tab (character|talents|gear|leveling|world|systems|patches)\n\
            forever-grimoire --verify            Verify grimoire.db integrity & timestamps\n\
            forever-grimoire --stats             Print DB footprint, timestamps & table counts\n\
            forever-grimoire --search <query>    Run <1ms FTS5 Omni-Search from terminal\n\
@@ -22,9 +24,23 @@ fn print_help() {
     );
 }
 
+fn parse_tab(s: &str) -> Option<MainTab> {
+    match s.to_lowercase().as_str() {
+        "character" | "combos" => Some(MainTab::Character),
+        "talents" | "talent" => Some(MainTab::Talents),
+        "gear" | "bis" | "items" => Some(MainTab::Gear),
+        "leveling" | "travel" => Some(MainTab::Leveling),
+        "world" | "dungeons" | "raids" => Some(MainTab::World),
+        "systems" | "pets" | "legacy" => Some(MainTab::Systems),
+        "patches" | "hotfixes" | "notes" => Some(MainTab::Patches),
+        _ => None,
+    }
+}
+
 fn main() {
     let args: Vec<String> = std::env::args().skip(1).collect();
     let mut db_override: Option<PathBuf> = None;
+    let mut initial_tab: Option<MainTab> = None;
     let mut mode = "gui";
     let mut mode_arg = String::new();
 
@@ -37,6 +53,11 @@ fn main() {
             }
             "--db" if i + 1 < args.len() => {
                 db_override = Some(PathBuf::from(&args[i + 1]));
+                i += 2;
+                continue;
+            }
+            "--tab" if i + 1 < args.len() => {
+                initial_tab = parse_tab(&args[i + 1]);
                 i += 2;
                 continue;
             }
@@ -166,14 +187,20 @@ fn main() {
             let native_options = eframe::NativeOptions {
                 viewport: egui::ViewportBuilder::default()
                     .with_title("The Forever Grimoire — World of Warcraft: Forever (1.60.1.71542)")
-                    .with_inner_size([1360.0, 860.0])
+                    .with_inner_size([1280.0, 780.0])
                     .with_min_inner_size([960.0, 620.0]),
                 ..Default::default()
             };
             if let Err(e) = eframe::run_native(
                 "The Forever Grimoire",
                 native_options,
-                Box::new(|cc| Ok(Box::new(ui::ForeverGrimoireApp::new(cc, db)))),
+                Box::new(move |cc| {
+                    let mut app = ui::ForeverGrimoireApp::new(cc, db);
+                    if let Some(t) = initial_tab {
+                        app.set_initial_tab(t);
+                    }
+                    Ok(Box::new(app))
+                }),
             ) {
                 eprintln!("Failed to launch GUI: {e}");
                 std::process::exit(1);
@@ -224,11 +251,34 @@ mod tests {
         assert!(r96.iter().all(|c| c.faction == "Horde"));
         assert!(r96.iter().any(|c| c.class_name == "Shaman"));
 
-        // Verify live DB2 Skyborne racials resolved with real names & spell IDs
+        // Verify live DB2 Skyborne racials resolved with real names, spell IDs & interpolated values (no raw $s1/$d)
         let r95_racials = db.racials_for_race(95);
-        assert!(r95_racials.iter().any(|r| r.spell_id == Some(1259710) && r.name == "Wind Blessed"));
+        let wb = r95_racials
+            .iter()
+            .find(|r| r.spell_id == Some(1259710) && r.name == "Wind Blessed")
+            .expect("Wind Blessed racial");
+        assert!(wb.description.contains("2%"), "Expected resolved 2%, got: {}", wb.description);
+        assert!(!wb.description.contains("$s1"));
+
+        let woa = r95_racials
+            .iter()
+            .find(|r| r.spell_id == Some(1259416) && r.name == "Walk on Air")
+            .expect("Walk on Air racial");
+        assert!(woa.description.contains("10 sec"), "Expected resolved 10 sec, got: {}", woa.description);
+
         assert!(r95_racials.iter().any(|r| r.spell_id == Some(1259705) && r.name == "Read Leyline"));
         assert!(!r95[0].starting_zone.contains('{'));
+
+        // Verify clean human-readable class proficiencies & dungeon boss rosters (no raw dict strings)
+        for cls in &db.classes {
+            assert!(!cls.power_types.contains('{'), "Raw dict in power_types for {}", cls.name);
+            assert!(!cls.armor_profs.contains('{'), "Raw dict in armor_profs for {}", cls.name);
+            assert!(!cls.weapon_profs.contains('{'), "Raw dict in weapon_profs for {}", cls.name);
+        }
+        for inst in db.dungeons_and_raids(Some("phase1_raid")) {
+            assert!(!inst.entrance_zone.contains('{'), "Raw dict in entrance_zone for {}", inst.name);
+            assert!(!inst.bosses_csv.contains('{'), "Raw dict in bosses_csv for {}", inst.name);
+        }
     }
 
     #[test]

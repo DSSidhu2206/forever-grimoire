@@ -3,8 +3,9 @@
 A fast, offline-first, low-storage-footprint **pure Rust native desktop app & CLI** expanding *The Forsaken Grimoire* into a complete encyclopedia and interactive guide for **World of Warcraft: Forever** — covering **both Alliance and Horde**, all **10 playable races**, all **9 classes**, and all **56 race × class combinations**, verified against live client build **`1.60.1.71542`** (`2026-12-18 00:58:07 UTC`) and all official Blizzard hotfixes through **December 18, 2026**.
 
 ## Features
-- **Zero WebView / Electron Overhead:** Pure Rust `eframe` + `egui` native desktop executable + bundled SQLite 3 with FTS5 and `zlib`-compressed detail payloads (`data/grimoire.db`).
-- **Provenance Timestamps Always Visible:** Displays **Verified** timestamp strictly **above** **Collected** timestamp in the top bar, Patches tab, CLI `--verify` / `--stats`, and `.meta.json` sidecar.
+- **Collector's-Edition Visuals, Zero WebView/Electron Bloat:** Pure Rust `eframe` + `egui` desktop app (`3.85 MB` release `.exe`) with embedded static OFL typography (`Cinzel-Bold`, `Inter-Regular`, `Inter-SemiBold`, `JetBrainsMono`), custom GPU-drawn obsidian/gold gradients, ornate corner-diamond frames, custom vector Alliance/Horde crests & chapter icons (zero emoji tofu), authentic WoW glass tooltips, and interactive 3-tree talent canvases with prerequisite connector arrows.
+- **Ultra-Compact Lossless Runtime Database (`20.41 MB`):** Bundled SQLite 3 + FTS5 + `zlib` (`data/grimoire.db`) with full DB2 spell-token & arithmetic interpolation (`$s1`, `$d`, `$t1`, `$o1`, `${expr}`) across 33,189 spells and 90 racials.
+- **Provenance Timestamps Always Visible:** Displays **Verified** timestamp strictly **above** **Collected** timestamp in the top masthead seal, Patches & Provenance audit banner, CLI `--verify` / `--stats`, and `.meta.json` sidecar.
 - **Instant `<1 ms` Global Omni-Search (`Ctrl+K`):** FTS5 search across **19,470 items**, **33,189 spells**, **432 talents**, **56 race × class combos**, **68 verbatim Blizzard hotfix/blue posts**, **2,701 profession recipes**, and **537 tameable Hunter pets**.
 - **7 Interactive Grimoire Chapters:**
   1. **Character & 56 Combos:** All 28 Alliance + 28 Horde combinations, live `1.60.1.71542` DB2 racials (with stale-blog audit alerts such as Skyborne *Wind Blessed* +2% haste), proficiencies (*Rogue Axes*, *Druid Polearms*), official Blizzard Class Deep Dives, Dec 18 class hotfix overlays, filterable class spells, and 1-click copy macros.
@@ -18,8 +19,9 @@ A fast, offline-first, low-storage-footprint **pure Rust native desktop app & CL
 ## Usage
 
 ```powershell
-# Launch native desktop GUI
+# Launch native desktop GUI (optionally jumping directly to any chapter)
 .\target\release\forever-grimoire.exe
+.\target\release\forever-grimoire.exe --tab talents
 
 # Terminal / CLI commands (sub-millisecond queries)
 .\target\release\forever-grimoire.exe --verify

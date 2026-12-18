@@ -1,6 +1,7 @@
 import os
 import json
 import csv
+import re
 import zlib
 import sqlite3
 import hashlib
@@ -123,6 +124,118 @@ SLOT_NAMES = {
 
 print("=== COMPILING ULTRA-COMPACT LOSSLESS grimoire.db ===", flush=True)
 c_ist, c_utc = now_ts()
+
+# Build DB2 Spell-Token Resolver ($s1, $d, $t1, $o1, $a1, $h, $n, $u, $<id>s1, $<id>d, $/10;s1)
+print("Loading DB2 SpellEffect/Duration/Radius/Aura tables for exact tooltip interpolation...", flush=True)
+_dur_map = {r["ID"]: int(float(r.get("Duration") or 0)) for r in load_csv(os.path.join(DB2_CHAR, "SpellDuration.csv"))}
+_rad_map = {r["ID"]: float(r.get("Radius") or 0) for r in load_csv(os.path.join(DB2_CHAR, "SpellRadius.csv"))}
+_misc_dur = {}
+for r in load_csv(os.path.join(DB2_CHAR, "SpellMisc.csv")):
+    sid = r.get("SpellID")
+    if sid and sid not in _misc_dur:
+        _misc_dur[sid] = _dur_map.get(r.get("DurationIndex", ""), 0)
+_aura_opt = {}
+for r in load_csv(os.path.join(DB2_CHAR, "SpellAuraOptions.csv")):
+    sid = r.get("SpellID")
+    if sid and sid not in _aura_opt:
+        _aura_opt[sid] = (int(r.get("ProcChance") or 0), int(r.get("ProcCharges") or 0), int(r.get("CumulativeAura") or 0))
+_effects = {}
+for r in load_csv(os.path.join(DB2_CHAR, "SpellEffect.csv")):
+    sid = r.get("SpellID")
+    if not sid:
+        continue
+    eidx = int(r.get("EffectIndex") or 0) + 1
+    _effects.setdefault(sid, {})[eidx] = (
+        float(r.get("EffectBasePointsF") or 0),
+        int(float(r.get("EffectAuraPeriod") or 0)),
+        _rad_map.get(r.get("EffectRadiusIndex_0", ""), 0.0),
+        int(r.get("EffectChainTargets") or 0),
+    )
+
+def _fmt_num(x):
+    if abs(x - round(x)) < 1e-6:
+        return str(int(round(x)))
+    return f"{x:.1f}".rstrip("0").rstrip(".")
+
+def _fmt_dur(ms):
+    if ms <= 0:
+        return ""
+    sec = ms / 1000.0
+    if sec >= 3600 and sec % 3600 == 0:
+        h = int(sec // 3600)
+        return f"{h} hour" if h == 1 else f"{h} hours"
+    if sec >= 60 and sec % 60 == 0:
+        m = int(sec // 60)
+        return f"{m} min"
+    return f"{_fmt_num(sec)} sec"
+
+_TOK_RE = re.compile(r"\$(?:([/*])(\d+);)?(\d+)?([smotadhnuxSMOTADHNUX])(\d)?")
+
+def resolve_spell_desc(spell_id, text):
+    if not text or "$" not in text:
+        return text or ""
+    base_sid = str(spell_id)
+    def repl(m):
+        op, factor, ref_id, code, idx_s = m.groups()
+        sid = ref_id or base_sid
+        c = code.lower()
+        eidx = int(idx_s) if idx_s else 1
+        if c == "d":
+            ms = _misc_dur.get(sid, 0)
+            return _fmt_dur(ms) if ms > 0 else m.group(0)
+        if c in ("h", "n", "u"):
+            ao = _aura_opt.get(sid)
+            if not ao:
+                return m.group(0)
+            val = ao[0] if c == "h" else (ao[1] if c == "n" else ao[2])
+            return str(val) if val > 0 else m.group(0)
+        ef = _effects.get(sid, {}).get(eidx)
+        if not ef:
+            return m.group(0)
+        bp, period_ms, rad, chain = ef
+        if c in ("s", "m"):
+            val = abs(bp)
+            if op == "/" and factor:
+                val = val / float(factor)
+            elif op == "*" and factor:
+                val = val * float(factor)
+            return _fmt_num(val)
+        if c == "t":
+            return _fmt_num(period_ms / 1000.0) if period_ms > 0 else m.group(0)
+        if c == "o":
+            ms = _misc_dur.get(sid, 0)
+            if ms > 0 and period_ms > 0:
+                ticks = ms / period_ms
+                val = abs(bp) * ticks
+                return _fmt_num(val)
+            return _fmt_num(abs(bp))
+        if c == "a":
+            return _fmt_num(rad) if rad > 0 else m.group(0)
+        if c == "x":
+            return str(chain) if chain > 0 else m.group(0)
+        return m.group(0)
+    out = _TOK_RE.sub(repl, text)
+    # Evaluate safe arithmetic expressions like ${4*1.25} or ${$s1*1.25} -> 5
+    def _eval_math(em):
+        expr = em.group(1).strip()
+        if re.fullmatch(r"[0-9.+\-*/() ]+", expr):
+            try:
+                val = eval(expr, {"__builtins__": None}, {})
+                if isinstance(val, (int, float)):
+                    return _fmt_num(float(val))
+            except Exception:
+                pass
+        return em.group(0)
+    out = re.sub(r"\$\{([0-9.+\-*/() ]+)\}", _eval_math, out)
+    # Clean WoW plural syntax "$lpoint:points;" -> plural/singular
+    def repl_plural(pm):
+        sing, plur = pm.group(1), pm.group(2)
+        return plur
+    out = re.sub(r"\$l([^:;]+):([^;]+);", repl_plural, out)
+    out = out.replace("|n", "\n").replace("|r", "").replace("|R", "")
+    out = re.sub(r"\|c[0-9a-fA-F]{8}", "", out)
+    return out
+
 manifest = load_json(os.path.join(BASE, "DATA_MANIFEST.json"))
 essentials = load_json(os.path.join(S1, "essentials.json"))
 hotfixes_full = load_json(os.path.join(S1, "official_hotfixes_full.json"))
@@ -471,11 +584,56 @@ for race in racials_doc["playable_races"]:
             "INSERT INTO racials (race_id, race_name, faction, kind, spell_id, name, description, cooldown_sec, duration_sec, detail_z) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
             (rid, rname, rfac, "live_db2_spell", int(sid) if str(sid or "").isdigit() else None,
              sobj.get("name") or sp.get("spell_name") or sp.get("name") or "",
-             sobj.get("description_lang") or sobj.get("description") or sp.get("description_lang") or "",
+             resolve_spell_desc(sid or 0, sobj.get("description_lang") or sobj.get("description") or sp.get("description_lang") or ""),
              round(cd_ms / 1000.0, 1) if cd_ms else None,
              round(dur_ms / 1000.0, 1) if dur_ms else None,
              zpack(sp))
         )
+
+def _clean_power(p):
+    if isinstance(p, dict):
+        tag = p.get("power_name") or p.get("name_global_string_tag") or p.get("name") or ""
+        return str(tag).replace("_", " ").title()
+    return str(p)
+
+def _clean_prof(p):
+    if isinstance(p, dict):
+        return str(p.get("skill_name") or p.get("name") or "")
+    return str(p)
+
+def _dedup_join(items, skip=()):
+    seen = []
+    skip_l = {s.lower() for s in skip}
+    for x in items:
+        xs = x.strip()
+        if xs and xs.lower() not in skip_l and xs not in seen:
+            seen.append(xs)
+    return ", ".join(seen)
+
+def _format_entrance(ez, ents):
+    if isinstance(ez, str) and ez.strip():
+        return ez.strip()
+    if isinstance(ents, list) and ents:
+        parts = []
+        for e in ents:
+            if isinstance(e, dict):
+                z = e.get("zone") or ""
+                c = e.get("coordinates") or ""
+                lt = e.get("leads_to") or ""
+                s = z
+                if c:
+                    s += f" ({c})" if s else c
+                if lt:
+                    s += f" -> {lt}" if s else lt
+                if s:
+                    parts.append(s)
+            elif isinstance(e, str) and e.strip():
+                parts.append(e.strip())
+        if parts:
+            return "  |  ".join(parts)
+    if isinstance(ents, dict):
+        return _format_entrance(None, [ents])
+    return as_text(ez or ents or "")
 
 # 3. Classes, Talent Tabs, Talents, Class Spells, BiS Lists
 CLASS_SLUGS = ["warrior", "paladin", "hunter", "rogue", "priest", "shaman", "mage", "warlock", "druid"]
@@ -484,9 +642,9 @@ for slug in CLASS_SLUGS:
     ci = cd["class_info"]
     cid = int(ci["class_id"])
     cname = ci["name"]
-    ptypes = ", ".join(p.get("power_name", str(p)) if isinstance(p, dict) else str(p) for p in ci.get("power_types", []))
-    aprofs = ", ".join(p.get("name", str(p)) if isinstance(p, dict) else str(p) for p in ci.get("armor_proficiencies", []))
-    wprofs = ", ".join(p.get("name", str(p)) if isinstance(p, dict) else str(p) for p in ci.get("weapon_proficiencies", []))
+    ptypes = _dedup_join([_clean_power(p) for p in ci.get("power_types", [])])
+    aprofs = _dedup_join([_clean_prof(p) for p in ci.get("armor_proficiencies", [])])
+    wprofs = _dedup_join([_clean_prof(p) for p in ci.get("weapon_proficiencies", [])], skip=("Defense", "Unarmed"))
     t_cnt = sum(len(t["talents"]) for t in cd["talent_trees"])
     s_list = cd["class_spells_and_ranks"]["spells"]
     dd = cd.get("official_blizzard_deep_dive", {})
@@ -508,8 +666,11 @@ for slug in CLASS_SLUGS:
             for rk in reversed(ranks):
                 dtxt = rk.get("description_lang") or rk.get("description") or ""
                 if dtxt:
-                    last_desc = dtxt
+                    last_desc = resolve_spell_desc(rk.get("spell_id") or 0, dtxt)
                     break
+            if not last_desc and ranks and not ranks[0].get("present_in_spell_db2", True):
+                sid0 = ranks[0].get("spell_id")
+                last_desc = f"Inactive/legacy Talent.db2 node (Spell #{sid0} absent from live 1.60.1.71542 SpellName.db2)."
             prereqs = tal.get("prereqs") or []
             prereq = 0
             if prereqs and isinstance(prereqs[0], dict):
@@ -531,7 +692,7 @@ for slug in CLASS_SLUGS:
         cur.execute(
             "INSERT INTO class_spells (class_id, spell_id, name, subtext, learn_level, cooldown_ms, description, detail_z) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
             (cid, int(sp["spell_id"]), sp.get("name") or f"Spell#{sp['spell_id']}", sp.get("name_subtext_lang") or "",
-             llvl, cdms, sp.get("description_lang") or "", zpack(compact_spell_obj(sp)))
+             llvl, cdms, resolve_spell_desc(sp["spell_id"], sp.get("description_lang") or ""), zpack(compact_spell_obj(sp)))
         )
     bis = cd.get("bis_gear_forever_1601", {})
     if bis.get("level_30_class_overview"):
@@ -570,7 +731,8 @@ for r in load_csv(os.path.join(DB2_CHAR, "SpellName.csv")):
     lvl = int(sl.get("SpellLevel") or sl.get("BaseLevel") or 0)
     cd = int(sc.get("RecoveryTime") or sc.get("CategoryRecoveryTime") or 0)
     spell_rows.append((int(sid), r.get("Name_lang", ""), sd.get("NameSubtext_lang", ""),
-                       lvl, cd, sd.get("Description_lang", ""), sd.get("AuraDescription_lang", "")))
+                       lvl, cd, resolve_spell_desc(sid, sd.get("Description_lang", "")),
+                       resolve_spell_desc(sid, sd.get("AuraDescription_lang", ""))))
 cur.executemany("INSERT INTO spells VALUES (?, ?, ?, ?, ?, ?, ?)", spell_rows)
 
 # 6. All 19,470 Items (decoded stats + stripped-default zlib blob -> HUGE storage savings, ZERO data loss!)
@@ -640,11 +802,20 @@ for cat, lst in inst_groups:
             slug = f"{slug}_{len(seen_i)}"
         seen_i.add(slug)
         bosses = inst.get("bosses_db2") or []
-        bnames = ", ".join(b.get("Name_lang", b.get("name", str(b))) if isinstance(b, dict) else str(b) for b in bosses)
+        bosses_sorted = sorted(
+            bosses,
+            key=lambda b: (int(b.get("OrderIndex") or 0) if isinstance(b, dict) else 0),
+        )
+        bnames = " | ".join(
+            str(b.get("Name") or b.get("Name_lang") or b.get("name") or "")
+            if isinstance(b, dict) else str(b)
+            for b in bosses_sorted
+            if (not isinstance(b, dict)) or (b.get("Name") or b.get("Name_lang") or b.get("name"))
+        )
         lfg = inst.get("lfg_dungeon_db2") or {}
         min_l = lfg.get("MinLevel") or inst.get("MinLevel")
         max_l = lfg.get("MaxLevel") or inst.get("MaxLevel")
-        ezone = as_text(inst.get("entrance_zone") or inst.get("entrances") or "")
+        ezone = _format_entrance(inst.get("entrance_zone"), inst.get("entrances"))
         cur.execute("INSERT INTO dungeons_raids VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                     (slug, name, cat,
                      int(inst["map_id"]) if str(inst.get("map_id") or "").isdigit() else None,

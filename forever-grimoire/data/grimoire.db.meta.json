@@ -1,6 +1,6 @@
 {
-  "verified_at": "2026-12-18T16:12:21+05:30",
-  "verified_at_utc": "2026-12-18T10:42:21Z",
+  "verified_at": "2026-12-18T16:34:44+05:30",
+  "verified_at_utc": "2026-12-18T11:04:44Z",
   "collected_at": "2026-12-18T15:23:13+05:30",
   "collected_at_utc": "2026-12-18T09:53:13Z",
   "verification_status": "verified",
@@ -8,9 +8,9 @@
   "game_version_live": "1.60.1.71542",
   "game_version_ptr": "1.60.2.71347",
   "file": "grimoire.db",
-  "bytes": 21557248,
-  "mb": 20.56,
-  "sha256": "c2464400614cb956d50824f2f461cd42cd5abf7d87b0b4fd26e2dd3f2dcf0d58",
+  "bytes": 21401600,
+  "mb": 20.41,
+  "sha256": "fd71da776836dfec2ac3626eb176620b8d00569aed2adca64c57af4d634bddec",
   "table_counts": {
     "bis_lists": 53,
     "class_spells": 7663,
